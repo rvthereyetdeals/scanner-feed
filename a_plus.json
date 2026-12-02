@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T15:30:02+00:00",
+ "updated_at": "2026-12-02T17:30:02+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -45,16 +45,16 @@
   "min_r": 2.0
  },
  "wind": {
-  "wind": "headwind",
-  "score": -2,
+  "wind": "crosswind",
+  "score": -1,
   "reasons": [
-   "10-yr 5.04%",
-   "VIX 20.4",
-   "S&P +0.3% today",
-   "Fear & Greed 34"
+   "10-yr 5.07%",
+   "VIX 19.2",
+   "S&P -0.1% today",
+   "Fear & Greed 32"
   ]
  },
- "scanned": 32,
+ "scanned": 64,
  "open": [
   {
    "call_id": "AP-ZL=F-20261120T1530Z",
@@ -118,9 +118,9 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 60.060001373291016,
+    "last": 59.86000061035156,
     "took_t1": false,
-    "r_now": 0.01
+    "r_now": 0.07
    }
   },
   {
@@ -186,9 +186,9 @@
    "timestamp_utc": "2026-11-25T16:23:15+00:00",
    "now": {
     "open": true,
-    "last": 3.569999933242798,
+    "last": 3.5179998874664307,
     "took_t1": false,
-    "r_now": 0.52
+    "r_now": 0.75
    }
   }
  ],
@@ -224,15 +224,67 @@
  ],
  "watch": [
   {
-   "ticker": "HG=F",
-   "side": "short",
-   "company": "Copper Mar 27",
-   "price": 5.555,
-   "agree": 5,
+   "ticker": "TIA-USD",
+   "side": "long",
+   "company": "Celestia USD",
+   "price": 0.3372,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "XVS-USD",
+   "side": "long",
+   "company": "Venus USD",
+   "price": 2.2994,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Accumulation Phase E; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "META",
+   "side": "long",
+   "company": "Meta Platforms, Inc.",
+   "price": 645.79,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "THETA-USD",
+   "side": "long",
+   "company": "Theta Network USD",
+   "price": 0.134,
+   "agree": 6,
    "missing": [
     {
      "k": "entry",
-     "note": "Not back in the entry zone. We don't chase."
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "MTCH",
+   "side": "long",
+   "company": "Match Group, Inc.",
+   "price": 42.6,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
     },
     {
      "k": "payoff",
@@ -241,10 +293,27 @@
    ]
   },
   {
-   "ticker": "SB=F",
-   "side": "short",
-   "company": "Sugar #11 Mar 27",
-   "price": 18.66,
+   "ticker": "LE=F",
+   "side": "long",
+   "company": "Live Cattle Futures,Feb-2027",
+   "price": 225.45,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    },
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 1.8\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "STRK-USD",
+   "side": "long",
+   "company": "Strike USD",
+   "price": 0.0284,
    "agree": 5,
    "missing": [
     {
@@ -258,66 +327,15 @@
    ]
   },
   {
-   "ticker": "ZM=F",
-   "side": "short",
-   "company": "Soybean Meal Futures",
-   "price": 360.3,
+   "ticker": "MCD",
+   "side": "long",
+   "company": "McDonald's Corporation",
+   "price": 276.115,
    "agree": 5,
    "missing": [
     {
      "k": "confirm",
-     "note": "Wyckoff Distribution Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "OJ=F",
-   "side": "short",
-   "company": "Orange Juice Jan 27",
-   "price": 122.7,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Distribution Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "GF=F",
-   "side": "short",
-   "company": "Feeder Cattle",
-   "price": 328.35,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    },
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 1.5\u00d7 the risk from here."
-    }
-   ]
-  },
-  {
-   "ticker": "ZC=F",
-   "side": "short",
-   "company": "Corn Futures,Mar-2027",
-   "price": 456.25,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Distribution Phase D; no live ICT entry."
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
     },
     {
      "k": "entry",
@@ -334,8 +352,8 @@
   "avg_r": -1.0
  },
  "scanner_record": {
-  "graded": 44,
-  "wins": 11,
+  "graded": 45,
+  "wins": 12,
   "losses": 33
  },
  "chain": {
