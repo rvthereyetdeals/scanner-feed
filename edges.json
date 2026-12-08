@@ -1,74 +1,224 @@
 {
- "updated_at": "2026-12-04T15:00-05:00",
+ "updated_at": "2026-12-08T15:00-05:00",
  "quotes": "Delayed quotes (15 min or the last close). Check the live price at your broker before anything else.",
- "scanned": 110,
- "names": 138,
+ "scanned": 123,
+ "names": 140,
  "edges": [
   {
-   "ticker": "AMD",
-   "spot": 448.38,
-   "expiry": "2026-12-09",
-   "dte": 5,
-   "strike": 450.0,
-   "iv_pct": 74.0,
-   "rv20_pct": 118.1,
-   "rv60_pct": 88.0,
-   "ratio": 0.63,
-   "priced_move_pct": 6.9,
-   "usual_move_pct": 11.0,
+   "ticker": "XOM",
+   "spot": 162.8,
+   "expiry": "2026-12-18",
+   "dte": 10,
+   "strike": 162.5,
+   "iv_pct": 34.2,
+   "rv20_pct": 16.6,
+   "rv60_pct": 24.8,
+   "ratio": 2.06,
+   "priced_move_pct": 4.5,
+   "usual_move_pct": 2.2,
    "earnings": null,
-   "kind": "cheap",
+   "kind": "rich",
    "play": {
-    "type": "straddle",
-    "name": "Buy the $450 straddle (call + put)",
+    "type": "condor",
+    "name": "Iron condor: sell $155 put / $172.5 call, buy $152.5 put / $175 call",
     "legs": [
      {
-      "act": "buy",
-      "side": "call",
-      "strike": 450.0
+      "act": "sell",
+      "side": "put",
+      "strike": 155.0
      },
      {
       "act": "buy",
       "side": "put",
-      "strike": 450.0
+      "strike": 152.5
+     },
+     {
+      "act": "sell",
+      "side": "call",
+      "strike": 172.5
+     },
+     {
+      "act": "buy",
+      "side": "call",
+      "strike": 175.0
      }
     ],
-    "risk": 3150,
-    "max_gain": null,
-    "cost": 31.5,
-    "breakeven_pct": 7.0,
-    "low": 418.5,
-    "high": 481.5,
-    "ev": 541,
-    "wins_if": "moves"
+    "risk": 199,
+    "max_gain": 51,
+    "credit": 0.51,
+    "breakeven_pct": 5.1,
+    "low": 154.49,
+    "high": 173.01,
+    "ev": 13,
+    "model_odds_pct": 83,
+    "wins_if": "stays"
+   }
+  },
+  {
+   "ticker": "PFE",
+   "spot": 29.0,
+   "expiry": "2026-12-18",
+   "dte": 10,
+   "strike": 29.0,
+   "iv_pct": 35.0,
+   "rv20_pct": 20.0,
+   "rv60_pct": 20.8,
+   "ratio": 1.75,
+   "priced_move_pct": 4.6,
+   "usual_move_pct": 2.6,
+   "earnings": null,
+   "kind": "rich",
+   "play": {
+    "type": "condor",
+    "name": "Iron condor: sell $27.5 put / $30.5 call, buy $27 put / $31 call",
+    "legs": [
+     {
+      "act": "sell",
+      "side": "put",
+      "strike": 27.5
+     },
+     {
+      "act": "buy",
+      "side": "put",
+      "strike": 27.0
+     },
+     {
+      "act": "sell",
+      "side": "call",
+      "strike": 30.5
+     },
+     {
+      "act": "buy",
+      "side": "call",
+      "strike": 31.0
+     }
+    ],
+    "risk": 41,
+    "max_gain": 9,
+    "credit": 0.09,
+    "breakeven_pct": 5.5,
+    "low": 27.41,
+    "high": 30.59,
+    "ev": 2,
+    "model_odds_pct": 89,
+    "wins_if": "stays"
+   }
+  },
+  {
+   "ticker": "AXP",
+   "spot": 303.92,
+   "expiry": "2026-12-18",
+   "dte": 10,
+   "strike": 305.0,
+   "iv_pct": 33.3,
+   "rv20_pct": 21.0,
+   "rv60_pct": 22.5,
+   "ratio": 1.58,
+   "priced_move_pct": 4.4,
+   "usual_move_pct": 2.8,
+   "earnings": null,
+   "kind": "rich",
+   "play": {
+    "type": "condor",
+    "name": "Iron condor: sell $290 put / $317.5 call, buy $287.5 put / $320 call",
+    "legs": [
+     {
+      "act": "sell",
+      "side": "put",
+      "strike": 290.0
+     },
+     {
+      "act": "buy",
+      "side": "put",
+      "strike": 287.5
+     },
+     {
+      "act": "sell",
+      "side": "call",
+      "strike": 317.5
+     },
+     {
+      "act": "buy",
+      "side": "call",
+      "strike": 320.0
+     }
+    ],
+    "risk": 177,
+    "max_gain": 73,
+    "credit": 0.73,
+    "breakeven_pct": 4.7,
+    "low": 289.27,
+    "high": 318.23,
+    "ev": 24,
+    "model_odds_pct": 80,
+    "wins_if": "stays"
+   }
+  },
+  {
+   "ticker": "APP",
+   "spot": 404.27,
+   "expiry": "2026-12-18",
+   "dte": 10,
+   "strike": 405.0,
+   "iv_pct": 91.3,
+   "rv20_pct": 62.2,
+   "rv60_pct": 66.1,
+   "ratio": 1.47,
+   "priced_move_pct": 12.0,
+   "usual_move_pct": 8.2,
+   "earnings": null,
+   "kind": "rich",
+   "play": {
+    "type": "condor",
+    "name": "Iron condor: sell $355 put / $460 call, buy $352.5 put / $470 call",
+    "legs": [
+     {
+      "act": "sell",
+      "side": "put",
+      "strike": 355.0
+     },
+     {
+      "act": "buy",
+      "side": "put",
+      "strike": 352.5
+     },
+     {
+      "act": "sell",
+      "side": "call",
+      "strike": 460.0
+     },
+     {
+      "act": "buy",
+      "side": "call",
+      "strike": 470.0
+     }
+    ],
+    "risk": 780,
+    "max_gain": 220,
+    "credit": 2.2,
+    "breakeven_pct": 12.7,
+    "low": 352.8,
+    "high": 462.2,
+    "ev": 95,
+    "model_odds_pct": 78,
+    "wins_if": "stays"
    }
   }
  ],
  "locks": {
-  "structures_checked": 8370,
+  "structures_checked": 9978,
   "found": [
    {
     "kind": "put butterfly",
     "strikes": [
-     112.5,
-     113.75,
-     115.0
+     619.0,
+     620.0,
+     621.0
     ],
-    "lock_per_contract": 7.4,
+    "lock_per_contract": 3.4,
     "how": "paid to own a butterfly",
-    "ticker": "SNDK",
-    "expiry": "2026-12-11"
-   },
-   {
-    "kind": "box",
-    "strikes": [
-     1165.0,
-     1170.0
-    ],
-    "lock_per_contract": 469.92,
-    "how": "box costs less than its fixed payout (early-assignment risk remains)",
-    "ticker": "COST",
-    "expiry": "2026-12-11"
+    "ticker": "QQQ",
+    "expiry": "2026-12-14"
    }
   ]
  },
@@ -86,10 +236,10 @@
    "worst": -199.6
   },
   "unflagged": {
-   "n": 282,
-   "moved_more": 145
+   "n": 413,
+   "moved_more": 185
   },
-  "pending": 277,
+  "pending": 265,
   "recent": [
    {
     "ticker": "SPY",
