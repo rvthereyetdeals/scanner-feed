@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T20:30:01+00:00",
+ "updated_at": "2026-12-10T15:30:08+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -48,13 +48,13 @@
   "wind": "headwind",
   "score": -3,
   "reasons": [
-   "10-yr 4.94%",
-   "VIX 21.6",
-   "S&P -1.1% today",
+   "10-yr 4.96%",
+   "VIX 21.3",
+   "S&P -1.4% today",
    "Fear & Greed 28"
   ]
  },
- "scanned": 42,
+ "scanned": 40,
  "open": [
   {
    "call_id": "AP-ZL=F-20261120T1530Z",
@@ -118,16 +118,24 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 57.790000915527344,
+    "last": 58.81999969482422,
     "took_t1": false,
-    "r_now": 0.64
+    "r_now": 0.36
    }
-  },
+  }
+ ],
+ "closed": [
   {
+   "type": "result",
    "call_id": "AP-NG=F-20261125T1623Z",
    "ticker": "NG=F",
    "side": "short",
-   "company": null,
+   "result": "LOSS",
+   "exit": "stop",
+   "r": -1.0,
+   "days": 10,
+   "exit_price": 3.905,
+   "date": "2026-12-10",
    "plan": {
     "basis": "Y Bear Order Block",
     "entry": 3.684,
@@ -140,59 +148,8 @@
      3.8314
     ]
    },
-   "pattern_tf": "M",
-   "time_limit_days": 270,
-   "trigger_tfs": [
-    "H2",
-    "3m"
-   ],
-   "checks": [
-    {
-     "k": "business",
-     "note": "Not a company, so there is no business to read.",
-     "ok": null
-    },
-    {
-     "k": "market",
-     "note": "Headwind (10-yr 4.81%, VIX 33.4, S&P -2.9% today, Fear & Greed 9).",
-     "ok": true
-    },
-    {
-     "k": "pattern",
-     "note": "Top on the line chart (M, W) with a matching engulfing (H2, 3m).",
-     "ok": true
-    },
-    {
-     "k": "confirm",
-     "note": "Wyckoff Phase C on the right side.",
-     "ok": true
-    },
-    {
-     "k": "entry",
-     "note": "In the zone and the trigger has fired.",
-     "ok": true
-    },
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 2.0\u00d7 the risk from here.",
-     "ok": true
-    },
-    {
-     "k": "money",
-     "note": "No earnings or insiders to read.",
-     "ok": null
-    }
-   ],
-   "timestamp_utc": "2026-11-25T16:23:15+00:00",
-   "now": {
-    "open": true,
-    "last": 3.680999994277954,
-    "took_t1": false,
-    "r_now": 0.01
-   }
-  }
- ],
- "closed": [
+   "called": "2026-11-25T16:23:15+00:00"
+  },
   {
    "call_id": "AP-ZM=F-20261120T1730Z",
    "date": "2026-11-25",
@@ -223,19 +180,6 @@
   }
  ],
  "watch": [
-  {
-   "ticker": "BZ=F",
-   "side": "short",
-   "company": "Brent Crude Oil Last Day Financial Futures",
-   "price": 87.85,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 1.1\u00d7 the risk from here."
-    }
-   ]
-  },
   {
    "ticker": "ZM=F",
    "side": "short",
@@ -276,43 +220,9 @@
    ]
   },
   {
-   "ticker": "NQ=F",
-   "side": "long",
-   "company": "Nasdaq 100 Dec 26",
-   "price": 26628.0,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "market",
-     "note": "Headwind (10-yr 4.94%, VIX 21.6, S&P -1.1% today, Fear & Greed 28). It works against this side."
-    },
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    }
-   ]
-  },
-  {
-   "ticker": "CL=F",
-   "side": "short",
-   "company": "Crude Oil Jan 27",
-   "price": 82.14,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "entry",
-     "note": "Not back in the entry zone. We don't chase."
-    },
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 0.9\u00d7 the risk from here."
-    }
-   ]
-  },
-  {
    "ticker": "ZC=F",
    "side": "short",
-   "company": "Corn Futures,Mar-2027",
+   "company": null,
    "price": 455.5,
    "agree": 5,
    "missing": [
@@ -323,6 +233,23 @@
     {
      "k": "payoff",
      "note": "No clean levels from the chart."
+    }
+   ]
+  },
+  {
+   "ticker": "CL=F",
+   "side": "short",
+   "company": null,
+   "price": 82.31,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "entry",
+     "note": "Not back in the entry zone. We don't chase."
+    },
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 0.9\u00d7 the risk from here."
     }
    ]
   },
@@ -342,12 +269,46 @@
      "note": "In the zone, but no trigger yet."
     }
    ]
+  },
+  {
+   "ticker": "KC=F",
+   "side": "short",
+   "company": "Coffee Dec 26",
+   "price": 275.95,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "entry",
+     "note": "Not back in the entry zone. We don't chase."
+    },
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 0.8\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "RB=F",
+   "side": "short",
+   "company": "RBOB Gasoline Jan 27",
+   "price": 2.4909,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    },
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 1.1\u00d7 the risk from here."
+    }
+   ]
   }
  ],
  "record": {
-  "graded": 1,
+  "graded": 2,
   "wins": 0,
-  "losses": 1,
+  "losses": 2,
   "timed_out": 0,
   "avg_r": -1.0
  },
@@ -357,7 +318,7 @@
   "losses": 33
  },
  "chain": {
-  "records": 5,
+  "records": 6,
   "ok": true
  }
 }
