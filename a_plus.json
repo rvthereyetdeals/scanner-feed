@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T17:33:05+00:00",
+ "updated_at": "2026-12-11T20:30:10+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -113,9 +113,9 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 56.7599983215332,
+    "last": 56.70000076293945,
     "took_t1": false,
-    "r_now": 0.93
+    "r_now": 0.95
    }
   },
   {
@@ -124,16 +124,16 @@
    "side": "short",
    "company": "Brent Crude Oil Last Day Financial Futures",
    "plan": {
+    "basis": "45m Bear Order Block",
     "entry": 83.6,
-    "zone": [
-     83.6,
-     83.93
-    ],
+    "r1": 3.1,
     "stop": 84.139,
     "t1": 81.928,
     "t2": 81.092,
-    "r1": 3.1,
-    "basis": "45m Bear Order Block"
+    "zone": [
+     83.6,
+     83.93
+    ]
    },
    "pattern_tf": "M",
    "time_limit_days": 270,
@@ -143,38 +143,38 @@
    "checks": [
     {
      "k": "business",
-     "ok": null,
-     "note": "Not a company, so there is no business to read."
+     "note": "Not a company, so there is no business to read.",
+     "ok": null
     },
     {
      "k": "market",
-     "ok": null,
-     "note": "Market read unavailable."
+     "note": "Market read unavailable.",
+     "ok": null
     },
     {
      "k": "pattern",
-     "ok": true,
-     "note": "Top on the line chart (M, W, H4) with a matching engulfing (H3)."
+     "note": "Top on the line chart (M, W, H4) with a matching engulfing (H3).",
+     "ok": true
     },
     {
      "k": "confirm",
-     "ok": true,
-     "note": "Wyckoff Phase C on the right side."
+     "note": "Wyckoff Phase C on the right side.",
+     "ok": true
     },
     {
      "k": "entry",
-     "ok": true,
-     "note": "In the zone and the trigger has fired."
+     "note": "In the zone and the trigger has fired.",
+     "ok": true
     },
     {
      "k": "payoff",
-     "ok": true,
-     "note": "Target 1 pays 3.1\u00d7 the risk from here."
+     "note": "Target 1 pays 3.1\u00d7 the risk from here.",
+     "ok": true
     },
     {
      "k": "money",
-     "ok": null,
-     "note": "No earnings or insiders to read."
+     "note": "No earnings or insiders to read.",
+     "ok": null
     }
    ],
    "timestamp_utc": "2026-12-11T17:33:05+00:00",
@@ -288,40 +288,6 @@
    ]
   },
   {
-   "ticker": "ES=F",
-   "side": "long",
-   "company": "E-Mini S&P 500 Dec 26",
-   "price": 7104.5,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "NQ=F",
-   "side": "long",
-   "company": "Nasdaq 100 Dec 26",
-   "price": 26399.5,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
    "ticker": "HG=F",
    "side": "long",
    "company": "Copper Mar 27",
@@ -369,6 +335,40 @@
     {
      "k": "payoff",
      "note": "No clean levels from the chart."
+    }
+   ]
+  },
+  {
+   "ticker": "SB=F",
+   "side": "short",
+   "company": "Sugar #11 Mar 27",
+   "price": 17.61,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "entry",
+     "note": "Not back in the entry zone. We don't chase."
+    },
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 0.7\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "LE=F",
+   "side": "short",
+   "company": "Live Cattle Futures,Feb-2027",
+   "price": 219.35,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Distribution Phase D; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
     }
    ]
   }
