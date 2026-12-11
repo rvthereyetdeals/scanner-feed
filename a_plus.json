@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T15:30:01+00:00",
+ "updated_at": "2026-12-11T17:33:05+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -49,7 +49,7 @@
   "score": 0,
   "reasons": []
  },
- "scanned": 39,
+ "scanned": 40,
  "open": [
   {
    "call_id": "AP-ZL=F-20261120T1530Z",
@@ -113,10 +113,72 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 56.790000915527344,
+    "last": 56.7599983215332,
     "took_t1": false,
-    "r_now": 0.92
+    "r_now": 0.93
    }
+  },
+  {
+   "call_id": "AP-BZ=F-20261211T1733Z",
+   "ticker": "BZ=F",
+   "side": "short",
+   "company": "Brent Crude Oil Last Day Financial Futures",
+   "plan": {
+    "entry": 83.6,
+    "zone": [
+     83.6,
+     83.93
+    ],
+    "stop": 84.139,
+    "t1": 81.928,
+    "t2": 81.092,
+    "r1": 3.1,
+    "basis": "45m Bear Order Block"
+   },
+   "pattern_tf": "M",
+   "time_limit_days": 270,
+   "trigger_tfs": [
+    "H3"
+   ],
+   "checks": [
+    {
+     "k": "business",
+     "ok": null,
+     "note": "Not a company, so there is no business to read."
+    },
+    {
+     "k": "market",
+     "ok": null,
+     "note": "Market read unavailable."
+    },
+    {
+     "k": "pattern",
+     "ok": true,
+     "note": "Top on the line chart (M, W, H4) with a matching engulfing (H3)."
+    },
+    {
+     "k": "confirm",
+     "ok": true,
+     "note": "Wyckoff Phase C on the right side."
+    },
+    {
+     "k": "entry",
+     "ok": true,
+     "note": "In the zone and the trigger has fired."
+    },
+    {
+     "k": "payoff",
+     "ok": true,
+     "note": "Target 1 pays 3.1\u00d7 the risk from here."
+    },
+    {
+     "k": "money",
+     "ok": null,
+     "note": "No earnings or insiders to read."
+    }
+   ],
+   "timestamp_utc": "2026-12-11T17:33:05+00:00",
+   "now": null
   }
  ],
  "closed": [
@@ -179,10 +241,23 @@
  ],
  "watch": [
   {
-   "ticker": "NG=F",
+   "ticker": "ZM=F",
+   "side": "short",
+   "company": "Soybean Meal Futures",
+   "price": 345.7,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Distribution Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "MTCH",
    "side": "long",
-   "company": null,
-   "price": 4.034,
+   "company": "Match Group, Inc.",
+   "price": 43.53,
    "agree": 5,
    "missing": [
     {
@@ -196,44 +271,10 @@
    ]
   },
   {
-   "ticker": "ZS=F",
-   "side": "long",
-   "company": null,
-   "price": 1273.0,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "LE=F",
-   "side": "long",
-   "company": null,
-   "price": 217.75,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
    "ticker": "CT=F",
    "side": "long",
    "company": null,
-   "price": 90.79,
+   "price": 92.5,
    "agree": 5,
    "missing": [
     {
@@ -249,13 +290,13 @@
   {
    "ticker": "ES=F",
    "side": "long",
-   "company": null,
-   "price": 7053.75,
+   "company": "E-Mini S&P 500 Dec 26",
+   "price": 7104.5,
    "agree": 5,
    "missing": [
     {
      "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
     },
     {
      "k": "entry",
@@ -264,10 +305,61 @@
    ]
   },
   {
-   "ticker": "ZM=F",
+   "ticker": "NQ=F",
+   "side": "long",
+   "company": "Nasdaq 100 Dec 26",
+   "price": 26399.5,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "HG=F",
+   "side": "long",
+   "company": "Copper Mar 27",
+   "price": 5.469,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "ACN",
    "side": "short",
-   "company": null,
-   "price": 346.0,
+   "company": "Accenture plc",
+   "price": 238.32,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "business",
+     "note": "Business grade B+, and it trades below our value estimate. A strong, cheap business is a poor short."
+    },
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 1.5\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "KC=F",
+   "side": "short",
+   "company": "Coffee Dec 26",
+   "price": 273.35,
    "agree": 5,
    "missing": [
     {
@@ -276,24 +368,7 @@
     },
     {
      "k": "payoff",
-     "note": "Target 1 pays 1.1\u00d7 the risk from here."
-    }
-   ]
-  },
-  {
-   "ticker": "NQ=F",
-   "side": "short",
-   "company": null,
-   "price": 26089.25,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Distribution Phase D; no live ICT entry."
-    },
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 1.7\u00d7 the risk from here."
+     "note": "No clean levels from the chart."
     }
    ]
   }
@@ -311,7 +386,7 @@
   "losses": 36
  },
  "chain": {
-  "records": 6,
+  "records": 7,
   "ok": true
  }
 }
