@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T17:30:01+00:00",
+ "updated_at": "2026-12-14T20:30:02+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -113,9 +113,9 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 55.7400016784668,
+    "last": 55.650001525878906,
     "took_t1": false,
-    "r_now": 1.21
+    "r_now": 1.24
    }
   },
   {
@@ -124,16 +124,16 @@
    "side": "short",
    "company": "Illinois Tool Works Inc.",
    "plan": {
+    "basis": "30m Bear Order Block",
     "entry": 273.52,
-    "zone": [
-     275.51,
-     275.57
-    ],
+    "r1": 2.0,
     "stop": 276.2538,
     "t1": 268.0496,
     "t2": 265.3144,
-    "r1": 2.0,
-    "basis": "30m Bear Order Block"
+    "zone": [
+     275.51,
+     275.57
+    ]
    },
    "pattern_tf": "W",
    "time_limit_days": 90,
@@ -143,38 +143,38 @@
    "checks": [
     {
      "k": "business",
-     "ok": true,
-     "note": "Business grade D. Nothing in the numbers defends it."
+     "note": "Business grade D. Nothing in the numbers defends it.",
+     "ok": true
     },
     {
      "k": "market",
-     "ok": null,
-     "note": "Market read unavailable."
+     "note": "Market read unavailable.",
+     "ok": null
     },
     {
      "k": "pattern",
-     "ok": true,
-     "note": "Top on the line chart (W, D, H4) with a matching engulfing (30m)."
+     "note": "Top on the line chart (W, D, H4) with a matching engulfing (30m).",
+     "ok": true
     },
     {
      "k": "confirm",
-     "ok": true,
-     "note": " ICT sweep, break and retest are live."
+     "note": " ICT sweep, break and retest are live.",
+     "ok": true
     },
     {
      "k": "entry",
-     "ok": true,
-     "note": "In the zone and the trigger has fired."
+     "note": "In the zone and the trigger has fired.",
+     "ok": true
     },
     {
      "k": "payoff",
-     "ok": true,
-     "note": "Target 1 pays 2.0\u00d7 the risk from here."
+     "note": "Target 1 pays 2.0\u00d7 the risk from here.",
+     "ok": true
     },
     {
      "k": "money",
-     "ok": true,
-     "note": "No earnings in the way; insiders not trading against it."
+     "note": "No earnings in the way; insiders not trading against it.",
+     "ok": true
     }
    ],
    "timestamp_utc": "2026-12-14T17:30:02+00:00",
@@ -269,62 +269,10 @@
  ],
  "watch": [
   {
-   "ticker": "TXN",
-   "side": "short",
-   "company": "Texas Instruments Incorporated",
-   "price": 273.59,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Distribution Phase D; no live ICT entry."
-    }
-   ]
-  },
-  {
-   "ticker": "EL",
-   "side": "short",
-   "company": "The Est\u00e9e Lauder Companies Inc.",
-   "price": 109.73,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 1.7\u00d7 the risk from here."
-    }
-   ]
-  },
-  {
-   "ticker": "OJ=F",
-   "side": "short",
-   "company": "Orange Juice Jan 27",
-   "price": 126.75,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Distribution Phase D; no live ICT entry."
-    }
-   ]
-  },
-  {
-   "ticker": "LE=F",
-   "side": "short",
-   "company": "Live Cattle Futures,Feb-2027",
-   "price": 218.85,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "ES=F",
+   "ticker": "NG=F",
    "side": "long",
-   "company": "E-Mini S&P 500 Dec 26",
-   "price": 7175.25,
+   "company": null,
+   "price": 3.947,
    "agree": 5,
    "missing": [
     {
@@ -338,49 +286,15 @@
    ]
   },
   {
-   "ticker": "ZS=F",
+   "ticker": "NQ=F",
    "side": "long",
-   "company": "Soybean Futures,Jan-2027",
-   "price": 1262.0,
+   "company": "Nasdaq 100 Dec 26",
+   "price": 26476.5,
    "agree": 5,
    "missing": [
     {
      "k": "confirm",
      "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "KC=F",
-   "side": "short",
-   "company": "Coffee Dec 26",
-   "price": 271.05,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "entry",
-     "note": "Not back in the entry zone. We don't chase."
-    },
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 0.9\u00d7 the risk from here."
-    }
-   ]
-  },
-  {
-   "ticker": "ZM=F",
-   "side": "short",
-   "company": "Soybean Meal Futures",
-   "price": 339.5,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Distribution Phase D; no live ICT entry."
     },
     {
      "k": "entry",
