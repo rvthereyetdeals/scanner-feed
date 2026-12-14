@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T17:07:15+00:00",
+ "updated_at": "2026-12-14T17:30:01+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -49,7 +49,7 @@
   "score": 0,
   "reasons": []
  },
- "scanned": 67,
+ "scanned": 70,
  "open": [
   {
    "call_id": "AP-ZL=F-20261120T1530Z",
@@ -113,24 +113,89 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 55.90999984741211,
+    "last": 55.7400016784668,
     "took_t1": false,
-    "r_now": 1.16
+    "r_now": 1.21
    }
+  },
+  {
+   "call_id": "AP-ITW-20261214T1730Z",
+   "ticker": "ITW",
+   "side": "short",
+   "company": "Illinois Tool Works Inc.",
+   "plan": {
+    "entry": 273.52,
+    "zone": [
+     275.51,
+     275.57
+    ],
+    "stop": 276.2538,
+    "t1": 268.0496,
+    "t2": 265.3144,
+    "r1": 2.0,
+    "basis": "30m Bear Order Block"
+   },
+   "pattern_tf": "W",
+   "time_limit_days": 90,
+   "trigger_tfs": [
+    "30m"
+   ],
+   "checks": [
+    {
+     "k": "business",
+     "ok": true,
+     "note": "Business grade D. Nothing in the numbers defends it."
+    },
+    {
+     "k": "market",
+     "ok": null,
+     "note": "Market read unavailable."
+    },
+    {
+     "k": "pattern",
+     "ok": true,
+     "note": "Top on the line chart (W, D, H4) with a matching engulfing (30m)."
+    },
+    {
+     "k": "confirm",
+     "ok": true,
+     "note": " ICT sweep, break and retest are live."
+    },
+    {
+     "k": "entry",
+     "ok": true,
+     "note": "In the zone and the trigger has fired."
+    },
+    {
+     "k": "payoff",
+     "ok": true,
+     "note": "Target 1 pays 2.0\u00d7 the risk from here."
+    },
+    {
+     "k": "money",
+     "ok": true,
+     "note": "No earnings in the way; insiders not trading against it."
+    }
+   ],
+   "timestamp_utc": "2026-12-14T17:30:02+00:00",
+   "now": null
   }
  ],
  "closed": [
   {
-   "type": "result",
    "call_id": "AP-BZ=F-20261211T1733Z",
-   "ticker": "BZ=F",
-   "side": "short",
-   "result": "LOSS",
-   "exit": "stop",
-   "r": -1.0,
-   "days": 1,
-   "exit_price": 84.139,
    "date": "2026-12-14",
+   "days": 1,
+   "exit": "stop",
+   "exit_price": 84.139,
+   "hash": "6833f1915bf3563ca2bd1a45c0d3630dd1d0b04715e4c0ce55549503300e3c89",
+   "prev_hash": "8af475a68e8d9810394f2805d7546750d1b8ab8b3cb016c50b39f5f8a5599728",
+   "r": -1.0,
+   "result": "LOSS",
+   "side": "short",
+   "ticker": "BZ=F",
+   "timestamp_utc": "2026-12-14T17:07:15+00:00",
+   "type": "result",
    "plan": {
     "basis": "45m Bear Order Block",
     "entry": 83.6,
@@ -204,10 +269,10 @@
  ],
  "watch": [
   {
-   "ticker": "ZM=F",
+   "ticker": "TXN",
    "side": "short",
-   "company": null,
-   "price": 339.6,
+   "company": "Texas Instruments Incorporated",
+   "price": 273.59,
    "agree": 6,
    "missing": [
     {
@@ -217,10 +282,49 @@
    ]
   },
   {
-   "ticker": "MTCH",
+   "ticker": "EL",
+   "side": "short",
+   "company": "The Est\u00e9e Lauder Companies Inc.",
+   "price": 109.73,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 1.7\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "OJ=F",
+   "side": "short",
+   "company": "Orange Juice Jan 27",
+   "price": 126.75,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Distribution Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "LE=F",
+   "side": "short",
+   "company": "Live Cattle Futures,Feb-2027",
+   "price": 218.85,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "ES=F",
    "side": "long",
-   "company": "Match Group, Inc.",
-   "price": 43.59,
+   "company": "E-Mini S&P 500 Dec 26",
+   "price": 7175.25,
    "agree": 5,
    "missing": [
     {
@@ -234,27 +338,10 @@
    ]
   },
   {
-   "ticker": "ES=F",
-   "side": "long",
-   "company": null,
-   "price": 7156.5,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
    "ticker": "ZS=F",
    "side": "long",
-   "company": null,
-   "price": 1259.0,
+   "company": "Soybean Futures,Jan-2027",
+   "price": 1262.0,
    "agree": 5,
    "missing": [
     {
@@ -271,7 +358,7 @@
    "ticker": "KC=F",
    "side": "short",
    "company": "Coffee Dec 26",
-   "price": 270.4,
+   "price": 271.05,
    "agree": 5,
    "missing": [
     {
@@ -280,7 +367,24 @@
     },
     {
      "k": "payoff",
-     "note": "Target 1 pays 0.8\u00d7 the risk from here."
+     "note": "Target 1 pays 0.9\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "ZM=F",
+   "side": "short",
+   "company": "Soybean Meal Futures",
+   "price": 339.5,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Distribution Phase D; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
     }
    ]
   }
@@ -293,12 +397,12 @@
   "avg_r": -1.0
  },
  "scanner_record": {
-  "graded": 52,
+  "graded": 53,
   "wins": 15,
-  "losses": 37
+  "losses": 38
  },
  "chain": {
-  "records": 8,
+  "records": 9,
   "ok": true
  }
 }
