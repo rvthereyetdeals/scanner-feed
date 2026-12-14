@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-14T03:12:13.125898+00:00",
+  "last_scan": "2026-12-14T04:36:24.747124+00:00",
   "setups": [
     {
       "ticker": "ANT",
@@ -5920,34 +5920,36 @@
     },
     {
       "ticker": "ES=F",
-      "price": 7108.75,
+      "price": 7110.5,
       "primary_tfs": [
+        "H4",
         "H2",
         "45m",
         "30m",
-        "15m"
+        "15m",
+        "3m"
       ],
-      "entry_tfs": [
-        "45m"
-      ],
-      "mtf_score": 5.2,
+      "entry_tfs": [],
+      "mtf_score": 5.9,
       "signals": [
         "Trendline Bounce",
-        "Inverted H&S",
+        "Order Block",
         "Bullish Engulf",
-        "Morning Star"
+        "Morning Star",
+        "Inverted H&S"
       ],
       "smc_signals": [
+        "HH/HL",
         "FVG",
         "Breaker",
+        "Demand Zone",
         "Trendline",
+        "Order Block",
         "Spring + trigger",
-        "Inv. H&S",
         "Engulfing",
         "Morning Star",
-        "Demand Zone",
-        "HH/HL",
-        "Liq. Grab",
+        "Inv. H&S",
+        "BOS \u2191",
         "Liq. Sweep (BULL)",
         "BOS \u00b7 CISD",
         "IFVG"
@@ -5968,16 +5970,16 @@
       ],
       "tech_summary": "Y: BOS confirmed \u00b7 6M: HH/HL uptrend, BOS confirmed \u00b7 3M: HH/HL uptrend",
       "entry_levels": {
-        "entry_low": 7107.0,
-        "entry_high": 7108.75,
-        "mean_threshold": 7107.875,
-        "stop": 7089.2281,
-        "t1": 7246.0484,
+        "entry_low": 7087.75,
+        "entry_high": 7090.75,
+        "mean_threshold": 7089.25,
+        "stop": 7069.9738,
+        "t1": 7246.4375,
         "t2": 7272.25,
-        "basis": "15m FVG",
+        "basis": "H4 FVG",
         "direction": "long",
         "entry_status": "in_zone",
-        "neckline": 7112.75
+        "neckline": 7110.625
       },
       "fundamentals": {
         "company_name": "E-Mini S&P 500 Dec 26",
@@ -5997,7 +5999,7 @@
       },
       "tv_ticker": "CME_MINI:ES1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-13T22:07:21.529535",
+      "timestamp": "2026-12-13T23:35:59.368926",
       "ict": {
         "by_tf": {
           "1m": {
@@ -6045,7 +6047,7 @@
             "verdict": "WAIT",
             "status_line": "SWEEP (3m) \u2014 waiting for BOS",
             "book_clues": [
-              "in_premium"
+              "in_discount"
             ]
           },
           "5m": {
@@ -6072,7 +6074,7 @@
             "verdict": "WAIT",
             "status_line": "SWEEP (5m) \u2014 waiting for BOS",
             "book_clues": [
-              "in_premium"
+              "in_discount"
             ]
           },
           "15m": {
@@ -6083,67 +6085,19 @@
               "midpoint": 7105.875,
               "range_pts": 31.75
             },
-            "sweep": {
-              "direction": "bullish",
-              "swept_level": 7090.0,
-              "depth_pts": 2.75,
-              "wick": 7087.25,
-              "timestamp": "2026-12-11T14:15:00-05:00"
-            },
-            "bos": {
-              "direction": "bullish",
-              "structure_level": 7116.25,
-              "bos_close": 7117.0,
-              "timestamp": "2026-12-13T20:00:00-05:00"
-            },
-            "ifvg": {
-              "direction": "bullish",
-              "top": 7094.25,
-              "bottom": 7085.25,
-              "midpoint": 7089.75,
-              "height": 9.0,
-              "formed_at": "2026-12-13T18:00:00-05:00"
-            },
-            "retrace": {
-              "status": "ABOVE_ZONE",
-              "current_price": 7108.75,
-              "zone_top": 7094.25,
-              "zone_bottom": 7085.25,
-              "zone_mid": 7089.75,
-              "pct_from_mid": 0.268,
-              "alert": false
-            },
-            "targets": [
-              {
-                "label": "Session High (BSL)",
-                "price": 7121.75,
-                "type": "liquidity"
-              }
-            ],
-            "stage": "IFVG_FORMED",
+            "sweep": null,
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "ACCUMULATION",
             "alert": false,
-            "verdict": "WAIT",
-            "status_line": "15m IFVG formed \u2014 waiting for retrace (bullish)",
+            "verdict": "SCANNING",
+            "status_line": "NO SWEEP (15m) \u2014 range building",
             "book_clues": [
-              "dalton_failed_auction_high",
+              "brooks_choch_up",
               "in_premium"
-            ],
-            "plan": {
-              "entry": 7089.75,
-              "entry_low": 7085.25,
-              "entry_high": 7094.25,
-              "stop": 7087.25,
-              "risk_pts": 2.5,
-              "targets": [
-                {
-                  "label": "Session High (BSL)",
-                  "price": 7121.75,
-                  "rr": 12.8
-                }
-              ],
-              "best_rr": 12.8,
-              "meets_1to2": true
-            }
+            ]
           },
           "30m": {
             "tf": "30m",
@@ -6232,11 +6186,11 @@
             },
             "retrace": {
               "status": "ABOVE_ZONE",
-              "current_price": 7108.75,
+              "current_price": 7110.5,
               "zone_top": 7090.0,
               "zone_bottom": 7087.75,
               "zone_mid": 7088.875,
-              "pct_from_mid": 0.28,
+              "pct_from_mid": 0.305,
               "alert": false
             },
             "targets": [
@@ -6247,7 +6201,7 @@
               },
               {
                 "label": "Equal Highs (BSL)",
-                "price": 7246.0484,
+                "price": 7246.4375,
                 "type": "liquidity"
               },
               {
@@ -6261,7 +6215,6 @@
             "verdict": "WAIT",
             "status_line": "1h IFVG formed \u2014 waiting for retrace (bullish)",
             "book_clues": [
-              "oops_long",
               "in_premium"
             ],
             "plan": {
@@ -6278,8 +6231,8 @@
                 },
                 {
                   "label": "Equal Highs (BSL)",
-                  "price": 7246.0484,
-                  "rr": 23.72
+                  "price": 7246.4375,
+                  "rr": 23.78
                 },
                 {
                   "label": "Swing High (BSL)",
@@ -6322,11 +6275,11 @@
             },
             "retrace": {
               "status": "ABOVE_ZONE",
-              "current_price": 7108.75,
+              "current_price": 7110.5,
               "zone_top": 7090.0,
               "zone_bottom": 7087.75,
               "zone_mid": 7088.875,
-              "pct_from_mid": 0.28,
+              "pct_from_mid": 0.305,
               "alert": false
             },
             "targets": [
@@ -6337,7 +6290,7 @@
               },
               {
                 "label": "Equal Highs (BSL)",
-                "price": 7246.0484,
+                "price": 7246.4375,
                 "type": "liquidity"
               },
               {
@@ -6351,7 +6304,6 @@
             "verdict": "WAIT",
             "status_line": "2h IFVG formed \u2014 waiting for retrace (bullish)",
             "book_clues": [
-              "oops_long",
               "in_premium"
             ],
             "plan": {
@@ -6368,8 +6320,8 @@
                 },
                 {
                   "label": "Equal Highs (BSL)",
-                  "price": 7246.0484,
-                  "rr": 23.72
+                  "price": 7246.4375,
+                  "rr": 23.78
                 },
                 {
                   "label": "Swing High (BSL)",
@@ -6412,11 +6364,11 @@
             },
             "retrace": {
               "status": "ABOVE_ZONE",
-              "current_price": 7108.75,
+              "current_price": 7110.75,
               "zone_top": 7090.0,
               "zone_bottom": 7087.75,
               "zone_mid": 7088.875,
-              "pct_from_mid": 0.28,
+              "pct_from_mid": 0.309,
               "alert": false
             },
             "targets": [
@@ -6427,7 +6379,7 @@
               },
               {
                 "label": "Equal Highs (BSL)",
-                "price": 7246.0484,
+                "price": 7246.4375,
                 "type": "liquidity"
               },
               {
@@ -6441,7 +6393,6 @@
             "verdict": "WAIT",
             "status_line": "3h IFVG formed \u2014 waiting for retrace (bullish)",
             "book_clues": [
-              "oops_long",
               "in_premium"
             ],
             "plan": {
@@ -6458,8 +6409,8 @@
                 },
                 {
                   "label": "Equal Highs (BSL)",
-                  "price": 7246.0484,
-                  "rr": 23.72
+                  "price": 7246.4375,
+                  "rr": 23.78
                 },
                 {
                   "label": "Swing High (BSL)",
@@ -6638,7 +6589,6 @@
           "sweep": [
             "3m",
             "5m",
-            "15m",
             "30m",
             "45m",
             "1h",
@@ -6648,13 +6598,11 @@
             "1d"
           ],
           "bos": [
-            "15m",
             "1h",
             "2h",
             "3h"
           ],
           "ifvg": [
-            "15m",
             "1h",
             "2h",
             "3h"
@@ -6666,12 +6614,16 @@
         "book_clues": {
           "in_discount": [
             "1m",
+            "3m",
+            "5m",
             "4h",
             "1d"
           ],
+          "brooks_choch_up": [
+            "15m",
+            "4h"
+          ],
           "in_premium": [
-            "3m",
-            "5m",
             "15m",
             "30m",
             "45m",
@@ -6685,19 +6637,10 @@
             "12mo"
           ],
           "dalton_failed_auction_high": [
-            "15m",
             "30m",
             "45m"
           ],
-          "oops_long": [
-            "1h",
-            "2h",
-            "3h"
-          ],
           "dalton_failed_auction_low": [
-            "4h"
-          ],
-          "brooks_choch_up": [
             "4h"
           ],
           "brooks_choch_down": [
@@ -6734,11 +6677,11 @@
         },
         "retrace": {
           "status": "ABOVE_ZONE",
-          "current_price": 7108.75,
+          "current_price": 7110.75,
           "zone_top": 7090.0,
           "zone_bottom": 7087.75,
           "zone_mid": 7088.875,
-          "pct_from_mid": 0.28,
+          "pct_from_mid": 0.309,
           "alert": false
         },
         "targets": [
@@ -6749,7 +6692,7 @@
           },
           {
             "label": "Equal Highs (BSL)",
-            "price": 7246.0484,
+            "price": 7246.4375,
             "type": "liquidity"
           },
           {
@@ -6774,8 +6717,8 @@
             },
             {
               "label": "Equal Highs (BSL)",
-              "price": 7246.0484,
-              "rr": 23.72
+              "price": 7246.4375,
+              "rr": 23.78
             },
             {
               "label": "Swing High (BSL)",
@@ -6798,7 +6741,9 @@
           "D"
         ],
         "ltf": [
-          "H2"
+          "H4",
+          "H2",
+          "5m"
         ]
       },
       "golden_reversal_short": true,
@@ -6808,8 +6753,7 @@
           "H4"
         ],
         "ltf": [
-          "5m",
-          "3m"
+          "1m"
         ]
       },
       "tech_conviction": 5,
@@ -6822,6 +6766,7 @@
       },
       "tech_tfs": [
         "D",
+        "H4",
         "H2",
         "H1",
         "45m",
@@ -6879,12 +6824,12 @@
         "seasonality_positive": false
       },
       "bear_verdict": "CLEAR",
-      "bear_score": 2,
+      "bear_score": 3,
       "bear_score_max": 7,
-      "bear_score_pct": 29,
+      "bear_score_pct": 43,
       "bear_checklist": {
         "tech_setup_bear": true,
-        "structure_down": false,
+        "structure_down": true,
         "rsi_overbought": false,
         "options_bearish": false,
         "price_above_maxpain": false,
@@ -6893,7 +6838,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "H2:FVG 45m:Demand 30m:HH/HL 30m:Demand \u00b7 RSI 40.48 \u00b7 Seasonal -1.6%",
+      "verdict_notes": "H4:HH/HL H4:Demand H4:FVG 45m:Demand \u00b7 RSI 40.56 \u00b7 Seasonal -1.6%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -6909,23 +6854,23 @@
       "signals_by_tf": {
         "BOS \u2191": [
           "Y",
-          "6M"
+          "6M",
+          "15m"
         ],
         "HH/HL": [
           "6M",
           "3M",
           "M",
           "H4",
-          "H1",
-          "30m"
+          "15m",
+          "3m"
         ],
         "Demand Zone": [
           "M",
           "H4",
+          "H1",
           "45m",
           "30m",
-          "15m",
-          "5m",
           "3m"
         ],
         "Trendline": [
@@ -6942,8 +6887,7 @@
           "1m"
         ],
         "Liq. Grab": [
-          "D",
-          "30m"
+          "D"
         ],
         "Breaker": [
           "D",
@@ -6957,17 +6901,22 @@
         "W / Double Bottom": [
           "D"
         ],
+        "FVG": [
+          "H4"
+        ],
         "Order Block": [
           "H4",
           "H3"
         ],
         "Spring + trigger": [
-          "H3",
-          "H2"
+          "H4"
         ],
-        "FVG": [
-          "H2",
-          "15m"
+        "Engulfing": [
+          "H4"
+        ],
+        "Morning Star": [
+          "H4",
+          "1m"
         ],
         "Inv. H&S": [
           "H2",
@@ -6978,26 +6927,18 @@
           "5m",
           "3m",
           "1m"
-        ],
-        "Engulfing": [
-          "H2",
-          "45m"
-        ],
-        "Morning Star": [
-          "H2"
         ]
       },
       "bear_signals_by_tf": {
         "Supply Grab": [
           "3M",
           "M",
-          "H1",
-          "15m"
+          "5m",
+          "3m"
         ],
         "Bearish Engulf": [
           "3M",
-          "M",
-          "5m"
+          "M"
         ],
         "Evening Star": [
           "M"
@@ -7017,7 +6958,8 @@
           "D",
           "H3",
           "H2",
-          "H1",
+          "15m",
+          "5m",
           "1m"
         ],
         "Bear Order Block": [
@@ -7049,13 +6991,13 @@
         ],
         "LH/LL": [
           "H3",
-          "3m"
+          "1m"
         ],
         "Upthrust / UTAD": [
-          "15m"
+          "5m",
+          "3m"
         ],
         "BOS \u2193": [
-          "5m",
           "3m"
         ]
       },
@@ -7064,8 +7006,8 @@
       "direction": "long",
       "wyckoff_cycle": "Reaccumulation",
       "wyckoff_phase": "E",
-      "wyckoff_conviction": 4,
-      "wyckoff_reason": "BUY \u2014 Reaccumulation \u00b7 Phase E (markup/markdown underway) \u00b7 conviction 4/10",
+      "wyckoff_conviction": 3,
+      "wyckoff_reason": "BUY \u2014 Reaccumulation \u00b7 Phase E (markup/markdown underway) \u00b7 conviction 3/10",
       "wyckoff_by_tf": {
         "Reaccumulation": [
           "Y",
@@ -7076,13 +7018,13 @@
           "H1",
           "45m",
           "30m",
-          "15m"
+          "15m",
+          "3m"
         ],
         "Distribution": [
           "M",
           "H3",
           "5m",
-          "3m",
           "1m"
         ]
       },
@@ -7130,11 +7072,8 @@
           "active": true,
           "tfs": [
             "D",
-            "H3",
-            "H2",
-            "45m",
-            "30m",
-            "3m"
+            "H4",
+            "1m"
           ],
           "note": "Effort (volume) confirming the upside result \u2014 bullish displacement"
         }
@@ -7145,7 +7084,7 @@
         "score_adj": 0,
         "clues": [
           "climax_volume_sc",
-          "jac_supply_line",
+          "vp_spring_reclaim_val",
           "weis_test_low_vol"
         ]
       },
@@ -7157,34 +7096,34 @@
     },
     {
       "ticker": "NQ=F",
-      "price": 26437.5,
+      "price": 26404.25,
       "primary_tfs": [
+        "H4",
         "H2",
         "45m",
-        "30m",
         "15m"
       ],
-      "entry_tfs": [
-        "45m"
-      ],
-      "mtf_score": 5.2,
+      "entry_tfs": [],
+      "mtf_score": 5.8,
       "signals": [
+        "Bullish Engulf",
         "Trendline Bounce",
         "Inverted H&S",
-        "Bullish Engulf"
+        "Morning Star"
       ],
       "smc_signals": [
         "Breaker",
+        "Demand Zone",
+        "Spring + trigger",
+        "Engulfing",
         "Trendline",
         "Inv. H&S",
+        "Morning Star",
         "HH/HL",
-        "Engulfing",
-        "Liq. Grab",
-        "Demand Zone",
-        "FVG",
-        "Liq. Sweep (BULL)",
+        "Liq. Sweep (BEAR)",
         "BOS \u00b7 CISD",
-        "IFVG"
+        "IFVG",
+        "Approaching IFVG"
       ],
       "bear_signals": [
         "Desc. Trendline",
@@ -7195,30 +7134,11 @@
         "Supply Zone",
         "LH/LL",
         "H&S",
-        "Bear Railway",
-        "Upthrust / UTAD",
         "BOS \u2193"
       ],
       "tech_summary": "Y: HH/HL uptrend, BOS confirmed \u00b7 6M: HH/HL uptrend, BOS confirmed \u00b7 3M: HH/HL uptrend",
-      "entry_levels": {
-        "entry_low": 26415.0,
-        "entry_high": 26437.5,
-        "mean_threshold": 26426.25,
-        "stop": 26348.9062,
-        "t1": 26966.25,
-        "t2": 27230.625,
-        "basis": "15m FVG",
-        "direction": "long",
-        "entry_status": "in_zone",
-        "neckline": 26415.5
-      },
-      "fundamentals": {
-        "company_name": "Nasdaq 100 Dec 26",
-        "w52_high": 31616.5,
-        "w52_low": 22961.5,
-        "sharpe_ratio": 0.16,
-        "health_kind": "company"
-      },
+      "entry_levels": {},
+      "fundamentals": {},
       "intrinsic_value": {},
       "fundamental_conviction": 0.0,
       "fundamental_grade": "F",
@@ -7230,7 +7150,7 @@
       },
       "tv_ticker": "CME_MINI:NQ1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-13T22:07:14.690523",
+      "timestamp": "2026-12-13T23:35:52.088011",
       "ict": {
         "by_tf": {
           "1m": {
@@ -7241,76 +7161,20 @@
               "midpoint": 26411.625,
               "range_pts": 91.75
             },
-            "sweep": {
-              "direction": "bearish",
-              "swept_level": 26457.5,
-              "depth_pts": 7.75,
-              "wick": 26465.25,
-              "timestamp": "2026-12-13T21:46:00-05:00"
-            },
-            "bos": {
-              "direction": "bearish",
-              "structure_level": 26443.25,
-              "bos_close": 26431.75,
-              "timestamp": "2026-12-13T21:54:00-05:00"
-            },
-            "ifvg": {
-              "direction": "bearish",
-              "top": 26463.75,
-              "bottom": 26458.5,
-              "midpoint": 26461.125,
-              "height": 5.25,
-              "formed_at": "2026-12-13T21:53:00-05:00"
-            },
-            "retrace": {
-              "status": "BELOW_ZONE",
-              "current_price": 26437.5,
-              "zone_top": 26463.75,
-              "zone_bottom": 26458.5,
-              "zone_mid": 26461.125,
-              "pct_from_mid": -0.089,
-              "alert": false
-            },
-            "targets": [
-              {
-                "label": "Swing Low (SSL)",
-                "price": 26436.75,
-                "type": "liquidity"
-              },
-              {
-                "label": "Session Low (SSL)",
-                "price": 26365.75,
-                "type": "liquidity"
-              }
-            ],
-            "stage": "IFVG_FORMED",
+            "sweep": null,
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "ACCUMULATION",
             "alert": false,
-            "verdict": "WAIT",
-            "status_line": "1m IFVG formed \u2014 waiting for retrace (bearish)",
+            "verdict": "SCANNING",
+            "status_line": "NO SWEEP (1m) \u2014 range building",
             "book_clues": [
-              "in_premium"
-            ],
-            "plan": {
-              "entry": 26461.125,
-              "entry_low": 26458.5,
-              "entry_high": 26463.75,
-              "stop": 26465.25,
-              "risk_pts": 4.125,
-              "targets": [
-                {
-                  "label": "Swing Low (SSL)",
-                  "price": 26436.75,
-                  "rr": 5.91
-                },
-                {
-                  "label": "Session Low (SSL)",
-                  "price": 26365.75,
-                  "rr": 23.12
-                }
-              ],
-              "best_rr": 23.12,
-              "meets_1to2": true
-            }
+              "dalton_failed_auction_low",
+              "oops_short",
+              "in_discount"
+            ]
           },
           "3m": {
             "tf": "3m",
@@ -7327,17 +7191,70 @@
               "wick": 26471.25,
               "timestamp": "2026-12-13T21:50:00-05:00"
             },
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "SWEPT",
+            "bos": {
+              "direction": "bearish",
+              "structure_level": 26436.75,
+              "bos_close": 26413.75,
+              "timestamp": "2026-12-13T21:55:00-05:00"
+            },
+            "ifvg": {
+              "direction": "bearish",
+              "top": 26426.75,
+              "bottom": 26403.0,
+              "midpoint": 26414.875,
+              "height": 23.75,
+              "formed_at": "2026-12-13T22:25:00-05:00"
+            },
+            "retrace": {
+              "status": "APPROACHING",
+              "current_price": 26404.25,
+              "zone_top": 26426.75,
+              "zone_bottom": 26403.0,
+              "zone_mid": 26414.875,
+              "pct_from_mid": -0.04,
+              "alert": false
+            },
+            "targets": [
+              {
+                "label": "Session Low (SSL)",
+                "price": 26329.25,
+                "type": "liquidity"
+              },
+              {
+                "label": "Swing Low (SSL)",
+                "price": 26262.5,
+                "type": "liquidity"
+              }
+            ],
+            "stage": "APPROACHING",
             "alert": false,
-            "verdict": "WAIT",
-            "status_line": "SWEEP (3m) \u2014 waiting for BOS",
+            "verdict": "WATCH",
+            "status_line": "APPROACHING \u2014 BEARISH 3m IFVG",
             "book_clues": [
-              "in_premium"
-            ]
+              "brooks_choch_down",
+              "in_discount"
+            ],
+            "plan": {
+              "entry": 26414.875,
+              "entry_low": 26403.0,
+              "entry_high": 26426.75,
+              "stop": 26471.25,
+              "risk_pts": 56.375,
+              "targets": [
+                {
+                  "label": "Session Low (SSL)",
+                  "price": 26329.25,
+                  "rr": 1.52
+                },
+                {
+                  "label": "Swing Low (SSL)",
+                  "price": 26262.5,
+                  "rr": 2.7
+                }
+              ],
+              "best_rr": 2.7,
+              "meets_1to2": true
+            }
           },
           "5m": {
             "tf": "5m",
@@ -7354,17 +7271,70 @@
               "wick": 26471.25,
               "timestamp": "2026-12-13T21:50:00-05:00"
             },
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "SWEPT",
+            "bos": {
+              "direction": "bearish",
+              "structure_level": 26436.75,
+              "bos_close": 26413.75,
+              "timestamp": "2026-12-13T21:55:00-05:00"
+            },
+            "ifvg": {
+              "direction": "bearish",
+              "top": 26426.75,
+              "bottom": 26403.0,
+              "midpoint": 26414.875,
+              "height": 23.75,
+              "formed_at": "2026-12-13T22:25:00-05:00"
+            },
+            "retrace": {
+              "status": "APPROACHING",
+              "current_price": 26404.25,
+              "zone_top": 26426.75,
+              "zone_bottom": 26403.0,
+              "zone_mid": 26414.875,
+              "pct_from_mid": -0.04,
+              "alert": false
+            },
+            "targets": [
+              {
+                "label": "Session Low (SSL)",
+                "price": 26329.25,
+                "type": "liquidity"
+              },
+              {
+                "label": "Swing Low (SSL)",
+                "price": 26262.5,
+                "type": "liquidity"
+              }
+            ],
+            "stage": "APPROACHING",
             "alert": false,
-            "verdict": "WAIT",
-            "status_line": "SWEEP (5m) \u2014 waiting for BOS",
+            "verdict": "WATCH",
+            "status_line": "APPROACHING \u2014 BEARISH 5m IFVG",
             "book_clues": [
-              "in_premium"
-            ]
+              "brooks_choch_down",
+              "in_discount"
+            ],
+            "plan": {
+              "entry": 26414.875,
+              "entry_low": 26403.0,
+              "entry_high": 26426.75,
+              "stop": 26471.25,
+              "risk_pts": 56.375,
+              "targets": [
+                {
+                  "label": "Session Low (SSL)",
+                  "price": 26329.25,
+                  "rr": 1.52
+                },
+                {
+                  "label": "Swing Low (SSL)",
+                  "price": 26262.5,
+                  "rr": 2.7
+                }
+              ],
+              "best_rr": 2.7,
+              "meets_1to2": true
+            }
           },
           "15m": {
             "tf": "15m",
@@ -7383,9 +7353,9 @@
             },
             "bos": {
               "direction": "bullish",
-              "structure_level": 26400.5,
-              "bos_close": 26441.5,
-              "timestamp": "2026-12-13T18:15:00-05:00"
+              "structure_level": 26372.75,
+              "bos_close": 26387.5,
+              "timestamp": "2026-12-13T18:00:00-05:00"
             },
             "ifvg": {
               "direction": "bullish",
@@ -7397,17 +7367,17 @@
             },
             "retrace": {
               "status": "ABOVE_ZONE",
-              "current_price": 26437.5,
+              "current_price": 26404.25,
               "zone_top": 26365.75,
               "zone_bottom": 26361.25,
               "zone_mid": 26363.5,
-              "pct_from_mid": 0.281,
+              "pct_from_mid": 0.155,
               "alert": false
             },
             "targets": [
               {
                 "label": "Equal Highs (BSL)",
-                "price": 26476.1905,
+                "price": 26458.1912,
                 "type": "liquidity"
               },
               {
@@ -7421,7 +7391,6 @@
             "verdict": "WAIT",
             "status_line": "15m IFVG formed \u2014 waiting for retrace (bullish)",
             "book_clues": [
-              "dalton_failed_auction_high",
               "in_premium"
             ],
             "plan": {
@@ -7433,8 +7402,8 @@
               "targets": [
                 {
                   "label": "Equal Highs (BSL)",
-                  "price": 26476.1905,
-                  "rr": 1.31
+                  "price": 26458.1912,
+                  "rr": 1.1
                 },
                 {
                   "label": "Session High (BSL)",
@@ -7475,7 +7444,6 @@
             "verdict": "WAIT",
             "status_line": "BOS (30m) \u2014 waiting for IFVG",
             "book_clues": [
-              "dalton_failed_auction_high",
               "in_premium"
             ]
           },
@@ -7508,7 +7476,6 @@
             "verdict": "WAIT",
             "status_line": "BOS (45m) \u2014 waiting for IFVG",
             "book_clues": [
-              "dalton_failed_auction_high",
               "in_premium"
             ]
           },
@@ -7541,7 +7508,6 @@
             "verdict": "WAIT",
             "status_line": "BOS (1h) \u2014 waiting for IFVG",
             "book_clues": [
-              "turtle_soup_short",
               "in_discount"
             ]
           },
@@ -7574,7 +7540,6 @@
             "verdict": "WAIT",
             "status_line": "BOS (2h) \u2014 waiting for IFVG",
             "book_clues": [
-              "turtle_soup_short",
               "in_discount"
             ]
           },
@@ -7607,7 +7572,6 @@
             "verdict": "WAIT",
             "status_line": "BOS (3h) \u2014 waiting for IFVG",
             "book_clues": [
-              "turtle_soup_short",
               "in_discount"
             ]
           },
@@ -7781,7 +7745,6 @@
         },
         "found_on": {
           "sweep": [
-            "1m",
             "3m",
             "5m",
             "15m",
@@ -7794,7 +7757,8 @@
             "1wk"
           ],
           "bos": [
-            "1m",
+            "3m",
+            "5m",
             "15m",
             "30m",
             "45m",
@@ -7804,18 +7768,41 @@
             "4h"
           ],
           "ifvg": [
-            "1m",
+            "3m",
+            "5m",
             "15m"
           ],
           "entry_zone": [],
-          "approaching": [],
+          "approaching": [
+            "3m",
+            "5m"
+          ],
           "invalidated": []
         },
         "book_clues": {
-          "in_premium": [
+          "dalton_failed_auction_low": [
+            "1m"
+          ],
+          "oops_short": [
+            "1m"
+          ],
+          "in_discount": [
             "1m",
             "3m",
             "5m",
+            "1h",
+            "2h",
+            "3h",
+            "4h",
+            "1d",
+            "1wk"
+          ],
+          "brooks_choch_down": [
+            "3m",
+            "5m",
+            "1mo"
+          ],
+          "in_premium": [
             "15m",
             "30m",
             "45m",
@@ -7824,106 +7811,87 @@
             "6mo",
             "12mo"
           ],
-          "dalton_failed_auction_high": [
-            "15m",
-            "30m",
-            "45m",
-            "1mo"
-          ],
-          "turtle_soup_short": [
-            "1h",
-            "2h",
-            "3h"
-          ],
-          "in_discount": [
-            "1h",
-            "2h",
-            "3h",
-            "4h",
-            "1d",
-            "1wk"
-          ],
           "brooks_choch_up": [
             "4h"
           ],
-          "brooks_choch_down": [
+          "dalton_failed_auction_high": [
             "1mo"
           ]
         },
-        "primary_tf": "15m",
+        "primary_tf": "5m",
         "session": {
-          "high": 26537.0,
+          "high": 26465.25,
           "low": 26329.25,
-          "midpoint": 26433.125,
-          "range_pts": 207.75
+          "midpoint": 26397.25,
+          "range_pts": 136.0
         },
         "sweep": {
-          "direction": "bullish",
-          "swept_level": 26329.25,
-          "depth_pts": 52.0,
-          "wick": 26277.25,
-          "timestamp": "2026-12-11T16:00:00-05:00"
+          "direction": "bearish",
+          "swept_level": 26465.25,
+          "depth_pts": 6.0,
+          "wick": 26471.25,
+          "timestamp": "2026-12-13T21:50:00-05:00"
         },
         "bos": {
-          "direction": "bullish",
-          "structure_level": 26400.5,
-          "bos_close": 26441.5,
-          "timestamp": "2026-12-13T18:15:00-05:00"
+          "direction": "bearish",
+          "structure_level": 26436.75,
+          "bos_close": 26413.75,
+          "timestamp": "2026-12-13T21:55:00-05:00"
         },
         "ifvg": {
-          "direction": "bullish",
-          "top": 26365.75,
-          "bottom": 26361.25,
-          "midpoint": 26363.5,
-          "height": 4.5,
-          "formed_at": "2026-12-13T18:00:00-05:00"
+          "direction": "bearish",
+          "top": 26426.75,
+          "bottom": 26403.0,
+          "midpoint": 26414.875,
+          "height": 23.75,
+          "formed_at": "2026-12-13T22:25:00-05:00"
         },
         "retrace": {
-          "status": "ABOVE_ZONE",
-          "current_price": 26437.5,
-          "zone_top": 26365.75,
-          "zone_bottom": 26361.25,
-          "zone_mid": 26363.5,
-          "pct_from_mid": 0.281,
+          "status": "APPROACHING",
+          "current_price": 26404.25,
+          "zone_top": 26426.75,
+          "zone_bottom": 26403.0,
+          "zone_mid": 26414.875,
+          "pct_from_mid": -0.04,
           "alert": false
         },
         "targets": [
           {
-            "label": "Equal Highs (BSL)",
-            "price": 26476.1905,
+            "label": "Session Low (SSL)",
+            "price": 26329.25,
             "type": "liquidity"
           },
           {
-            "label": "Session High (BSL)",
-            "price": 26537.0,
+            "label": "Swing Low (SSL)",
+            "price": 26262.5,
             "type": "liquidity"
           }
         ],
-        "stage": "IFVG_FORMED",
+        "stage": "APPROACHING",
         "alert": false,
         "plan": {
-          "entry": 26363.5,
-          "entry_low": 26361.25,
-          "entry_high": 26365.75,
-          "stop": 26277.25,
-          "risk_pts": 86.25,
+          "entry": 26414.875,
+          "entry_low": 26403.0,
+          "entry_high": 26426.75,
+          "stop": 26471.25,
+          "risk_pts": 56.375,
           "targets": [
             {
-              "label": "Equal Highs (BSL)",
-              "price": 26476.1905,
-              "rr": 1.31
+              "label": "Session Low (SSL)",
+              "price": 26329.25,
+              "rr": 1.52
             },
             {
-              "label": "Session High (BSL)",
-              "price": 26537.0,
-              "rr": 2.01
+              "label": "Swing Low (SSL)",
+              "price": 26262.5,
+              "rr": 2.7
             }
           ],
-          "best_rr": 2.01,
+          "best_rr": 2.7,
           "meets_1to2": true
         },
-        "verdict": "WAIT",
-        "status_line": "15m IFVG formed \u2014 waiting for retrace (bullish)"
+        "verdict": "WATCH",
+        "status_line": "APPROACHING \u2014 BEARISH 5m IFVG"
       },
       "golden_entry": false,
       "golden_spring": false,
@@ -7931,11 +7899,14 @@
       "golden_reversal": true,
       "golden_reversal_tfs": {
         "htf": [
-          "D"
+          "D",
+          "H4"
         ],
         "ltf": [
+          "H4",
           "H3",
-          "H2"
+          "H2",
+          "15m"
         ]
       },
       "golden_reversal_short": true,
@@ -7947,10 +7918,11 @@
           "H4"
         ],
         "ltf": [
-          "5m"
+          "5m",
+          "3m"
         ]
       },
-      "tech_conviction": 5,
+      "tech_conviction": 7,
       "tech_pillars": {
         "line_pattern": true,
         "candle": true,
@@ -7960,6 +7932,7 @@
       },
       "tech_tfs": [
         "D",
+        "H4",
         "H3",
         "H2",
         "H1",
@@ -7971,7 +7944,7 @@
         "1m"
       ],
       "golden_technical": false,
-      "ict_conviction": 8,
+      "ict_conviction": 9,
       "ict_pillars": {
         "sweep": true,
         "bos": true,
@@ -7985,10 +7958,7 @@
       "golden_setup": false,
       "tech_elite": false,
       "tech_entry_live": false,
-      "tech_rev_stack_tfs": [
-        "15m",
-        "3m"
-      ],
+      "tech_rev_stack_tfs": [],
       "tech_rev_stack_htf": 0,
       "tech_ltf_confirm_tfs": [],
       "tech_entry_timing": "retest",
@@ -8032,7 +8002,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "45m:HH/HL 30m:HH/HL 30m:Demand 30m:LiqGrab \u00b7 RSI 46.58 \u00b7 Seasonal -2.4%",
+      "verdict_notes": "H4:Demand 45m:HH/HL 45m:Demand \u00b7 RSI 46.26 \u00b7 Seasonal -2.4%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -8042,7 +8012,7 @@
       "analyst": {},
       "seasonality": {
         "month": 12,
-        "hist_avg_return_pct": -2.35,
+        "hist_avg_return_pct": -2.38,
         "historically_positive": false
       },
       "signals_by_tf": {
@@ -8052,7 +8022,8 @@
           "3M",
           "M",
           "45m",
-          "30m"
+          "30m",
+          "5m"
         ],
         "BOS \u2191": [
           "Y",
@@ -8074,10 +8045,8 @@
           "W",
           "H4",
           "H1",
-          "30m",
-          "15m",
-          "5m",
-          "3m"
+          "45m",
+          "30m"
         ],
         "Trendline": [
           "M",
@@ -8093,10 +8062,11 @@
         ],
         "Liq. Grab": [
           "D",
-          "30m"
+          "5m"
         ],
         "Wyckoff Spring": [
-          "D"
+          "D",
+          "3m"
         ],
         "Inv. H&S": [
           "D",
@@ -8110,13 +8080,13 @@
           "1m"
         ],
         "Spring + trigger": [
-          "H3"
+          "H4"
         ],
         "Engulfing": [
-          "45m"
+          "H4"
         ],
-        "FVG": [
-          "15m"
+        "Morning Star": [
+          "H2"
         ]
       },
       "bear_signals_by_tf": {
@@ -8139,8 +8109,8 @@
         "Supply Grab": [
           "3M",
           "M",
-          "H2",
-          "H1",
+          "H4",
+          "H3",
           "15m"
         ],
         "Bear Breaker": [
@@ -8158,20 +8128,22 @@
           "M"
         ],
         "Bearish Engulf": [
-          "M",
-          "5m"
+          "M"
         ],
         "Supply Zone": [
           "D",
           "H3",
           "H2",
-          "45m",
+          "15m",
+          "5m",
+          "3m",
           "1m"
         ],
         "LH/LL": [
           "H4",
           "H3",
-          "H2"
+          "H2",
+          "1m"
         ],
         "H&S": [
           "H4",
@@ -8185,15 +8157,7 @@
           "3m",
           "1m"
         ],
-        "Bear Railway": [
-          "H1"
-        ],
-        "Upthrust / UTAD": [
-          "45m",
-          "15m"
-        ],
         "BOS \u2193": [
-          "5m",
           "3m"
         ]
       },
@@ -8202,8 +8166,8 @@
       "direction": "long",
       "wyckoff_cycle": "Reaccumulation",
       "wyckoff_phase": "D",
-      "wyckoff_conviction": 6,
-      "wyckoff_reason": "BUY \u2014 Reaccumulation \u00b7 Phase D (trend leaving the range) \u00b7 conviction 6/10",
+      "wyckoff_conviction": 3,
+      "wyckoff_reason": "BUY \u2014 Reaccumulation \u00b7 Phase D (trend leaving the range) \u00b7 conviction 3/10",
       "wyckoff_by_tf": {
         "Reaccumulation": [
           "Y",
@@ -8213,14 +8177,16 @@
           "W",
           "D",
           "H4",
+          "H2",
           "H1",
           "45m",
           "30m",
-          "15m"
+          "5m"
         ],
         "Distribution": [
           "H3",
-          "5m",
+          "15m",
+          "3m",
           "1m"
         ]
       },
@@ -8240,9 +8206,7 @@
             "H1",
             "45m",
             "30m",
-            "15m",
-            "5m",
-            "3m"
+            "5m"
           ],
           "note": "Demand is absorbing supply at the lows \u2014 buyers in control, price rising"
         },
@@ -8271,8 +8235,9 @@
           "tfs": [
             "W",
             "D",
-            "45m",
-            "30m",
+            "H4",
+            "H2",
+            "5m",
             "1m"
           ],
           "note": "Effort (volume) confirming the upside result \u2014 bullish displacement"
@@ -8280,16 +8245,17 @@
       },
       "wyckoff_volume": {
         "confirms": true,
-        "contradicts": false,
-        "score_adj": 0,
+        "contradicts": true,
+        "score_adj": -2,
         "clues": [
           "climax_volume_sc",
           "jac_supply_line",
           "shortening_thrust_down",
-          "vp_spring_reclaim_val"
+          "vp_spring_reclaim_val",
+          "vsa_no_supply"
         ]
       },
-      "wyckoff_rs_vs_spy": -6.74,
+      "wyckoff_rs_vs_spy": null,
       "wyckoff_pf_target": 31406.7875,
       "wyckoff_pf_cols": 8,
       "first_seen": "2026-12-13T20:39:02.590271",
