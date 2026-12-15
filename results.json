@@ -1,24 +1,31 @@
 {
-  "last_scan": "2026-12-15T21:33:55.039020+00:00",
+  "last_scan": "2026-12-15T21:36:56.380419+00:00",
   "setups": [
     {
       "ticker": "ANGX",
-      "price": 4.62,
+      "price": 4.63,
       "primary_tfs": [
-        "H4"
+        "H4",
+        "45m"
       ],
       "entry_tfs": [
         "45m"
       ],
-      "mtf_score": 4.0,
+      "mtf_score": 4.4,
       "signals": [
-        "Inverted H&S"
+        "Inverted H&S",
+        "Trendline Bounce",
+        "Bullish Engulf",
+        "Railway Tracks"
       ],
       "smc_signals": [
         "HH/HL",
         "Breaker",
         "Demand Zone",
         "Inv. H&S",
+        "Trendline",
+        "Engulfing",
+        "Railway",
         "Liq. Sweep (BULL)",
         "BOS \u00b7 CISD"
       ],
@@ -30,22 +37,24 @@
         "Upthrust / UTAD",
         "Supply Zone",
         "H&S",
+        "UTAD + trigger",
+        "Bearish Engulf",
+        "BOS \u2193",
         "Bear Order Block",
-        "Bear Railway",
         "LH/LL",
-        "BOS \u2193"
+        "Bear FVG"
       ],
       "tech_summary": "W: HH/HL uptrend, breaker block support \u00b7 D: breaker block support, at demand zone \u00b7 H4: HH/HL uptrend, breaker block support",
       "entry_levels": {
-        "entry_low": 4.3052,
-        "entry_high": 4.49,
-        "mean_threshold": 4.3976,
-        "stop": 4.2128,
-        "t1": 5.1744,
-        "t2": 5.4516,
-        "basis": "D Order Block",
+        "entry_low": 4.615,
+        "entry_high": 4.63,
+        "mean_threshold": 4.6225,
+        "stop": 4.6034,
+        "t1": 4.7226,
+        "t2": 4.7689,
+        "basis": "1m FVG",
         "direction": "long",
-        "entry_status": "wait_for_retest",
+        "entry_status": "in_zone",
         "neckline": 4.6387
       },
       "fundamentals": {
@@ -109,8 +118,8 @@
         "street": 6.7
       },
       "tv_ticker": "ANGX",
-      "session": "CLOSE DASH",
-      "timestamp": "2026-12-15T16:02:49.299990",
+      "session": "AFTER HOURS",
+      "timestamp": "2026-12-15T16:36:53.056389",
       "ict": {
         "by_tf": {
           "1m": {
@@ -137,6 +146,7 @@
             "verdict": "WAIT",
             "status_line": "SWEEP (1m) \u2014 waiting for BOS",
             "book_clues": [
+              "displacement_up_volume",
               "brooks_choch_up",
               "in_premium"
             ]
@@ -166,6 +176,7 @@
             "status_line": "SWEEP (3m) \u2014 waiting for BOS",
             "book_clues": [
               "displacement_up_volume",
+              "displacement_down_volume",
               "in_discount"
             ]
           },
@@ -194,6 +205,7 @@
             "status_line": "SWEEP (5m) \u2014 waiting for BOS",
             "book_clues": [
               "displacement_up_volume",
+              "displacement_down_volume",
               "in_discount"
             ]
           },
@@ -257,17 +269,17 @@
             },
             "retrace": {
               "status": "BEYOND",
-              "current_price": 4.62,
+              "current_price": 4.63,
               "zone_top": 4.71,
               "zone_bottom": 4.675,
               "zone_mid": 4.6925,
-              "pct_from_mid": -1.545,
+              "pct_from_mid": -1.332,
               "alert": false
             },
             "targets": [
               {
                 "label": "Swing High (BSL)",
-                "price": 4.625,
+                "price": 4.67,
                 "type": "liquidity"
               },
               {
@@ -343,17 +355,17 @@
             },
             "retrace": {
               "status": "BEYOND",
-              "current_price": 4.62,
+              "current_price": 4.63,
               "zone_top": 4.71,
               "zone_bottom": 4.675,
               "zone_mid": 4.6925,
-              "pct_from_mid": -1.545,
+              "pct_from_mid": -1.332,
               "alert": false
             },
             "targets": [
               {
                 "label": "Swing High (BSL)",
-                "price": 4.625,
+                "price": 4.67,
                 "type": "liquidity"
               },
               {
@@ -620,6 +632,11 @@
           ]
         },
         "book_clues": {
+          "displacement_up_volume": [
+            "1m",
+            "3m",
+            "5m"
+          ],
           "brooks_choch_up": [
             "1m",
             "4h",
@@ -637,7 +654,7 @@
             "1d",
             "1wk"
           ],
-          "displacement_up_volume": [
+          "displacement_down_volume": [
             "3m",
             "5m"
           ],
@@ -709,7 +726,8 @@
         ],
         "ltf": [
           "H4",
-          "H3"
+          "H3",
+          "1m"
         ]
       },
       "golden_reversal_short": true,
@@ -718,6 +736,8 @@
           "D"
         ],
         "ltf": [
+          "H1",
+          "30m",
           "15m",
           "5m"
         ]
@@ -765,6 +785,7 @@
       "tech_rev_stack_htf": 1,
       "tech_ltf_confirm_tfs": [
         "15m",
+        "5m",
         "3m"
       ],
       "tech_entry_timing": "retest",
@@ -772,7 +793,7 @@
       "ict_entry_live": false,
       "wyckoff_elite": false,
       "wyckoff_entry_live": false,
-      "rvol": 5.9,
+      "rvol": 5.53,
       "in_killzone": true,
       "session_weight": 1.0,
       "session_label": "Prime PM",
@@ -808,7 +829,7 @@
         "analyst_target_downside": false,
         "seasonality_negative": true
       },
-      "verdict_notes": "H4:HH/HL H4:Demand \u00b7 RSI 63.16 \u00b7 P/C 0.04 \u00b7 MaxPain $3.50 \u00b7 Call wall $4 (2026-12-18) \u00b7 Target $8.20 (+77%) \u00b7 Seasonal -2.6%",
+      "verdict_notes": "H4:HH/HL H4:Demand 45m:Demand \u00b7 RSI 63.16 \u00b7 P/C 0.04 \u00b7 MaxPain $3.50 \u00b7 Call wall $4 (2026-12-18) \u00b7 Target $8.20 (+77%) \u00b7 Seasonal -2.6%",
       "entry_note": "",
       "options_flow": {
         "total_call_oi": 18313,
@@ -873,21 +894,7 @@
         "theta": -0.002,
         "vega": 0.012
       },
-      "best_contract": {
-        "no_play": {
-          "best_roi_pct": null,
-          "reason": "Price hasn't come back to the entry zone yet ($4.3052\u2013$4.49). Wait for the retest; buying options now would be chasing."
-        },
-        "inputs": {
-          "ticker": "ANGX",
-          "side": "call",
-          "spot": 4.62,
-          "target": 5.17,
-          "horizon_days": 90,
-          "target_move_pct": 12.0
-        },
-        "target_label": "T1"
-      },
+      "best_contract": {},
       "pivots": {},
       "analyst": {
         "target_mean": 8.2,
@@ -926,7 +933,6 @@
           "D",
           "H4",
           "45m",
-          "30m",
           "5m",
           "3m"
         ],
@@ -954,13 +960,20 @@
           "3m",
           "1m"
         ],
+        "Liq. Grab": [
+          "H1",
+          "15m"
+        ],
         "Engulfing": [
           "45m"
         ],
         "Railway": [
           "45m"
         ],
-        "BOS \u2191": [
+        "Morning Star": [
+          "5m"
+        ],
+        "FVG": [
           "1m"
         ]
       },
@@ -1002,13 +1015,13 @@
           "H3",
           "H2",
           "H1",
-          "45m",
-          "30m"
+          "45m"
         ],
         "Supply Zone": [
           "H3",
           "H2",
           "H1",
+          "30m",
           "15m",
           "1m"
         ],
@@ -1023,19 +1036,26 @@
           "3m",
           "1m"
         ],
+        "UTAD + trigger": [
+          "H1"
+        ],
+        "Bearish Engulf": [
+          "H1"
+        ],
+        "BOS \u2193": [
+          "30m"
+        ],
         "Bear Order Block": [
           "30m",
           "15m",
           "5m",
           "3m"
         ],
-        "Bear Railway": [
-          "30m"
-        ],
         "LH/LL": [
-          "15m"
+          "15m",
+          "5m"
         ],
-        "BOS \u2193": [
+        "Bear FVG": [
           "15m"
         ]
       },
@@ -1052,9 +1072,9 @@
       },
       "direction": "long",
       "wyckoff_cycle": "Reaccumulation",
-      "wyckoff_phase": "E",
+      "wyckoff_phase": "B",
       "wyckoff_conviction": 3,
-      "wyckoff_reason": "BUY \u2014 Reaccumulation \u00b7 Phase E (markup/markdown underway) \u00b7 conviction 3/10",
+      "wyckoff_reason": "BUY \u2014 Reaccumulation \u00b7 Phase B (cause building inside the range) \u00b7 conviction 3/10",
       "wyckoff_by_tf": {
         "Reaccumulation": [
           "M",
@@ -1063,12 +1083,12 @@
           "H4",
           "H2",
           "45m",
-          "30m",
           "5m",
           "3m",
           "1m"
         ],
         "Distribution": [
+          "30m",
           "15m"
         ]
       },
@@ -1082,8 +1102,9 @@
             "H4",
             "H3",
             "H2",
+            "H1",
             "45m",
-            "30m",
+            "15m",
             "5m",
             "3m",
             "1m"
@@ -1111,6 +1132,7 @@
         "effort_result": {
           "active": true,
           "tfs": [
+            "H1",
             "45m",
             "15m",
             "5m",
@@ -1130,7 +1152,7 @@
           "vp_spring_reclaim_val"
         ]
       },
-      "wyckoff_rs_vs_spy": 22.13,
+      "wyckoff_rs_vs_spy": 22.43,
       "wyckoff_pf_target": 4.9875,
       "wyckoff_pf_cols": 11,
       "first_seen": "2026-12-14T10:13:02.833726",
@@ -6181,7 +6203,13 @@
       ],
       "tech_summary": "Y: BOS confirmed \u00b7 6M: HH/HL uptrend, BOS confirmed \u00b7 3M: HH/HL uptrend",
       "entry_levels": {},
-      "fundamentals": {},
+      "fundamentals": {
+        "company_name": "E-Mini S&P 500 Dec 26",
+        "w52_high": 7897.5,
+        "w52_low": 6353.25,
+        "sharpe_ratio": -0.07,
+        "health_kind": "company"
+      },
       "intrinsic_value": {},
       "fundamental_conviction": 0.0,
       "fundamental_grade": "F",
@@ -6995,7 +7023,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "3M:HH/HL M:HH/HL M:Demand W:HH/HL \u00b7 RSI 34.17 \u00b7 Seasonal -2.0%",
+      "verdict_notes": "3M:HH/HL M:HH/HL M:Demand W:HH/HL \u00b7 RSI 33.92 \u00b7 Seasonal -2.0%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -7005,7 +7033,7 @@
       "analyst": {},
       "seasonality": {
         "month": 12,
-        "hist_avg_return_pct": -2.02,
+        "hist_avg_return_pct": -2.04,
         "historically_positive": false
       },
       "signals_by_tf": {
@@ -25111,7 +25139,13 @@
         "entry_status": "wait_for_retest",
         "neckline": 26094.75
       },
-      "fundamentals": {},
+      "fundamentals": {
+        "company_name": "Nasdaq 100 Dec 26",
+        "w52_high": 31616.5,
+        "w52_low": 22961.5,
+        "sharpe_ratio": 0.1,
+        "health_kind": "company"
+      },
       "intrinsic_value": {},
       "fundamental_conviction": 0.0,
       "fundamental_grade": "F",
@@ -26083,7 +26117,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "RSI 48.08 \u00b7 Seasonal -2.7%",
+      "verdict_notes": "RSI 47.86 \u00b7 Seasonal -2.7%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -26107,7 +26141,7 @@
       "analyst": {},
       "seasonality": {
         "month": 12,
-        "hist_avg_return_pct": -2.67,
+        "hist_avg_return_pct": -2.7,
         "historically_positive": false
       },
       "signals_by_tf": {
@@ -58805,31 +58839,68 @@
       },
       "fundamentals": {
         "company_name": "Amazon.com, Inc.",
+        "ceo": "Andrew R. Jassy",
         "w52_high": 287.2,
         "w52_low": 196.0,
         "market_cap": "$2.7T",
+        "sector": "Consumer Cyclical",
         "pe_ratio": 20.0,
+        "peg_ratio": 0.55,
+        "eps": 12.57,
+        "gross_margin": 51.37,
+        "operating_margin": 13.09,
+        "profit_margin": 16.9,
+        "ebitda_margin": 23.04,
+        "roe": 27.42,
+        "roa": 6.62,
+        "debt_to_equity": 0.5,
+        "current_ratio": 0.99,
         "price_to_book": 4.42,
+        "price_to_sales": 3.4,
+        "fcf": "-$34.7B",
+        "beta": 1.46,
         "sharpe_ratio": 0.39,
+        "alpha": 14.59,
+        "earnings_yield": 6.27,
+        "roc": 6.62,
+        "magic_formula_grade": "D",
+        "owner_earnings": "-$34.7B",
+        "fcf_margin": -4.36,
+        "roic": 10.25,
+        "owner_earnings_yield": -1.28,
         "health_kind": "company",
         "share_count_change": 1.3,
-        "net_cash_raw": -29958000000,
-        "net_cash": "-$30.0B",
-        "debt_to_equity": 0.37,
+        "net_cash_raw": -190614994944,
+        "net_cash": "-$190.6B",
         "interest_coverage": 43.8,
+        "cash_runway_years": 3.3,
         "altman_z": 5.72,
         "altman_zone": "safe",
         "piotroski": 6,
+        "revenue_growth": 12.1,
+        "earnings_growth": -3.1,
+        "fcf_yield": -1.28,
+        "analyst_rating": "Strong Buy",
         "earnings_date": "Feb 4"
       },
-      "intrinsic_value": {},
-      "fundamental_conviction": 5.4,
-      "fundamental_grade": "B",
+      "intrinsic_value": {
+        "iv": 195.49,
+        "price_to_iv": 1.283,
+        "upside_pct": -22.1,
+        "discount_pct": 0,
+        "methods_used": 2,
+        "low_confidence": false,
+        "undervalued": false,
+        "ev_ebitda_iv": 210.93,
+        "pe_iv": 180.06
+      },
+      "fundamental_conviction": 4.5,
+      "fundamental_grade": "C",
       "fundamental_sub_scores": {
-        "cheap": 5.0,
-        "good_business": null,
-        "healthy": 7.5,
-        "street": 2.5
+        "cheap": 4.2,
+        "good_business": 3.6,
+        "healthy": 5.6,
+        "street": 4.4
       },
       "tv_ticker": "AMZN",
       "session": "AFTER HOURS",
@@ -59674,29 +59745,53 @@
             "strike": 265.0,
             "oi": 2820
           },
+          "2026-12-18": {
+            "strike": 300.0,
+            "oi": 40462
+          },
           "2026-12-21": {
             "strike": 260.0,
             "oi": 334
+          },
+          "2026-12-23": {
+            "strike": 260.0,
+            "oi": 75
           }
         }
       },
-      "best_option": {},
+      "best_option": {
+        "type": "put",
+        "strike": 255.0,
+        "expiry": "2027-02-19",
+        "dte": 66,
+        "ask": 18.8,
+        "bid": 18.5,
+        "cost": 1880.0,
+        "open_interest": 2891,
+        "volume": 156,
+        "iv": 38.6,
+        "breakeven": 236.2,
+        "delta": -0.485,
+        "gamma": 0.0097,
+        "theta": -0.105,
+        "vega": 0.425
+      },
       "value_option": {
         "type": "put",
-        "strike": 410.0,
-        "expiry": "2028-12-15",
-        "dte": 731,
-        "ask": 163.35,
-        "bid": 155.0,
-        "cost": 16335.0,
-        "open_interest": 578,
+        "strike": 370.0,
+        "expiry": "2027-12-17",
+        "dte": 367,
+        "ask": 121.35,
+        "bid": 117.8,
+        "cost": 12135.0,
+        "open_interest": 3091,
         "volume": 1,
-        "iv": 25.1,
-        "breakeven": 246.65,
-        "delta": -0.822,
-        "gamma": 0.0029,
-        "theta": 0.03,
-        "vega": 0.925
+        "iv": 25.7,
+        "breakeven": 248.65,
+        "delta": -0.882,
+        "gamma": 0.0031,
+        "theta": 0.027,
+        "vega": 0.498
       },
       "best_contract": {
         "budget_picks": {
@@ -59900,6 +59995,60 @@
           {
             "type": "put",
             "strike": 275.0,
+            "dte": 276,
+            "bid": 41.95,
+            "ask": 43.1,
+            "mid": 42.53,
+            "cost": 4252.5,
+            "spread_pct": 2.7,
+            "open_interest": 585,
+            "volume": 28,
+            "iv": 32.4,
+            "iv_at_target": 31.4,
+            "breakeven": 232.47,
+            "delta": -0.52,
+            "gamma": 0.0056,
+            "theta": -0.028,
+            "vega": 0.869,
+            "value_at_target": 31.93,
+            "roi_pct": -24.9,
+            "req_vol_pct": 2.5,
+            "edge_ratio": 0.08,
+            "cheap": false,
+            "target_vs_breakeven": -5.6,
+            "theta_ratio": 1.5,
+            "expiry": "2027-09-17"
+          },
+          {
+            "type": "put",
+            "strike": 270.0,
+            "dte": 402,
+            "bid": 43.8,
+            "ask": 44.85,
+            "mid": 44.33,
+            "cost": 4432.5,
+            "spread_pct": 2.4,
+            "open_interest": 2104,
+            "volume": 31,
+            "iv": 31.7,
+            "iv_at_target": 31.1,
+            "breakeven": 225.68,
+            "delta": -0.456,
+            "gamma": 0.0047,
+            "theta": -0.021,
+            "vega": 1.044,
+            "value_at_target": 33.01,
+            "roi_pct": -25.5,
+            "req_vol_pct": 2.5,
+            "edge_ratio": 0.08,
+            "cheap": false,
+            "target_vs_breakeven": -8.3,
+            "theta_ratio": 2.2,
+            "expiry": "2028-01-21"
+          },
+          {
+            "type": "put",
+            "strike": 275.0,
             "dte": 184,
             "bid": 37.55,
             "ask": 38.75,
@@ -59923,60 +60072,6 @@
             "target_vs_breakeven": -3.8,
             "theta_ratio": 1.0,
             "expiry": "2027-06-17"
-          },
-          {
-            "type": "put",
-            "strike": 270.0,
-            "dte": 367,
-            "bid": 42.85,
-            "ask": 43.8,
-            "mid": 43.33,
-            "cost": 4332.5,
-            "spread_pct": 2.2,
-            "open_interest": 3895,
-            "volume": 9,
-            "iv": 32.2,
-            "iv_at_target": 31.4,
-            "breakeven": 226.68,
-            "delta": -0.464,
-            "gamma": 0.0049,
-            "theta": -0.023,
-            "vega": 1.0,
-            "value_at_target": 32.11,
-            "roi_pct": -25.9,
-            "req_vol_pct": 2.5,
-            "edge_ratio": 0.08,
-            "cheap": false,
-            "target_vs_breakeven": -7.9,
-            "theta_ratio": 2.0,
-            "expiry": "2027-12-17"
-          },
-          {
-            "type": "put",
-            "strike": 265.0,
-            "dte": 339,
-            "bid": 37.6,
-            "ask": 41.55,
-            "mid": 39.58,
-            "cost": 3957.5,
-            "spread_pct": 10.0,
-            "open_interest": 68,
-            "volume": 67,
-            "iv": 34.4,
-            "iv_at_target": 33.4,
-            "breakeven": 225.43,
-            "delta": -0.444,
-            "gamma": 0.0047,
-            "theta": -0.029,
-            "vega": 0.955,
-            "value_at_target": 29.16,
-            "roi_pct": -26.3,
-            "req_vol_pct": 2.5,
-            "edge_ratio": 0.07,
-            "cheap": false,
-            "target_vs_breakeven": -8.4,
-            "theta_ratio": 1.9,
-            "expiry": "2027-11-19"
           }
         ],
         "inputs": {
@@ -60174,7 +60269,16 @@
         ]
       },
       "short_volume": {},
-      "gex": {},
+      "gex": {
+        "net_gex": 283282,
+        "net_gex_bn": 0.0,
+        "expiry": "2026-12-21",
+        "regime": "Long Gamma",
+        "call_wall": 260.0,
+        "put_wall": 250.0,
+        "zero_gamma": 256.36,
+        "zero_gamma_method": "flip"
+      },
       "direction": "short",
       "wyckoff_cycle": "Distribution",
       "wyckoff_phase": "D",
