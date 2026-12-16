@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T15:30:01+00:00",
+ "updated_at": "2026-12-16T17:30:01+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -113,10 +113,135 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 56.45000076293945,
+    "last": 56.2599983215332,
     "took_t1": false,
-    "r_now": 1.01
+    "r_now": 1.07
    }
+  },
+  {
+   "call_id": "AP-LE=F-20261216T1730Z",
+   "ticker": "LE=F",
+   "side": "short",
+   "company": "Live Cattle Futures,Feb-2027",
+   "plan": {
+    "entry": 219.0,
+    "zone": [
+     219.0,
+     220.2
+    ],
+    "stop": 220.8,
+    "t1": 214.62,
+    "t2": 212.43,
+    "r1": 2.43,
+    "basis": "45m Bear Order Block"
+   },
+   "pattern_tf": "M",
+   "time_limit_days": 270,
+   "trigger_tfs": [
+    "H1",
+    "30m"
+   ],
+   "checks": [
+    {
+     "k": "business",
+     "ok": null,
+     "note": "Not a company, so there is no business to read."
+    },
+    {
+     "k": "market",
+     "ok": null,
+     "note": "Market read unavailable."
+    },
+    {
+     "k": "pattern",
+     "ok": true,
+     "note": "Top on the line chart (M, H4) with a matching engulfing (H1, 30m)."
+    },
+    {
+     "k": "confirm",
+     "ok": true,
+     "note": "Wyckoff Phase C on the right side."
+    },
+    {
+     "k": "entry",
+     "ok": true,
+     "note": "In the zone and the trigger has fired."
+    },
+    {
+     "k": "payoff",
+     "ok": true,
+     "note": "Target 1 pays 2.4\u00d7 the risk from here."
+    },
+    {
+     "k": "money",
+     "ok": null,
+     "note": "No earnings or insiders to read."
+    }
+   ],
+   "timestamp_utc": "2026-12-16T17:30:02+00:00",
+   "now": null
+  },
+  {
+   "call_id": "AP-CSX-20261216T1730Z",
+   "ticker": "CSX",
+   "side": "short",
+   "company": "CSX Corporation",
+   "plan": {
+    "entry": 47.11,
+    "zone": [
+     47.185,
+     47.4
+    ],
+    "stop": 47.5178,
+    "t1": 46.1678,
+    "t2": 45.6967,
+    "r1": 2.31,
+    "basis": "45m Bear Order Block"
+   },
+   "pattern_tf": "M",
+   "time_limit_days": 270,
+   "trigger_tfs": [
+    "1m"
+   ],
+   "checks": [
+    {
+     "k": "business",
+     "ok": true,
+     "note": "Business grade C. Nothing in the numbers defends it."
+    },
+    {
+     "k": "market",
+     "ok": null,
+     "note": "Market read unavailable."
+    },
+    {
+     "k": "pattern",
+     "ok": true,
+     "note": "Top on the line chart (M, W, D, H4) with a matching engulfing (1m)."
+    },
+    {
+     "k": "confirm",
+     "ok": true,
+     "note": " ICT sweep, break and retest are live."
+    },
+    {
+     "k": "entry",
+     "ok": true,
+     "note": "In the zone and the trigger has fired."
+    },
+    {
+     "k": "payoff",
+     "ok": true,
+     "note": "Target 1 pays 2.3\u00d7 the risk from here."
+    },
+    {
+     "k": "money",
+     "ok": true,
+     "note": "No earnings in the way; insiders not trading against it."
+    }
+   ],
+   "timestamp_utc": "2026-12-16T17:30:02+00:00",
+   "now": null
   }
  ],
  "closed": [
@@ -235,10 +360,10 @@
  ],
  "watch": [
   {
-   "ticker": "CC=F",
+   "ticker": "NQ=F",
    "side": "short",
-   "company": "Cocoa Dec 26",
-   "price": 5200.0,
+   "company": "Nasdaq 100 Dec 26",
+   "price": 26304.25,
    "agree": 6,
    "missing": [
     {
@@ -248,27 +373,10 @@
    ]
   },
   {
-   "ticker": "NG=F",
-   "side": "long",
-   "company": null,
-   "price": 3.93,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
    "ticker": "HG=F",
    "side": "long",
-   "company": null,
-   "price": 5.3375,
+   "company": "Copper Mar 27",
+   "price": 5.303,
    "agree": 5,
    "missing": [
     {
@@ -285,7 +393,7 @@
    "ticker": "ES=F",
    "side": "long",
    "company": "E-Mini S&P 500 Dec 26",
-   "price": 6981.25,
+   "price": 6997.75,
    "agree": 5,
    "missing": [
     {
@@ -299,10 +407,10 @@
    ]
   },
   {
-   "ticker": "SB=F",
+   "ticker": "KC=F",
    "side": "short",
-   "company": "Sugar #11 Mar 27",
-   "price": 17.53,
+   "company": "Coffee Dec 26",
+   "price": 270.25,
    "agree": 5,
    "missing": [
     {
@@ -311,49 +419,66 @@
     },
     {
      "k": "payoff",
-     "note": "Target 1 pays 1.2\u00d7 the risk from here."
+     "note": "Target 1 pays 1.0\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "CC=F",
+   "side": "short",
+   "company": "Cocoa Dec 26",
+   "price": 5197.0,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "pattern",
+     "note": "No line-chart reversal + engulfing right now."
+    },
+    {
+     "k": "confirm",
+     "note": "Wyckoff Distribution Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "UNP",
+   "side": "short",
+   "company": "Union Pacific Corporation",
+   "price": 277.8,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Distribution Phase D; no live ICT entry."
+    },
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 1.3\u00d7 the risk from here."
     }
    ]
   },
   {
    "ticker": "ZM=F",
    "side": "short",
+   "company": "Soybean Meal Futures",
+   "price": 336.0,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Distribution Phase D; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "CL=F",
+   "side": "short",
    "company": null,
-   "price": 336.9,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Distribution Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "IEX",
-   "side": "short",
-   "company": "IDEX Corporation",
-   "price": 224.2,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Distribution Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "SNOW",
-   "side": "short",
-   "company": "Snowflake Inc.",
-   "price": 285.0,
+   "price": 78.0,
    "agree": 5,
    "missing": [
     {
@@ -380,7 +505,7 @@
   "losses": 42
  },
  "chain": {
-  "records": 10,
+  "records": 12,
   "ok": true
  }
 }
