@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T15:30:02+00:00",
+ "updated_at": "2026-12-18T17:30:02+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -49,7 +49,7 @@
   "score": 0,
   "reasons": []
  },
- "scanned": 71,
+ "scanned": 73,
  "open": [
   {
    "call_id": "AP-ZL=F-20261120T1530Z",
@@ -113,9 +113,9 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 58.380001068115234,
+    "last": 58.650001525878906,
     "took_t1": false,
-    "r_now": 0.48
+    "r_now": 0.4
    }
   },
   {
@@ -181,9 +181,9 @@
    "timestamp_utc": "2026-12-16T17:30:02+00:00",
    "now": {
     "open": true,
-    "last": 218.35000610351562,
+    "last": 220.625,
     "took_t1": false,
-    "r_now": 0.36
+    "r_now": -0.9
    }
   },
   {
@@ -192,16 +192,16 @@
    "side": "long",
    "company": null,
    "plan": {
+    "basis": "30m FVG",
     "entry": 1264.25,
-    "zone": [
-     1263.25,
-     1264.25
-    ],
+    "r1": 6.08,
     "stop": 1260.0894,
     "t1": 1289.535,
     "t2": 1302.1775,
-    "r1": 6.08,
-    "basis": "30m FVG"
+    "zone": [
+     1263.25,
+     1264.25
+    ]
    },
    "pattern_tf": "W",
    "time_limit_days": 90,
@@ -214,38 +214,38 @@
    "checks": [
     {
      "k": "business",
-     "ok": null,
-     "note": "Not a company, so there is no business to read."
+     "note": "Not a company, so there is no business to read.",
+     "ok": null
     },
     {
      "k": "market",
-     "ok": null,
-     "note": "Market read unavailable."
+     "note": "Market read unavailable.",
+     "ok": null
     },
     {
      "k": "pattern",
-     "ok": true,
-     "note": "Bottom on the line chart (W, H4) with a matching engulfing (H4, H1, 30m, 15m)."
+     "note": "Bottom on the line chart (W, H4) with a matching engulfing (H4, H1, 30m, 15m).",
+     "ok": true
     },
     {
      "k": "confirm",
-     "ok": true,
-     "note": " ICT sweep, break and retest are live."
+     "note": " ICT sweep, break and retest are live.",
+     "ok": true
     },
     {
      "k": "entry",
-     "ok": true,
-     "note": "In the zone and the trigger has fired."
+     "note": "In the zone and the trigger has fired.",
+     "ok": true
     },
     {
      "k": "payoff",
-     "ok": true,
-     "note": "Target 1 pays 6.1\u00d7 the risk from here."
+     "note": "Target 1 pays 6.1\u00d7 the risk from here.",
+     "ok": true
     },
     {
      "k": "money",
-     "ok": null,
-     "note": "No earnings or insiders to read."
+     "note": "No earnings or insiders to read.",
+     "ok": null
     }
    ],
    "timestamp_utc": "2026-12-18T15:30:02+00:00",
@@ -254,16 +254,19 @@
  ],
  "closed": [
   {
-   "type": "result",
    "call_id": "AP-CSX-20261216T1730Z",
-   "ticker": "CSX",
-   "side": "short",
-   "result": "LOSS",
-   "exit": "stop",
-   "r": -1.0,
-   "days": 2,
-   "exit_price": 47.5178,
    "date": "2026-12-18",
+   "days": 2,
+   "exit": "stop",
+   "exit_price": 47.5178,
+   "hash": "1944093b3c248cbdc2d538f58c0809fc9833e9ded8ce6160e68ff51fe2e3c684",
+   "prev_hash": "ed40d48f03cf895397756205063f47eae0e194f359f5a27cef56b930b3f35dd7",
+   "r": -1.0,
+   "result": "LOSS",
+   "side": "short",
+   "ticker": "CSX",
+   "timestamp_utc": "2026-12-18T15:30:02+00:00",
+   "type": "result",
    "plan": {
     "basis": "45m Bear Order Block",
     "entry": 47.11,
@@ -393,19 +396,6 @@
  ],
  "watch": [
   {
-   "ticker": "KC=F",
-   "side": "long",
-   "company": null,
-   "price": 286.95,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    }
-   ]
-  },
-  {
    "ticker": "XLK",
    "side": "long",
    "company": "State Street Technology Select Sector SPDR ETF",
@@ -419,15 +409,41 @@
    ]
   },
   {
-   "ticker": "ACLS",
+   "ticker": "^TWII",
    "side": "long",
-   "company": "Axcelis Technologies, Inc.",
-   "price": 106.35,
+   "company": "TSEC CAPITALIZATION WEIGHTED ST",
+   "price": 38437.3789,
    "agree": 6,
    "missing": [
     {
      "k": "payoff",
-     "note": "Target 1 pays 1.9\u00d7 the risk from here."
+     "note": "Target 1 pays 1.8\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "SMH",
+   "side": "long",
+   "company": "VanEck Semiconductor ETF",
+   "price": 465.75,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "KLAC",
+   "side": "long",
+   "company": "KLA Corporation",
+   "price": 151.665,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
     }
    ]
   },
@@ -458,23 +474,10 @@
    ]
   },
   {
-   "ticker": "ZM=F",
-   "side": "short",
-   "company": null,
-   "price": 340.8,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "pattern",
-     "note": "No line-chart reversal + engulfing right now."
-    }
-   ]
-  },
-  {
    "ticker": "HO=F",
    "side": "short",
    "company": "Heating Oil Jan 27",
-   "price": 3.3291,
+   "price": 3.3294,
    "agree": 6,
    "missing": [
     {
@@ -487,7 +490,7 @@
    "ticker": "NG=F",
    "side": "short",
    "company": null,
-   "price": 3.576,
+   "price": 3.571,
    "agree": 6,
    "missing": [
     {
