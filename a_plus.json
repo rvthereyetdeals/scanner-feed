@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T20:30:03+00:00",
+ "updated_at": "2026-12-18T15:30:02+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -49,7 +49,7 @@
   "score": 0,
   "reasons": []
  },
- "scanned": 35,
+ "scanned": 71,
  "open": [
   {
    "call_id": "AP-ZL=F-20261120T1530Z",
@@ -113,9 +113,9 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 58.459999084472656,
+    "last": 58.380001068115234,
     "took_t1": false,
-    "r_now": 0.46
+    "r_now": 0.48
    }
   },
   {
@@ -181,16 +181,89 @@
    "timestamp_utc": "2026-12-16T17:30:02+00:00",
    "now": {
     "open": true,
-    "last": 219.3000030517578,
+    "last": 218.35000610351562,
     "took_t1": false,
-    "r_now": -0.17
+    "r_now": 0.36
    }
   },
   {
+   "call_id": "AP-ZS=F-20261218T1530Z",
+   "ticker": "ZS=F",
+   "side": "long",
+   "company": null,
+   "plan": {
+    "entry": 1264.25,
+    "zone": [
+     1263.25,
+     1264.25
+    ],
+    "stop": 1260.0894,
+    "t1": 1289.535,
+    "t2": 1302.1775,
+    "r1": 6.08,
+    "basis": "30m FVG"
+   },
+   "pattern_tf": "W",
+   "time_limit_days": 90,
+   "trigger_tfs": [
+    "H4",
+    "H1",
+    "30m",
+    "15m"
+   ],
+   "checks": [
+    {
+     "k": "business",
+     "ok": null,
+     "note": "Not a company, so there is no business to read."
+    },
+    {
+     "k": "market",
+     "ok": null,
+     "note": "Market read unavailable."
+    },
+    {
+     "k": "pattern",
+     "ok": true,
+     "note": "Bottom on the line chart (W, H4) with a matching engulfing (H4, H1, 30m, 15m)."
+    },
+    {
+     "k": "confirm",
+     "ok": true,
+     "note": " ICT sweep, break and retest are live."
+    },
+    {
+     "k": "entry",
+     "ok": true,
+     "note": "In the zone and the trigger has fired."
+    },
+    {
+     "k": "payoff",
+     "ok": true,
+     "note": "Target 1 pays 6.1\u00d7 the risk from here."
+    },
+    {
+     "k": "money",
+     "ok": null,
+     "note": "No earnings or insiders to read."
+    }
+   ],
+   "timestamp_utc": "2026-12-18T15:30:02+00:00",
+   "now": null
+  }
+ ],
+ "closed": [
+  {
+   "type": "result",
    "call_id": "AP-CSX-20261216T1730Z",
    "ticker": "CSX",
    "side": "short",
-   "company": "CSX Corporation",
+   "result": "LOSS",
+   "exit": "stop",
+   "r": -1.0,
+   "days": 2,
+   "exit_price": 47.5178,
+   "date": "2026-12-18",
    "plan": {
     "basis": "45m Bear Order Block",
     "entry": 47.11,
@@ -203,58 +276,8 @@
      47.4
     ]
    },
-   "pattern_tf": "M",
-   "time_limit_days": 270,
-   "trigger_tfs": [
-    "1m"
-   ],
-   "checks": [
-    {
-     "k": "business",
-     "note": "Business grade C. Nothing in the numbers defends it.",
-     "ok": true
-    },
-    {
-     "k": "market",
-     "note": "Market read unavailable.",
-     "ok": null
-    },
-    {
-     "k": "pattern",
-     "note": "Top on the line chart (M, W, D, H4) with a matching engulfing (1m).",
-     "ok": true
-    },
-    {
-     "k": "confirm",
-     "note": " ICT sweep, break and retest are live.",
-     "ok": true
-    },
-    {
-     "k": "entry",
-     "note": "In the zone and the trigger has fired.",
-     "ok": true
-    },
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 2.3\u00d7 the risk from here.",
-     "ok": true
-    },
-    {
-     "k": "money",
-     "note": "No earnings in the way; insiders not trading against it.",
-     "ok": true
-    }
-   ],
-   "timestamp_utc": "2026-12-16T17:30:02+00:00",
-   "now": {
-    "open": true,
-    "last": 47.14500045776367,
-    "took_t1": false,
-    "r_now": -0.09
-   }
-  }
- ],
- "closed": [
+   "called": "2026-12-16T17:30:02+00:00"
+  },
   {
    "call_id": "AP-ITW-20261214T1730Z",
    "date": "2026-12-15",
@@ -370,55 +393,51 @@
  ],
  "watch": [
   {
-   "ticker": "SMH",
+   "ticker": "KC=F",
    "side": "long",
    "company": null,
-   "price": 463.72,
+   "price": 286.95,
    "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
-    }
-   ]
-  },
-  {
-   "ticker": "ASML",
-   "side": "long",
-   "company": "ASML Holding N.V.",
-   "price": 1390.53,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
-    }
-   ]
-  },
-  {
-   "ticker": "KLAC",
-   "side": "long",
-   "company": "KLA Corporation",
-   "price": 149.04,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
-    }
-   ]
-  },
-  {
-   "ticker": "SOXX",
-   "side": "long",
-   "company": null,
-   "price": 147.025,
-   "agree": 5,
    "missing": [
     {
      "k": "confirm",
      "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
+    }
+   ]
+  },
+  {
+   "ticker": "XLK",
+   "side": "long",
+   "company": "State Street Technology Select Sector SPDR ETF",
+   "price": 164.66,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "ACLS",
+   "side": "long",
+   "company": "Axcelis Technologies, Inc.",
+   "price": 106.35,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 1.9\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "CAKE-USD",
+   "side": "long",
+   "company": "Pancake USD",
+   "price": 1.393,
+   "agree": 6,
+   "missing": [
     {
      "k": "entry",
      "note": "In the zone, but no trigger yet."
@@ -426,88 +445,72 @@
    ]
   },
   {
-   "ticker": "ES=F",
+   "ticker": "AVIR",
    "side": "long",
+   "company": "Atea Pharmaceuticals, Inc.",
+   "price": 4.03,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "ZM=F",
+   "side": "short",
    "company": null,
-   "price": 7239.0,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "PL=F",
-   "side": "long",
-   "company": "Platinum Jan 27",
-   "price": 1320.4,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Accumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "BIIB",
-   "side": "long",
-   "company": "Biogen Inc.",
-   "price": 295.945,
-   "agree": 5,
+   "price": 340.8,
+   "agree": 6,
    "missing": [
     {
      "k": "pattern",
      "note": "No line-chart reversal + engulfing right now."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
     }
    ]
   },
   {
-   "ticker": "OJ=F",
-   "side": "long",
-   "company": "Orange Juice Jan 27",
-   "price": 119.45,
-   "agree": 5,
+   "ticker": "HO=F",
+   "side": "short",
+   "company": "Heating Oil Jan 27",
+   "price": 3.3291,
+   "agree": 6,
    "missing": [
     {
-     "k": "pattern",
-     "note": "No line-chart reversal + engulfing right now."
-    },
+     "k": "payoff",
+     "note": "Target 1 pays 1.8\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "NG=F",
+   "side": "short",
+   "company": null,
+   "price": 3.576,
+   "agree": 6,
+   "missing": [
     {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
+     "k": "confirm",
+     "note": "Wyckoff Distribution Phase D; no live ICT entry."
     }
    ]
   }
  ],
  "record": {
-  "graded": 4,
+  "graded": 5,
   "wins": 1,
-  "losses": 3,
+  "losses": 4,
   "timed_out": 0,
-  "avg_r": -0.12
+  "avg_r": -0.3
  },
  "scanner_record": {
-  "graded": 60,
-  "wins": 18,
-  "losses": 42
+  "graded": 64,
+  "wins": 19,
+  "losses": 45
  },
  "chain": {
-  "records": 12,
+  "records": 14,
   "ok": true
  }
 }
