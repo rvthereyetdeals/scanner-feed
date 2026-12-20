@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-20T11:06:20.432144+00:00",
+  "last_scan": "2026-12-20T11:08:43.880411+00:00",
   "setups": [
     {
       "ticker": "BELFA",
@@ -739,9 +739,9 @@
       "session_label": "Prime PM",
       "pinned": false,
       "verdict": "HOLD",
-      "verdict_score": 5,
-      "verdict_max": 8,
-      "verdict_pct": 62,
+      "verdict_score": 6,
+      "verdict_max": 10,
+      "verdict_pct": 60,
       "verdict_checklist": {
         "tech_setup": true,
         "market_structure": true,
@@ -750,14 +750,14 @@
         "price_below_maxpain": false,
         "above_pivot": false,
         "balance_sheet_ok": true,
-        "analyst_buy": null,
-        "analyst_target_upside": null,
+        "analyst_buy": false,
+        "analyst_target_upside": true,
         "seasonality_positive": true
       },
       "bear_verdict": "CLEAR",
       "bear_score": 1,
-      "bear_score_max": 7,
-      "bear_score_pct": 14,
+      "bear_score_max": 9,
+      "bear_score_pct": 11,
       "bear_checklist": {
         "tech_setup_bear": true,
         "structure_down": false,
@@ -765,11 +765,11 @@
         "options_bearish": false,
         "price_above_maxpain": false,
         "below_pivot": false,
-        "analyst_sell": null,
-        "analyst_target_downside": null,
+        "analyst_sell": false,
+        "analyst_target_downside": false,
         "seasonality_negative": false
       },
-      "verdict_notes": "D:BOS D:FVG H2:HH/HL H2:Demand \u00b7 RSI 49.72 \u00b7 Seasonal +4.9%",
+      "verdict_notes": "D:BOS D:FVG H2:HH/HL H2:Demand \u00b7 RSI 49.72 \u00b7 Target $310.00 (+76%) \u00b7 Seasonal +4.9%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -790,7 +790,13 @@
         "target_label": "T1"
       },
       "pivots": {},
-      "analyst": {},
+      "analyst": {
+        "target_mean": 310.0,
+        "target_high": 310.0,
+        "target_low": 310.0,
+        "n_analysts": 1,
+        "rating_key": "none"
+      },
       "seasonality": {
         "month": 12,
         "hist_avg_return_pct": 4.92,
@@ -1112,12 +1118,21 @@
         "entry_status": "in_zone",
         "neckline": 148.75
       },
-      "fundamentals": {},
+      "fundamentals": {
+        "company_name": "iShares Semiconductor ETF",
+        "w52_high": 218.65,
+        "w52_low": 100.37,
+        "pe_ratio": 25.7,
+        "price_to_book": 0.35,
+        "dividend_yield": 2.11,
+        "sharpe_ratio": 0.93,
+        "health_kind": "fund"
+      },
       "intrinsic_value": {},
-      "fundamental_conviction": 0.0,
-      "fundamental_grade": "F",
+      "fundamental_conviction": 6.2,
+      "fundamental_grade": "B+",
       "fundamental_sub_scores": {
-        "cheap": null,
+        "cheap": 6.2,
         "good_business": null,
         "healthy": null,
         "street": null
@@ -1705,26 +1720,433 @@
         "seasonality_positive": true
       },
       "bear_verdict": "CLEAR",
-      "bear_score": 1,
+      "bear_score": 2,
       "bear_score_max": 7,
-      "bear_score_pct": 14,
+      "bear_score_pct": 29,
       "bear_checklist": {
         "tech_setup_bear": true,
         "structure_down": false,
         "rsi_overbought": false,
         "options_bearish": false,
-        "price_above_maxpain": false,
+        "price_above_maxpain": true,
         "below_pivot": false,
         "analyst_sell": null,
         "analyst_target_downside": null,
         "seasonality_negative": false
       },
-      "verdict_notes": "D:HH/HL D:BOS D:FVG H4:HH/HL \u00b7 RSI 57.36 \u00b7 Seasonal +2.4%",
+      "verdict_notes": "D:HH/HL D:BOS D:FVG H4:HH/HL \u00b7 RSI 57.36 \u00b7 P/C 0.90 \u00b7 MaxPain $131.00 \u00b7 Call wall $139 (2026-12-24) \u00b7 Seasonal +2.4%",
       "entry_note": "",
-      "options_flow": {},
+      "options_flow": {
+        "total_call_oi": 36940,
+        "total_put_oi": 33288,
+        "pc_ratio": 0.9,
+        "max_pain": 131.0,
+        "top_call_wall": 139.0,
+        "top_call_oi": 15012,
+        "top_put_wall": 120.0,
+        "top_put_oi": 17710,
+        "expiry": "2026-12-24",
+        "call_walls_by_expiry": {
+          "2026-12-24": {
+            "strike": 139.0,
+            "oi": 15012
+          },
+          "2026-12-31": {
+            "strike": 140.0,
+            "oi": 3324
+          },
+          "2027-01-08": {
+            "strike": 170.0,
+            "oi": 610
+          },
+          "2027-01-15": {
+            "strike": 160.0,
+            "oi": 93150
+          }
+        }
+      },
       "best_option": {},
-      "value_option": {},
-      "best_contract": {},
+      "value_option": {
+        "type": "call",
+        "strike": 60.0,
+        "expiry": "2028-06-16",
+        "dte": 544,
+        "ask": 98.4,
+        "bid": 89.2,
+        "cost": 9840.0,
+        "open_interest": 349,
+        "volume": 704,
+        "iv": 67.5,
+        "breakeven": 158.4,
+        "delta": 0.946,
+        "gamma": 0.0009,
+        "theta": -0.018,
+        "vega": 0.2
+      },
+      "best_contract": {
+        "budget_picks": {
+          "100": {
+            "type": "call_debit_spread",
+            "dte": 397,
+            "long_strike": 153.33,
+            "short_strike": 156.67,
+            "width": 3.34,
+            "net_debit": 0.25,
+            "cost": 25.0,
+            "max_profit": 3.09,
+            "max_profit_total": 309.0,
+            "max_loss": 0.25,
+            "max_loss_total": 25.0,
+            "breakeven": 153.58,
+            "value_at_target": 1.88,
+            "roi_pct": 652.4,
+            "max_roi_pct": 1236.0,
+            "open_interest": 62,
+            "spread_pct": 15.6,
+            "theta_ratio": 2.2,
+            "expiry": "2028-01-21",
+            "pays_1to1": true
+          },
+          "250": {
+            "type": "call_debit_spread",
+            "dte": 397,
+            "long_strike": 153.33,
+            "short_strike": 156.67,
+            "width": 3.34,
+            "net_debit": 0.25,
+            "cost": 25.0,
+            "max_profit": 3.09,
+            "max_profit_total": 309.0,
+            "max_loss": 0.25,
+            "max_loss_total": 25.0,
+            "breakeven": 153.58,
+            "value_at_target": 1.88,
+            "roi_pct": 652.4,
+            "max_roi_pct": 1236.0,
+            "open_interest": 62,
+            "spread_pct": 15.6,
+            "theta_ratio": 2.2,
+            "expiry": "2028-01-21",
+            "pays_1to1": true
+          },
+          "500": {
+            "type": "call_debit_spread",
+            "dte": 397,
+            "long_strike": 153.33,
+            "short_strike": 156.67,
+            "width": 3.34,
+            "net_debit": 0.25,
+            "cost": 25.0,
+            "max_profit": 3.09,
+            "max_profit_total": 309.0,
+            "max_loss": 0.25,
+            "max_loss_total": 25.0,
+            "breakeven": 153.58,
+            "value_at_target": 1.88,
+            "roi_pct": 652.4,
+            "max_roi_pct": 1236.0,
+            "open_interest": 62,
+            "spread_pct": 15.6,
+            "theta_ratio": 2.2,
+            "expiry": "2028-01-21",
+            "pays_1to1": true
+          },
+          "1000": {
+            "type": "call_debit_spread",
+            "dte": 397,
+            "long_strike": 153.33,
+            "short_strike": 156.67,
+            "width": 3.34,
+            "net_debit": 0.25,
+            "cost": 25.0,
+            "max_profit": 3.09,
+            "max_profit_total": 309.0,
+            "max_loss": 0.25,
+            "max_loss_total": 25.0,
+            "breakeven": 153.58,
+            "value_at_target": 1.88,
+            "roi_pct": 652.4,
+            "max_roi_pct": 1236.0,
+            "open_interest": 62,
+            "spread_pct": 15.6,
+            "theta_ratio": 2.2,
+            "expiry": "2028-01-21",
+            "pays_1to1": true
+          }
+        },
+        "quick": {
+          "type": "call",
+          "strike": 135.0,
+          "dte": 271,
+          "bid": 29.4,
+          "ask": 33.4,
+          "mid": 31.4,
+          "cost": 3140.0,
+          "spread_pct": 12.7,
+          "open_interest": 52,
+          "volume": 1,
+          "iv": 53.6,
+          "iv_at_target": 53.6,
+          "breakeven": 166.4,
+          "delta": 0.699,
+          "gamma": 0.0051,
+          "theta": -0.053,
+          "vega": 0.446,
+          "value_at_target": 38.13,
+          "roi_pct": 21.4,
+          "req_vol_pct": 16.5,
+          "edge_ratio": 0.31,
+          "cheap": false,
+          "target_vs_breakeven": 0.4,
+          "theta_ratio": 1.5,
+          "expiry": "2027-09-17"
+        },
+        "value": {
+          "type": "call",
+          "strike": 136.67,
+          "dte": 397,
+          "bid": 32.2,
+          "ask": 37.1,
+          "mid": 34.65,
+          "cost": 3465.0,
+          "spread_pct": 14.1,
+          "open_interest": 238,
+          "volume": 2,
+          "iv": 52.3,
+          "iv_at_target": 52.3,
+          "breakeven": 171.32,
+          "delta": 0.701,
+          "gamma": 0.0043,
+          "theta": -0.044,
+          "vega": 0.538,
+          "value_at_target": 44.84,
+          "roi_pct": 29.4,
+          "req_vol_pct": 16.5,
+          "edge_ratio": 0.32,
+          "cheap": false,
+          "target_vs_breakeven": -2.9,
+          "theta_ratio": 2.2,
+          "expiry": "2028-01-21"
+        },
+        "edge": null,
+        "edge_note": null,
+        "spread": {
+          "type": "call_debit_spread",
+          "dte": 397,
+          "long_strike": 146.67,
+          "short_strike": 168.33,
+          "width": 21.66,
+          "net_debit": 8.15,
+          "cost": 815.0,
+          "max_profit": 13.51,
+          "max_profit_total": 1351.0,
+          "max_loss": 8.15,
+          "max_loss_total": 815.0,
+          "breakeven": 154.82,
+          "value_at_target": 12.69,
+          "roi_pct": 55.6,
+          "max_roi_pct": 165.8,
+          "open_interest": 34,
+          "spread_pct": 16.8,
+          "theta_ratio": 2.2,
+          "expiry": "2028-01-21"
+        },
+        "pick": "spread",
+        "spread_small": {
+          "type": "call_debit_spread",
+          "dte": 397,
+          "long_strike": 153.33,
+          "short_strike": 156.67,
+          "width": 3.34,
+          "net_debit": 0.25,
+          "cost": 25.0,
+          "max_profit": 3.09,
+          "max_profit_total": 309.0,
+          "max_loss": 0.25,
+          "max_loss_total": 25.0,
+          "breakeven": 153.58,
+          "value_at_target": 1.88,
+          "roi_pct": 652.4,
+          "max_roi_pct": 1236.0,
+          "open_interest": 62,
+          "spread_pct": 15.6,
+          "theta_ratio": 2.2,
+          "expiry": "2028-01-21"
+        },
+        "ranked": [
+          {
+            "type": "call",
+            "strike": 136.67,
+            "dte": 397,
+            "bid": 32.2,
+            "ask": 37.1,
+            "mid": 34.65,
+            "cost": 3465.0,
+            "spread_pct": 14.1,
+            "open_interest": 238,
+            "volume": 2,
+            "iv": 52.3,
+            "iv_at_target": 52.3,
+            "breakeven": 171.32,
+            "delta": 0.701,
+            "gamma": 0.0043,
+            "theta": -0.044,
+            "vega": 0.538,
+            "value_at_target": 44.84,
+            "roi_pct": 29.4,
+            "req_vol_pct": 16.5,
+            "edge_ratio": 0.32,
+            "cheap": false,
+            "target_vs_breakeven": -2.9,
+            "theta_ratio": 2.2,
+            "expiry": "2028-01-21"
+          },
+          {
+            "type": "call",
+            "strike": 138.33,
+            "dte": 397,
+            "bid": 31.6,
+            "ask": 36.2,
+            "mid": 33.9,
+            "cost": 3390.0,
+            "spread_pct": 13.6,
+            "open_interest": 65,
+            "volume": 50,
+            "iv": 52.0,
+            "iv_at_target": 51.9,
+            "breakeven": 172.23,
+            "delta": 0.693,
+            "gamma": 0.0044,
+            "theta": -0.044,
+            "vega": 0.545,
+            "value_at_target": 43.66,
+            "roi_pct": 28.8,
+            "req_vol_pct": 16.5,
+            "edge_ratio": 0.32,
+            "cheap": false,
+            "target_vs_breakeven": -3.5,
+            "theta_ratio": 2.2,
+            "expiry": "2028-01-21"
+          },
+          {
+            "type": "call",
+            "strike": 143.33,
+            "dte": 397,
+            "bid": 29.0,
+            "ask": 34.0,
+            "mid": 31.5,
+            "cost": 3150.0,
+            "spread_pct": 15.9,
+            "open_interest": 82,
+            "volume": 2,
+            "iv": 51.9,
+            "iv_at_target": 51.5,
+            "breakeven": 174.83,
+            "delta": 0.67,
+            "gamma": 0.0045,
+            "theta": -0.045,
+            "vega": 0.562,
+            "value_at_target": 40.5,
+            "roi_pct": 28.6,
+            "req_vol_pct": 16.5,
+            "edge_ratio": 0.32,
+            "cheap": false,
+            "target_vs_breakeven": -5.3,
+            "theta_ratio": 2.2,
+            "expiry": "2028-01-21"
+          },
+          {
+            "type": "call",
+            "strike": 146.67,
+            "dte": 397,
+            "bid": 27.3,
+            "ask": 32.3,
+            "mid": 29.8,
+            "cost": 2980.0,
+            "spread_pct": 16.8,
+            "open_interest": 429,
+            "volume": 3,
+            "iv": 51.4,
+            "iv_at_target": 50.7,
+            "breakeven": 176.47,
+            "delta": 0.654,
+            "gamma": 0.0046,
+            "theta": -0.045,
+            "vega": 0.572,
+            "value_at_target": 38.25,
+            "roi_pct": 28.4,
+            "req_vol_pct": 16.5,
+            "edge_ratio": 0.32,
+            "cheap": false,
+            "target_vs_breakeven": -6.4,
+            "theta_ratio": 2.2,
+            "expiry": "2028-01-21"
+          },
+          {
+            "type": "call",
+            "strike": 138.33,
+            "dte": 362,
+            "bid": 30.0,
+            "ask": 35.2,
+            "mid": 32.6,
+            "cost": 3260.0,
+            "spread_pct": 16.0,
+            "open_interest": 74,
+            "volume": 1,
+            "iv": 52.6,
+            "iv_at_target": 52.5,
+            "breakeven": 170.93,
+            "delta": 0.69,
+            "gamma": 0.0045,
+            "theta": -0.047,
+            "vega": 0.523,
+            "value_at_target": 41.77,
+            "roi_pct": 28.1,
+            "req_vol_pct": 16.5,
+            "edge_ratio": 0.31,
+            "cheap": false,
+            "target_vs_breakeven": -2.6,
+            "theta_ratio": 2.0,
+            "expiry": "2027-12-17"
+          },
+          {
+            "type": "call",
+            "strike": 136.67,
+            "dte": 362,
+            "bid": 31.1,
+            "ask": 36.1,
+            "mid": 33.6,
+            "cost": 3360.0,
+            "spread_pct": 14.9,
+            "open_interest": 42,
+            "volume": 1,
+            "iv": 52.9,
+            "iv_at_target": 52.9,
+            "breakeven": 170.27,
+            "delta": 0.698,
+            "gamma": 0.0045,
+            "theta": -0.047,
+            "vega": 0.517,
+            "value_at_target": 42.97,
+            "roi_pct": 27.9,
+            "req_vol_pct": 16.5,
+            "edge_ratio": 0.31,
+            "cheap": false,
+            "target_vs_breakeven": -2.2,
+            "theta_ratio": 2.0,
+            "expiry": "2027-12-17"
+          }
+        ],
+        "inputs": {
+          "ticker": "SOXX",
+          "side": "call",
+          "spot": 148.74,
+          "target": 167.02,
+          "horizon_days": 180,
+          "target_move_pct": 12.3
+        },
+        "target_label": "T1"
+      },
       "pivots": {},
       "analyst": {},
       "seasonality": {
@@ -1875,7 +2297,16 @@
         ]
       },
       "short_volume": {},
-      "gex": {},
+      "gex": {
+        "net_gex": 4304985,
+        "net_gex_bn": 0.004,
+        "expiry": "2026-12-31",
+        "regime": "Long Gamma",
+        "call_wall": 149.0,
+        "put_wall": 135.0,
+        "zero_gamma": 141.3,
+        "zero_gamma_method": "flip"
+      },
       "direction": "long",
       "wyckoff_cycle": "Reaccumulation",
       "wyckoff_phase": "E",
@@ -6266,13 +6697,7 @@
         "entry_status": "in_zone",
         "neckline": 278.65
       },
-      "fundamentals": {
-        "company_name": "Coffee Mar 27",
-        "w52_high": 383.85,
-        "w52_low": 242.7,
-        "sharpe_ratio": -0.46,
-        "health_kind": "company"
-      },
+      "fundamentals": {},
       "intrinsic_value": {},
       "fundamental_conviction": 0.0,
       "fundamental_grade": "F",
@@ -7472,7 +7897,7 @@
       },
       "tv_ticker": "AMZG",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:36:36.817221",
+      "timestamp": "2026-12-20T06:06:17.261166",
       "ict": {
         "by_tf": {
           "1m": {
@@ -8295,7 +8720,13 @@
         "entry_status": "in_zone",
         "neckline": 19.695
       },
-      "fundamentals": {},
+      "fundamentals": {
+        "company_name": "ProShares Nasdaq-100 Autocallable Income ETF",
+        "w52_high": 25.68,
+        "w52_low": 18.32,
+        "sharpe_ratio": -1.29,
+        "health_kind": "fund"
+      },
       "intrinsic_value": {},
       "fundamental_conviction": 0.0,
       "fundamental_grade": "F",
@@ -8914,7 +9345,7 @@
       },
       "tv_ticker": "MTCH",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:36:38.025339",
+      "timestamp": "2026-12-20T06:06:17.685927",
       "ict": {
         "by_tf": {
           "1m": {
@@ -9328,9 +9759,9 @@
           "1mo": {
             "tf": "1mo",
             "session": {
-              "high": 173.8783,
+              "high": 173.8784,
               "low": 69.0545,
-              "midpoint": 121.4664,
+              "midpoint": 121.4665,
               "range_pts": 104.8238
             },
             "sweep": null,
@@ -9641,8 +10072,8 @@
       "session_label": "Prime PM",
       "pinned": true,
       "verdict": "HOLD",
-      "verdict_score": 4,
-      "verdict_max": 8,
+      "verdict_score": 5,
+      "verdict_max": 10,
       "verdict_pct": 50,
       "verdict_checklist": {
         "tech_setup": true,
@@ -9652,33 +10083,99 @@
         "price_below_maxpain": false,
         "above_pivot": false,
         "balance_sheet_ok": true,
-        "analyst_buy": null,
-        "analyst_target_upside": null,
+        "analyst_buy": true,
+        "analyst_target_upside": false,
         "seasonality_positive": false
       },
       "bear_verdict": "CLEAR",
-      "bear_score": 2,
-      "bear_score_max": 7,
-      "bear_score_pct": 29,
+      "bear_score": 3,
+      "bear_score_max": 9,
+      "bear_score_pct": 33,
       "bear_checklist": {
         "tech_setup_bear": true,
         "structure_down": false,
         "rsi_overbought": false,
         "options_bearish": false,
-        "price_above_maxpain": false,
+        "price_above_maxpain": true,
         "below_pivot": false,
-        "analyst_sell": null,
-        "analyst_target_downside": null,
+        "analyst_sell": false,
+        "analyst_target_downside": false,
         "seasonality_negative": true
       },
-      "verdict_notes": "6M:BOS 6M:Demand 3M:HH/HL 3M:BOS \u00b7 RSI 52.01 \u00b7 Seasonal -1.5%",
+      "verdict_notes": "6M:BOS 6M:Demand 3M:HH/HL 3M:BOS \u00b7 RSI 52.01 \u00b7 P/C 0.54 \u00b7 MaxPain $35.00 \u00b7 Call wall $55 (2027-01-15) \u00b7 Target $44.78 (+6%) \u00b7 Seasonal -1.5%",
       "entry_note": "",
-      "options_flow": {},
-      "best_option": {},
-      "value_option": {},
+      "options_flow": {
+        "total_call_oi": 22524,
+        "total_put_oi": 12155,
+        "pc_ratio": 0.54,
+        "max_pain": 35.0,
+        "top_call_wall": 55.0,
+        "top_call_oi": 5552,
+        "top_put_wall": 27.5,
+        "top_put_oi": 3429,
+        "expiry": "2027-01-15",
+        "call_walls_by_expiry": {
+          "2027-01-15": {
+            "strike": 55.0,
+            "oi": 5552
+          },
+          "2027-02-19": {
+            "strike": 42.5,
+            "oi": 124
+          },
+          "2027-03-19": {
+            "strike": 35.0,
+            "oi": 1480
+          },
+          "2027-06-17": {
+            "strike": 50.0,
+            "oi": 127
+          }
+        }
+      },
+      "best_option": {
+        "type": "call",
+        "strike": 42.5,
+        "expiry": "2027-01-15",
+        "dte": 26,
+        "ask": 1.4,
+        "bid": 1.15,
+        "cost": 140.0,
+        "open_interest": 2773,
+        "volume": 129,
+        "iv": 31.2,
+        "breakeven": 43.9,
+        "delta": 0.526,
+        "gamma": 0.1128,
+        "theta": -0.03,
+        "vega": 0.045
+      },
+      "value_option": {
+        "type": "call",
+        "strike": 35.0,
+        "expiry": "2028-01-21",
+        "dte": 397,
+        "ask": 13.0,
+        "bid": 9.2,
+        "cost": 1300.0,
+        "open_interest": 632,
+        "volume": 3,
+        "iv": 55.4,
+        "breakeven": 48.0,
+        "delta": 0.763,
+        "gamma": 0.0126,
+        "theta": -0.012,
+        "vega": 0.137
+      },
       "best_contract": {},
       "pivots": {},
-      "analyst": {},
+      "analyst": {
+        "target_mean": 44.78,
+        "target_high": 52.0,
+        "target_low": 36.0,
+        "n_analysts": 18,
+        "rating_key": "buy"
+      },
       "seasonality": {
         "month": 12,
         "hist_avg_return_pct": -1.53,
@@ -9835,7 +10332,16 @@
         ]
       },
       "short_volume": {},
-      "gex": {},
+      "gex": {
+        "net_gex": 4086965,
+        "net_gex_bn": 0.004,
+        "expiry": "2027-01-15",
+        "regime": "Long Gamma",
+        "call_wall": 45.0,
+        "put_wall": 40.0,
+        "zero_gamma": 17.68,
+        "zero_gamma_method": "flip"
+      },
       "direction": "long",
       "wyckoff_cycle": "Reaccumulation",
       "wyckoff_phase": "E",
@@ -10655,8 +11161,8 @@
       "session_label": "Closing dash",
       "pinned": false,
       "verdict": "HOLD",
-      "verdict_score": 4,
-      "verdict_max": 8,
+      "verdict_score": 5,
+      "verdict_max": 10,
       "verdict_pct": 50,
       "verdict_checklist": {
         "tech_setup": true,
@@ -10666,33 +11172,99 @@
         "price_below_maxpain": false,
         "above_pivot": false,
         "balance_sheet_ok": true,
-        "analyst_buy": null,
-        "analyst_target_upside": null,
+        "analyst_buy": true,
+        "analyst_target_upside": false,
         "seasonality_positive": false
       },
       "bear_verdict": "CLEAR",
-      "bear_score": 2,
-      "bear_score_max": 7,
-      "bear_score_pct": 29,
+      "bear_score": 3,
+      "bear_score_max": 9,
+      "bear_score_pct": 33,
       "bear_checklist": {
         "tech_setup_bear": true,
         "structure_down": false,
         "rsi_overbought": false,
         "options_bearish": false,
-        "price_above_maxpain": false,
+        "price_above_maxpain": true,
         "below_pivot": false,
-        "analyst_sell": null,
-        "analyst_target_downside": null,
+        "analyst_sell": false,
+        "analyst_target_downside": false,
         "seasonality_negative": true
       },
-      "verdict_notes": "3M:HH/HL 3M:Demand H4:HH/HL H3:HH/HL \u00b7 RSI 42.64 \u00b7 Seasonal -3.3%",
+      "verdict_notes": "3M:HH/HL 3M:Demand H4:HH/HL H3:HH/HL \u00b7 RSI 42.64 \u00b7 P/C 0.81 \u00b7 MaxPain $367.50 \u00b7 Call wall $400 (2026-12-21) \u00b7 Target $406.91 (+3%) \u00b7 Seasonal -3.3%",
       "entry_note": "",
-      "options_flow": {},
-      "best_option": {},
-      "value_option": {},
+      "options_flow": {
+        "total_call_oi": 21299,
+        "total_put_oi": 17235,
+        "pc_ratio": 0.81,
+        "max_pain": 367.5,
+        "top_call_wall": 400.0,
+        "top_call_oi": 3998,
+        "top_put_wall": 350.0,
+        "top_put_oi": 1781,
+        "expiry": "2026-12-21",
+        "call_walls_by_expiry": {
+          "2026-12-21": {
+            "strike": 400.0,
+            "oi": 3998
+          },
+          "2026-12-23": {
+            "strike": 400.0,
+            "oi": 1842
+          },
+          "2026-12-24": {
+            "strike": 450.0,
+            "oi": 15151
+          },
+          "2026-12-28": {
+            "strike": 400.0,
+            "oi": 855
+          }
+        }
+      },
+      "best_option": {
+        "type": "call",
+        "strike": 410.0,
+        "expiry": "2027-03-19",
+        "dte": 89,
+        "ask": 28.9,
+        "bid": 28.0,
+        "cost": 2890.0,
+        "open_interest": 3688,
+        "volume": 169,
+        "iv": 46.1,
+        "breakeven": 438.9,
+        "delta": 0.494,
+        "gamma": 0.0045,
+        "theta": -0.223,
+        "vega": 0.775
+      },
+      "value_option": {
+        "type": "call",
+        "strike": 250.0,
+        "expiry": "2028-12-15",
+        "dte": 726,
+        "ask": 193.5,
+        "bid": 191.0,
+        "cost": 19350.0,
+        "open_interest": 1076,
+        "volume": 11,
+        "iv": 61.0,
+        "breakeven": 443.5,
+        "delta": 0.858,
+        "gamma": 0.0007,
+        "theta": -0.07,
+        "vega": 1.245
+      },
       "best_contract": {},
       "pivots": {},
-      "analyst": {},
+      "analyst": {
+        "target_mean": 406.91,
+        "target_high": 600.0,
+        "target_low": 128.11,
+        "n_analysts": 43,
+        "rating_key": "buy"
+      },
       "seasonality": {
         "month": 12,
         "hist_avg_return_pct": -3.32,
@@ -11054,7 +11626,7 @@
       },
       "tv_ticker": "BARC.L",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:36:37.772279",
+      "timestamp": "2026-12-20T06:06:18.607613",
       "ict": {
         "by_tf": {
           "1m": {
@@ -11307,8 +11879,8 @@
             "tf": "1wk",
             "session": {
               "high": 389.8115,
-              "low": 315.4025,
-              "midpoint": 352.607,
+              "low": 315.4024,
+              "midpoint": 352.6069,
               "range_pts": 74.409
             },
             "sweep": null,
@@ -11332,7 +11904,7 @@
               "high": 217.2237,
               "low": 88.7286,
               "midpoint": 152.9762,
-              "range_pts": 128.4951
+              "range_pts": 128.495
             },
             "sweep": null,
             "bos": null,
@@ -11351,10 +11923,10 @@
           "3mo": {
             "tf": "3mo",
             "session": {
-              "high": 311.2808,
+              "high": 311.281,
               "low": 120.7699,
               "midpoint": 216.0254,
-              "range_pts": 190.5109
+              "range_pts": 190.511
             },
             "sweep": {
               "direction": "bullish",
@@ -11374,7 +11946,7 @@
               "top": 164.878,
               "bottom": 163.4476,
               "midpoint": 164.1628,
-              "height": 1.4305,
+              "height": 1.4304,
               "formed_at": "2024-03-01T00:00:00"
             },
             "retrace": {
@@ -11408,10 +11980,10 @@
           "6mo": {
             "tf": "6mo",
             "session": {
-              "high": 710.9462,
+              "high": 710.9461,
               "low": 43.4963,
-              "midpoint": 377.2213,
-              "range_pts": 667.4499
+              "midpoint": 377.2212,
+              "range_pts": 667.4497
             },
             "sweep": null,
             "bos": null,
@@ -11429,10 +12001,10 @@
           "12mo": {
             "tf": "12mo",
             "session": {
-              "high": 729.3168,
+              "high": 729.3172,
               "low": 43.4963,
-              "midpoint": 386.4066,
-              "range_pts": 685.8205
+              "midpoint": 386.4068,
+              "range_pts": 685.8208
             },
             "sweep": null,
             "bos": null,
@@ -11506,10 +12078,10 @@
         },
         "primary_tf": "3mo",
         "session": {
-          "high": 311.2808,
+          "high": 311.281,
           "low": 120.7699,
           "midpoint": 216.0254,
-          "range_pts": 190.5109
+          "range_pts": 190.511
         },
         "sweep": {
           "direction": "bullish",
@@ -11529,7 +12101,7 @@
           "top": 164.878,
           "bottom": 163.4476,
           "midpoint": 164.1628,
-          "height": 1.4305,
+          "height": 1.4304,
           "formed_at": "2024-03-01T00:00:00"
         },
         "retrace": {
@@ -12091,7 +12663,7 @@
       },
       "tv_ticker": "NOK",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:36:44.267944",
+      "timestamp": "2026-12-20T06:06:26.761700",
       "ict": {
         "by_tf": {
           "1m": {
@@ -12842,19 +13414,19 @@
       "best_option": {
         "type": "call",
         "strike": 9.0,
-        "expiry": "2027-02-19",
-        "dte": 61,
-        "ask": 0.52,
-        "bid": 0.48,
-        "cost": 52.0,
-        "open_interest": 7959,
-        "volume": 441,
-        "iv": 55.0,
-        "breakeven": 9.52,
-        "delta": 0.427,
-        "gamma": 0.209,
+        "expiry": "2027-03-19",
+        "dte": 89,
+        "ask": 0.67,
+        "bid": 0.64,
+        "cost": 67.0,
+        "open_interest": 32680,
+        "volume": 1187,
+        "iv": 55.2,
+        "breakeven": 9.67,
+        "delta": 0.462,
+        "gamma": 0.1746,
         "theta": -0.006,
-        "vega": 0.013
+        "vega": 0.016
       },
       "value_option": {
         "type": "call",
@@ -13753,7 +14325,7 @@
       },
       "tv_ticker": "CBOT:ZS1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:36:45.118542",
+      "timestamp": "2026-12-20T06:06:27.470914",
       "ict": {
         "by_tf": {
           "3m": {
@@ -14974,7 +15546,7 @@
       },
       "tv_ticker": "ANGX",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:36:45.402359",
+      "timestamp": "2026-12-20T06:06:28.157501",
       "ict": {
         "by_tf": {
           "1m": {
@@ -15682,95 +16254,45 @@
       "session_weight": 0.7,
       "session_label": "Closing dash",
       "pinned": true,
-      "verdict": "HOLD",
-      "verdict_score": 6,
-      "verdict_max": 10,
-      "verdict_pct": 60,
+      "verdict": "AVOID",
+      "verdict_score": 3,
+      "verdict_max": 8,
+      "verdict_pct": 38,
       "verdict_checklist": {
         "tech_setup": true,
         "market_structure": true,
         "rsi_ok": true,
-        "options_bullish": true,
+        "options_bullish": false,
         "price_below_maxpain": false,
         "above_pivot": false,
         "balance_sheet_ok": false,
-        "analyst_buy": true,
-        "analyst_target_upside": true,
+        "analyst_buy": null,
+        "analyst_target_upside": null,
         "seasonality_positive": false
       },
       "bear_verdict": "CLEAR",
-      "bear_score": 4,
-      "bear_score_max": 9,
-      "bear_score_pct": 44,
+      "bear_score": 3,
+      "bear_score_max": 7,
+      "bear_score_pct": 43,
       "bear_checklist": {
         "tech_setup_bear": true,
         "structure_down": true,
         "rsi_overbought": false,
         "options_bearish": false,
-        "price_above_maxpain": true,
+        "price_above_maxpain": false,
         "below_pivot": false,
-        "analyst_sell": false,
-        "analyst_target_downside": false,
+        "analyst_sell": null,
+        "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "H4:BOS H4:FVG H3:HH/HL H3:BOS \u00b7 RSI 50.36 \u00b7 P/C 0.05 \u00b7 MaxPain $2.50 \u00b7 Call wall $5 (2027-01-15) \u00b7 Target $8.20 (+67%) \u00b7 Seasonal -1.9%",
+      "verdict_notes": "H4:BOS H4:FVG H3:HH/HL H3:BOS \u00b7 RSI 50.36 \u00b7 Seasonal -1.9%",
       "entry_note": "",
-      "options_flow": {
-        "total_call_oi": 12838,
-        "total_put_oi": 623,
-        "pc_ratio": 0.05,
-        "max_pain": 2.5,
-        "top_call_wall": 5.0,
-        "top_call_oi": 3495,
-        "top_put_wall": 2.5,
-        "top_put_oi": 241,
-        "expiry": "2027-01-15",
-        "call_walls_by_expiry": {
-          "2027-01-15": {
-            "strike": 5.0,
-            "oi": 3495
-          },
-          "2027-02-19": {
-            "strike": 3.5,
-            "oi": 0
-          },
-          "2027-04-16": {
-            "strike": 10.0,
-            "oi": 3065
-          },
-          "2027-07-16": {
-            "strike": 3.0,
-            "oi": 135
-          }
-        }
-      },
+      "options_flow": {},
       "best_option": {},
-      "value_option": {
-        "type": "call",
-        "strike": 3.0,
-        "expiry": "2028-01-21",
-        "dte": 397,
-        "ask": 3.8,
-        "bid": 0.7,
-        "cost": 380.0,
-        "open_interest": 30,
-        "volume": 10,
-        "iv": 79.9,
-        "breakeven": 6.8,
-        "delta": 0.846,
-        "gamma": 0.0608,
-        "theta": -0.001,
-        "vega": 0.012
-      },
+      "value_option": {},
       "best_contract": {},
       "pivots": {},
-      "analyst": {
-        "target_mean": 8.2,
-        "target_high": 9.0,
-        "target_low": 6.0,
-        "n_analysts": 5,
-        "rating_key": "strong_buy"
-      },
+      "analyst": {},
       "seasonality": {
         "month": 12,
         "hist_avg_return_pct": -1.94,
@@ -15884,16 +16406,7 @@
         ]
       },
       "short_volume": {},
-      "gex": {
-        "net_gex": 942491,
-        "net_gex_bn": 0.001,
-        "expiry": "2027-01-15",
-        "regime": "Long Gamma",
-        "call_wall": 5.0,
-        "put_wall": 2.5,
-        "zero_gamma": 3.75,
-        "zero_gamma_method": "midpoint"
-      },
+      "gex": {},
       "direction": "long",
       "wyckoff_cycle": "Reaccumulation",
       "wyckoff_phase": "E",
@@ -16058,7 +16571,7 @@
       },
       "tv_ticker": "COMEX:HG1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:36:51.756753",
+      "timestamp": "2026-12-20T06:06:37.916470",
       "ict": {
         "by_tf": {
           "3m": {
@@ -19316,7 +19829,7 @@
       },
       "tv_ticker": "CT1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:36:51.849697",
+      "timestamp": "2026-12-20T06:06:37.544248",
       "ict": {
         "by_tf": {
           "3m": {
@@ -21683,7 +22196,7 @@
       },
       "tv_ticker": "ANT",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:36:58.678035",
+      "timestamp": "2026-12-20T06:06:46.286577",
       "ict": {
         "by_tf": {
           "1m": {
@@ -24678,7 +25191,7 @@
       },
       "tv_ticker": "ACGR",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:36:58.512429",
+      "timestamp": "2026-12-20T06:06:45.402626",
       "ict": {
         "by_tf": {
           "1h": {
@@ -25510,7 +26023,7 @@
       },
       "tv_ticker": "AIHY",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:36:58.556543",
+      "timestamp": "2026-12-20T06:06:46.333255",
       "ict": {
         "by_tf": {
           "3m": {
@@ -26419,7 +26932,7 @@
       },
       "tv_ticker": "AGNCM",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:36:58.827591",
+      "timestamp": "2026-12-20T06:06:46.540337",
       "ict": {
         "by_tf": {
           "3m": {
@@ -27220,12 +27733,20 @@
         "entry_status": "in_zone",
         "neckline": 64.7975
       },
-      "fundamentals": {},
+      "fundamentals": {
+        "company_name": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
+        "w52_high": 74.04,
+        "w52_low": 61.68,
+        "pe_ratio": 14.0,
+        "dividend_yield": 2.54,
+        "sharpe_ratio": 0.16,
+        "health_kind": "fund"
+      },
       "intrinsic_value": {},
-      "fundamental_conviction": 0.0,
-      "fundamental_grade": "F",
+      "fundamental_conviction": 7.5,
+      "fundamental_grade": "A-",
       "fundamental_sub_scores": {
-        "cheap": null,
+        "cheap": 7.5,
         "good_business": null,
         "healthy": null,
         "street": null
@@ -28163,16 +28684,16 @@
       "session_weight": 0.7,
       "session_label": "Closing dash",
       "pinned": false,
-      "verdict": "AVOID",
-      "verdict_score": 3,
+      "verdict": "HOLD",
+      "verdict_score": 5,
       "verdict_max": 8,
-      "verdict_pct": 38,
+      "verdict_pct": 62,
       "verdict_checklist": {
         "tech_setup": true,
         "market_structure": true,
         "rsi_ok": true,
-        "options_bullish": false,
-        "price_below_maxpain": false,
+        "options_bullish": true,
+        "price_below_maxpain": true,
         "above_pivot": false,
         "balance_sheet_ok": false,
         "analyst_buy": null,
@@ -28194,10 +28715,54 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "15m:BOS 15m:Demand 15m:FVG 3m:BOS \u00b7 RSI 36.47 \u00b7 Seasonal -0.1%",
+      "verdict_notes": "15m:BOS 15m:Demand 15m:FVG 3m:BOS \u00b7 RSI 36.47 \u00b7 P/C 0.13 \u00b7 MaxPain $65.00 \u00b7 Call wall $69 (2027-01-15) \u00b7 Seasonal -0.1%",
       "entry_note": "",
-      "options_flow": {},
-      "best_option": {},
+      "options_flow": {
+        "total_call_oi": 1930,
+        "total_put_oi": 256,
+        "pc_ratio": 0.13,
+        "max_pain": 65.0,
+        "top_call_wall": 69.0,
+        "top_call_oi": 850,
+        "top_put_wall": 62.0,
+        "top_put_oi": 136,
+        "expiry": "2027-01-15",
+        "call_walls_by_expiry": {
+          "2027-01-15": {
+            "strike": 69.0,
+            "oi": 850
+          },
+          "2027-02-19": {
+            "strike": 66.0,
+            "oi": 2
+          },
+          "2027-03-19": {
+            "strike": 70.0,
+            "oi": 185
+          },
+          "2027-06-17": {
+            "strike": 75.0,
+            "oi": 145
+          }
+        }
+      },
+      "best_option": {
+        "type": "call",
+        "strike": 65.0,
+        "expiry": "2027-03-19",
+        "dte": 89,
+        "ask": 4.9,
+        "bid": 1.1,
+        "cost": 490.0,
+        "open_interest": 86,
+        "volume": 5,
+        "iv": 39.5,
+        "breakeven": 69.9,
+        "delta": 0.553,
+        "gamma": 0.0314,
+        "theta": -0.032,
+        "vega": 0.126
+      },
       "value_option": {},
       "best_contract": {},
       "pivots": {},
@@ -28347,7 +28912,16 @@
         ]
       },
       "short_volume": {},
-      "gex": {},
+      "gex": {
+        "net_gex": 671769,
+        "net_gex_bn": 0.001,
+        "expiry": "2027-01-15",
+        "regime": "Long Gamma",
+        "call_wall": 66.0,
+        "put_wall": 62.0,
+        "zero_gamma": 65.17,
+        "zero_gamma_method": "flip"
+      },
       "direction": "long",
       "wyckoff_cycle": "Reaccumulation",
       "wyckoff_phase": "E",
@@ -28510,7 +29084,7 @@
       },
       "tv_ticker": "BRHY",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:05.866362",
+      "timestamp": "2026-12-20T06:06:53.585125",
       "ict": {
         "by_tf": {
           "3m": {
@@ -28826,14 +29400,14 @@
           "1mo": {
             "tf": "1mo",
             "session": {
-              "high": 49.0261,
+              "high": 49.026,
               "low": 42.0729,
               "midpoint": 45.5495,
               "range_pts": 6.9531
             },
             "sweep": {
               "direction": "bearish",
-              "swept_level": 49.0261,
+              "swept_level": 49.026,
               "depth_pts": 0.4134,
               "wick": 49.4395,
               "timestamp": "2026-11-01T00:00:00"
@@ -29413,7 +29987,7 @@
       },
       "tv_ticker": "IEF",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:07.192193",
+      "timestamp": "2026-12-20T06:06:55.905260",
       "ict": {
         "by_tf": {
           "1m": {
@@ -29777,9 +30351,9 @@
             "tf": "12mo",
             "session": {
               "high": 76.0369,
-              "low": 48.2889,
+              "low": 48.289,
               "midpoint": 62.1629,
-              "range_pts": 27.748
+              "range_pts": 27.7479
             },
             "sweep": null,
             "bos": null,
@@ -30826,7 +31400,7 @@
       },
       "tv_ticker": "NG.L",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:07.157060",
+      "timestamp": "2026-12-20T06:06:55.705516",
       "ict": {
         "by_tf": {
           "1m": {
@@ -31101,15 +31675,15 @@
           "1wk": {
             "tf": "1wk",
             "session": {
-              "high": 1152.8881,
-              "low": 999.4693,
+              "high": 1152.888,
+              "low": 999.4695,
               "midpoint": 1076.1787,
-              "range_pts": 153.4187
+              "range_pts": 153.4185
             },
             "sweep": {
               "direction": "bearish",
-              "swept_level": 1152.8881,
-              "depth_pts": 15.4529,
+              "swept_level": 1152.888,
+              "depth_pts": 15.453,
               "wick": 1168.3409,
               "timestamp": "2026-10-05T00:00:00"
             },
@@ -31128,15 +31702,15 @@
           "1mo": {
             "tf": "1mo",
             "session": {
-              "high": 1090.8627,
-              "low": 803.1575,
-              "midpoint": 947.0101,
-              "range_pts": 287.7052
+              "high": 1090.8628,
+              "low": 803.1576,
+              "midpoint": 947.0102,
+              "range_pts": 287.7053
             },
             "sweep": {
               "direction": "bearish",
-              "swept_level": 1090.8627,
-              "depth_pts": 12.0518,
+              "swept_level": 1090.8628,
+              "depth_pts": 12.0516,
               "wick": 1102.9145,
               "timestamp": "2025-05-01T00:00:00"
             },
@@ -31155,15 +31729,15 @@
           "3mo": {
             "tf": "3mo",
             "session": {
-              "high": 1245.4979,
+              "high": 1245.4977,
               "low": 655.5281,
-              "midpoint": 950.513,
-              "range_pts": 589.9697
+              "midpoint": 950.5129,
+              "range_pts": 589.9696
             },
             "sweep": {
               "direction": "bearish",
-              "swept_level": 1245.4979,
-              "depth_pts": 20.8297,
+              "swept_level": 1245.4977,
+              "depth_pts": 20.8298,
               "wick": 1266.3276,
               "timestamp": "2026-06-01T00:00:00"
             },
@@ -31182,15 +31756,15 @@
           "6mo": {
             "tf": "6mo",
             "session": {
-              "high": 1159.9114,
+              "high": 1159.9115,
               "low": 292.791,
               "midpoint": 726.3512,
-              "range_pts": 867.1204
+              "range_pts": 867.1205
             },
             "sweep": {
               "direction": "bearish",
-              "swept_level": 1159.9114,
-              "depth_pts": 66.9611,
+              "swept_level": 1159.9115,
+              "depth_pts": 66.961,
               "wick": 1226.8725,
               "timestamp": "2023-03-01T00:00:00"
             },
@@ -31217,8 +31791,8 @@
             "sweep": {
               "direction": "bearish",
               "swept_level": 1159.9114,
-              "depth_pts": 66.9613,
-              "wick": 1226.8727,
+              "depth_pts": 66.9611,
+              "wick": 1226.8725,
               "timestamp": "2023-03-01T00:00:00"
             },
             "bos": null,
@@ -31766,7 +32340,7 @@
       },
       "tv_ticker": "AFEM",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:12.515725",
+      "timestamp": "2026-12-20T06:06:54.845431",
       "ict": {
         "by_tf": {
           "3m": {
@@ -31993,7 +32567,7 @@
               "high": 75.3494,
               "low": 65.5605,
               "midpoint": 70.4549,
-              "range_pts": 9.7889
+              "range_pts": 9.789
             },
             "sweep": null,
             "bos": null,
@@ -32102,7 +32676,7 @@
             "sweep": {
               "direction": "bearish",
               "swept_level": 62.2598,
-              "depth_pts": 4.0704,
+              "depth_pts": 4.0705,
               "wick": 66.3303,
               "timestamp": "2024-12-01T00:00:00"
             },
@@ -32183,7 +32757,7 @@
         "sweep": {
           "direction": "bearish",
           "swept_level": 62.2598,
-          "depth_pts": 4.0704,
+          "depth_pts": 4.0705,
           "wick": 66.3303,
           "timestamp": "2024-12-01T00:00:00"
         },
@@ -32664,7 +33238,7 @@
       },
       "tv_ticker": "BIIB",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:14.200537",
+      "timestamp": "2026-12-20T06:07:02.575446",
       "ict": {
         "by_tf": {
           "1m": {
@@ -33713,7 +34287,7 @@
       },
       "tv_ticker": "AUXX",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:14.872189",
+      "timestamp": "2026-12-20T06:07:03.542315",
       "ict": {
         "by_tf": {
           "1m": {
@@ -34433,6 +35007,867 @@
       "wyckoff_pf_target": 3.443,
       "wyckoff_pf_cols": 14,
       "first_seen": "2026-12-19T10:52:37.516856",
+      "live_since": null
+    },
+    {
+      "ticker": "OKB-USD",
+      "price": 80.7192,
+      "primary_tfs": [
+        "3M"
+      ],
+      "entry_tfs": [],
+      "mtf_score": 4.3,
+      "signals": [
+        "Bullish Engulf",
+        "Morning Star"
+      ],
+      "smc_signals": [
+        "Demand Zone",
+        "Engulfing",
+        "Morning Star",
+        "Liq. Sweep (BEAR)"
+      ],
+      "bear_signals": [
+        "Bear Breaker",
+        "Desc. Trendline",
+        "Supply Zone",
+        "H&S",
+        "LH/LL",
+        "Bear Railway",
+        "Bear Order Block",
+        "Bearish Engulf",
+        "Evening Star",
+        "BOS \u2193",
+        "Bear FVG",
+        "UTAD + trigger",
+        "Bear Displacement"
+      ],
+      "tech_summary": "3M: at demand zone, bullish engulfing \u00b7 M: breaker block support, at demand zone \u00b7 W: breaker block support, Wyckoff spring",
+      "entry_levels": {},
+      "fundamentals": {
+        "company_name": "OKB USD",
+        "w52_high": 140.784,
+        "w52_low": 61.745,
+        "market_cap": "$1.7B",
+        "sharpe_ratio": -0.24,
+        "health_kind": "company",
+        "volume": "$13M"
+      },
+      "intrinsic_value": {},
+      "fundamental_conviction": 0.0,
+      "fundamental_grade": "F",
+      "fundamental_sub_scores": {
+        "cheap": null,
+        "good_business": null,
+        "healthy": null,
+        "street": null
+      },
+      "tv_ticker": "CRYPTO:OKBUSD",
+      "session": "AFTER HOURS",
+      "timestamp": "2026-12-20T06:07:30.454179",
+      "ict": {
+        "by_tf": {
+          "1m": {
+            "tf": "1m",
+            "session": {
+              "high": 81.576,
+              "low": 80.6255,
+              "midpoint": 81.1008,
+              "range_pts": 0.9504
+            },
+            "sweep": null,
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "ACCUMULATION",
+            "alert": false,
+            "verdict": "SCANNING",
+            "status_line": "NO SWEEP (1m) \u2014 range building",
+            "book_clues": [
+              "smash_reversal_long",
+              "in_discount"
+            ]
+          },
+          "3m": {
+            "tf": "3m",
+            "session": {
+              "high": 81.576,
+              "low": 80.6255,
+              "midpoint": 81.1008,
+              "range_pts": 0.9504
+            },
+            "sweep": null,
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "ACCUMULATION",
+            "alert": false,
+            "verdict": "SCANNING",
+            "status_line": "NO SWEEP (3m) \u2014 range building",
+            "book_clues": [
+              "smash_reversal_long",
+              "in_discount"
+            ]
+          },
+          "5m": {
+            "tf": "5m",
+            "session": {
+              "high": 81.576,
+              "low": 80.6255,
+              "midpoint": 81.1008,
+              "range_pts": 0.9504
+            },
+            "sweep": null,
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "ACCUMULATION",
+            "alert": false,
+            "verdict": "SCANNING",
+            "status_line": "NO SWEEP (5m) \u2014 range building",
+            "book_clues": [
+              "smash_reversal_long",
+              "in_discount"
+            ]
+          },
+          "15m": {
+            "tf": "15m",
+            "session": {
+              "high": 81.576,
+              "low": 80.6255,
+              "midpoint": 81.1008,
+              "range_pts": 0.9504
+            },
+            "sweep": null,
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "ACCUMULATION",
+            "alert": false,
+            "verdict": "SCANNING",
+            "status_line": "NO SWEEP (15m) \u2014 range building",
+            "book_clues": [
+              "brooks_choch_down",
+              "in_discount"
+            ]
+          },
+          "30m": {
+            "tf": "30m",
+            "session": {
+              "high": 81.576,
+              "low": 80.6255,
+              "midpoint": 81.1008,
+              "range_pts": 0.9504
+            },
+            "sweep": {
+              "direction": "bullish",
+              "swept_level": 80.6255,
+              "depth_pts": 0.0484,
+              "wick": 80.5772,
+              "timestamp": "2026-12-20T03:00:00+00:00"
+            },
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "SWEPT",
+            "alert": false,
+            "verdict": "WAIT",
+            "status_line": "SWEEP (30m) \u2014 waiting for BOS",
+            "book_clues": [
+              "dalton_failed_auction_low",
+              "in_discount"
+            ]
+          },
+          "45m": {
+            "tf": "45m",
+            "session": {
+              "high": 81.576,
+              "low": 80.6255,
+              "midpoint": 81.1008,
+              "range_pts": 0.9504
+            },
+            "sweep": {
+              "direction": "bullish",
+              "swept_level": 80.6255,
+              "depth_pts": 0.0484,
+              "wick": 80.5772,
+              "timestamp": "2026-12-20T03:00:00+00:00"
+            },
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "SWEPT",
+            "alert": false,
+            "verdict": "WAIT",
+            "status_line": "SWEEP (45m) \u2014 waiting for BOS",
+            "book_clues": [
+              "dalton_failed_auction_low",
+              "in_discount"
+            ]
+          },
+          "1h": {
+            "tf": "1h",
+            "session": {
+              "high": 81.576,
+              "low": 80.6255,
+              "midpoint": 81.1008,
+              "range_pts": 0.9504
+            },
+            "sweep": {
+              "direction": "bullish",
+              "swept_level": 80.6255,
+              "depth_pts": 0.0484,
+              "wick": 80.5772,
+              "timestamp": "2026-12-20T03:00:00+00:00"
+            },
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "SWEPT",
+            "alert": false,
+            "verdict": "WAIT",
+            "status_line": "SWEEP (1h) \u2014 waiting for BOS",
+            "book_clues": [
+              "in_discount"
+            ]
+          },
+          "2h": {
+            "tf": "2h",
+            "session": {
+              "high": 81.576,
+              "low": 80.6255,
+              "midpoint": 81.1008,
+              "range_pts": 0.9504
+            },
+            "sweep": {
+              "direction": "bullish",
+              "swept_level": 80.6255,
+              "depth_pts": 0.0484,
+              "wick": 80.5772,
+              "timestamp": "2026-12-20T03:00:00+00:00"
+            },
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "SWEPT",
+            "alert": false,
+            "verdict": "WAIT",
+            "status_line": "SWEEP (2h) \u2014 waiting for BOS",
+            "book_clues": [
+              "in_discount"
+            ]
+          },
+          "3h": {
+            "tf": "3h",
+            "session": {
+              "high": 81.576,
+              "low": 80.6255,
+              "midpoint": 81.1008,
+              "range_pts": 0.9504
+            },
+            "sweep": {
+              "direction": "bullish",
+              "swept_level": 80.6255,
+              "depth_pts": 0.0484,
+              "wick": 80.5772,
+              "timestamp": "2026-12-20T03:00:00+00:00"
+            },
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "SWEPT",
+            "alert": false,
+            "verdict": "WAIT",
+            "status_line": "SWEEP (3h) \u2014 waiting for BOS",
+            "book_clues": [
+              "in_discount"
+            ]
+          },
+          "4h": {
+            "tf": "4h",
+            "session": {
+              "high": 81.1593,
+              "low": 80.6255,
+              "midpoint": 80.8924,
+              "range_pts": 0.5338
+            },
+            "sweep": {
+              "direction": "bearish",
+              "swept_level": 81.1593,
+              "depth_pts": 0.4167,
+              "wick": 81.576,
+              "timestamp": "2026-12-20T04:00:00+00:00"
+            },
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "SWEPT",
+            "alert": false,
+            "verdict": "WAIT",
+            "status_line": "SWEEP (4h) \u2014 waiting for BOS",
+            "book_clues": [
+              "brooks_choch_down",
+              "in_discount"
+            ]
+          },
+          "1d": {
+            "tf": "1d",
+            "session": {
+              "high": 140.784,
+              "low": 110.0021,
+              "midpoint": 125.393,
+              "range_pts": 30.7818
+            },
+            "sweep": null,
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "ACCUMULATION",
+            "alert": false,
+            "verdict": "SCANNING",
+            "status_line": "NO SWEEP (1d) \u2014 range building",
+            "book_clues": [
+              "in_discount"
+            ]
+          },
+          "1wk": {
+            "tf": "1wk",
+            "session": {
+              "high": 257.0288,
+              "low": 44.4468,
+              "midpoint": 150.7378,
+              "range_pts": 212.582
+            },
+            "sweep": null,
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "ACCUMULATION",
+            "alert": false,
+            "verdict": "SCANNING",
+            "status_line": "NO SWEEP (1wk) \u2014 range building",
+            "book_clues": [
+              "dalton_failed_auction_low",
+              "in_discount"
+            ]
+          },
+          "1mo": {
+            "tf": "1mo",
+            "session": {
+              "high": 44.1691,
+              "low": 4.014,
+              "midpoint": 24.0915,
+              "range_pts": 40.1551
+            },
+            "sweep": null,
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "ACCUMULATION",
+            "alert": false,
+            "verdict": "SCANNING",
+            "status_line": "NO SWEEP (1mo) \u2014 range building",
+            "book_clues": [
+              "in_premium"
+            ]
+          },
+          "3mo": {
+            "tf": "3mo",
+            "session": {
+              "high": 73.8261,
+              "low": 1.2531,
+              "midpoint": 37.5396,
+              "range_pts": 72.573
+            },
+            "sweep": null,
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "ACCUMULATION",
+            "alert": false,
+            "verdict": "SCANNING",
+            "status_line": "NO SWEEP (3mo) \u2014 range building",
+            "book_clues": [
+              "in_premium"
+            ]
+          },
+          "6mo": {
+            "tf": "6mo",
+            "session": {
+              "high": 73.8261,
+              "low": 1.2531,
+              "midpoint": 37.5396,
+              "range_pts": 72.573
+            },
+            "sweep": null,
+            "bos": null,
+            "ifvg": null,
+            "retrace": null,
+            "targets": [],
+            "stage": "ACCUMULATION",
+            "alert": false,
+            "verdict": "SCANNING",
+            "status_line": "NO SWEEP (6mo) \u2014 range building",
+            "book_clues": [
+              "in_premium"
+            ]
+          }
+        },
+        "found_on": {
+          "sweep": [
+            "30m",
+            "45m",
+            "1h",
+            "2h",
+            "3h",
+            "4h"
+          ],
+          "bos": [],
+          "ifvg": [],
+          "entry_zone": [],
+          "approaching": [],
+          "invalidated": []
+        },
+        "book_clues": {
+          "smash_reversal_long": [
+            "1m",
+            "3m",
+            "5m"
+          ],
+          "in_discount": [
+            "1m",
+            "3m",
+            "5m",
+            "15m",
+            "30m",
+            "45m",
+            "1h",
+            "2h",
+            "3h",
+            "4h",
+            "1d",
+            "1wk"
+          ],
+          "brooks_choch_down": [
+            "15m",
+            "4h"
+          ],
+          "dalton_failed_auction_low": [
+            "30m",
+            "45m",
+            "1wk"
+          ],
+          "in_premium": [
+            "1mo",
+            "3mo",
+            "6mo"
+          ]
+        },
+        "primary_tf": "4h",
+        "session": {
+          "high": 81.1593,
+          "low": 80.6255,
+          "midpoint": 80.8924,
+          "range_pts": 0.5338
+        },
+        "sweep": {
+          "direction": "bearish",
+          "swept_level": 81.1593,
+          "depth_pts": 0.4167,
+          "wick": 81.576,
+          "timestamp": "2026-12-20T04:00:00+00:00"
+        },
+        "bos": null,
+        "ifvg": null,
+        "retrace": null,
+        "targets": [],
+        "stage": "SWEPT",
+        "alert": false,
+        "plan": null,
+        "verdict": "WAIT",
+        "status_line": "SWEEP (4h) \u2014 waiting for BOS"
+      },
+      "golden_entry": false,
+      "golden_spring": false,
+      "golden_spring_tfs": [
+        "W"
+      ],
+      "golden_reversal": false,
+      "golden_reversal_tfs": {
+        "htf": [
+          "D",
+          "H4"
+        ],
+        "ltf": []
+      },
+      "golden_reversal_short": true,
+      "golden_reversal_short_tfs": {
+        "htf": [
+          "W",
+          "D",
+          "H4"
+        ],
+        "ltf": [
+          "H2",
+          "30m",
+          "15m",
+          "5m",
+          "3m"
+        ]
+      },
+      "tech_conviction": 4,
+      "tech_pillars": {
+        "line_pattern": true,
+        "candle": true,
+        "volume": true,
+        "correlation": true,
+        "time_of_day": false
+      },
+      "tech_tfs": [
+        "3M",
+        "W",
+        "D",
+        "H4",
+        "H3",
+        "H2",
+        "H1",
+        "45m",
+        "30m",
+        "15m",
+        "5m",
+        "3m",
+        "1m"
+      ],
+      "golden_technical": false,
+      "ict_conviction": 4,
+      "ict_pillars": {
+        "sweep": true,
+        "bos": false,
+        "fvg": false,
+        "order_block": true,
+        "entry_zone": false,
+        "trigger": true
+      },
+      "golden_ict": false,
+      "golden_wyckoff": false,
+      "golden_setup": false,
+      "tech_elite": false,
+      "tech_entry_live": false,
+      "tech_rev_stack_tfs": [],
+      "tech_rev_stack_htf": 0,
+      "tech_ltf_confirm_tfs": [],
+      "tech_entry_timing": "retest",
+      "ict_elite": false,
+      "ict_entry_live": false,
+      "wyckoff_elite": true,
+      "wyckoff_entry_live": false,
+      "rvol": 1.64,
+      "in_killzone": false,
+      "session_weight": 0.4,
+      "session_label": "Pre-market",
+      "pinned": false,
+      "verdict": "HOLD",
+      "verdict_score": 4,
+      "verdict_max": 8,
+      "verdict_pct": 50,
+      "verdict_checklist": {
+        "tech_setup": true,
+        "market_structure": false,
+        "rsi_ok": true,
+        "options_bullish": false,
+        "price_below_maxpain": false,
+        "above_pivot": false,
+        "balance_sheet_ok": true,
+        "analyst_buy": null,
+        "analyst_target_upside": null,
+        "seasonality_positive": true
+      },
+      "bear_verdict": "CLEAR",
+      "bear_score": 0,
+      "bear_score_max": 7,
+      "bear_score_pct": 0,
+      "bear_checklist": {
+        "tech_setup_bear": false,
+        "structure_down": false,
+        "rsi_overbought": false,
+        "options_bearish": false,
+        "price_above_maxpain": false,
+        "below_pivot": false,
+        "analyst_sell": null,
+        "analyst_target_downside": null,
+        "seasonality_negative": false
+      },
+      "verdict_notes": "3M:Demand \u00b7 RSI 60.13 \u00b7 Seasonal +1.5%",
+      "entry_note": "",
+      "options_flow": {},
+      "best_option": {},
+      "value_option": {},
+      "best_contract": {},
+      "pivots": {},
+      "analyst": {},
+      "seasonality": {
+        "month": 12,
+        "hist_avg_return_pct": 1.49,
+        "historically_positive": true
+      },
+      "signals_by_tf": {
+        "Demand Zone": [
+          "3M",
+          "M",
+          "H3",
+          "H2",
+          "45m",
+          "5m"
+        ],
+        "Engulfing": [
+          "3M",
+          "W"
+        ],
+        "Morning Star": [
+          "3M"
+        ],
+        "Breaker": [
+          "M",
+          "W",
+          "D",
+          "H4",
+          "H3",
+          "H2",
+          "H1",
+          "45m",
+          "30m"
+        ],
+        "Trendline": [
+          "M",
+          "D",
+          "H4",
+          "H3",
+          "H2",
+          "H1",
+          "45m",
+          "30m",
+          "15m",
+          "5m",
+          "3m",
+          "1m"
+        ],
+        "Wyckoff Spring": [
+          "W"
+        ],
+        "Spring + trigger": [
+          "W"
+        ],
+        "Railway": [
+          "W"
+        ],
+        "Inv. H&S": [
+          "D",
+          "H4",
+          "H3",
+          "H2",
+          "H1",
+          "45m",
+          "30m",
+          "15m",
+          "5m",
+          "3m",
+          "1m"
+        ]
+      },
+      "bear_signals_by_tf": {
+        "Bear Breaker": [
+          "M",
+          "W",
+          "D",
+          "H4",
+          "H3",
+          "H2",
+          "H1",
+          "45m",
+          "30m",
+          "15m"
+        ],
+        "Desc. Trendline": [
+          "M",
+          "W",
+          "D",
+          "H4",
+          "H3",
+          "H2",
+          "H1",
+          "45m",
+          "30m",
+          "15m",
+          "5m",
+          "3m",
+          "1m"
+        ],
+        "Supply Zone": [
+          "D",
+          "H4",
+          "H1",
+          "30m",
+          "15m",
+          "3m"
+        ],
+        "H&S": [
+          "D",
+          "H4",
+          "H3",
+          "H2",
+          "H1",
+          "45m",
+          "30m",
+          "15m",
+          "5m",
+          "3m",
+          "1m"
+        ],
+        "LH/LL": [
+          "H3",
+          "H2",
+          "H1",
+          "45m",
+          "3m",
+          "1m"
+        ],
+        "Bear Railway": [
+          "H3"
+        ],
+        "Bear Order Block": [
+          "H2"
+        ],
+        "Bearish Engulf": [
+          "30m",
+          "15m",
+          "5m"
+        ],
+        "Evening Star": [
+          "30m"
+        ],
+        "BOS \u2193": [
+          "5m",
+          "3m",
+          "1m"
+        ],
+        "Bear FVG": [
+          "5m",
+          "3m",
+          "1m"
+        ],
+        "UTAD + trigger": [
+          "3m"
+        ],
+        "Bear Displacement": [
+          "1m"
+        ]
+      },
+      "short_volume": {},
+      "gex": {},
+      "direction": "long",
+      "wyckoff_cycle": "Reaccumulation",
+      "wyckoff_phase": "C",
+      "wyckoff_conviction": 8,
+      "wyckoff_reason": "BUY \u2014 Reaccumulation \u00b7 Phase C (the test (Spring/UTAD) \u2014 highest-R entry) \u00b7 conviction 8/10",
+      "wyckoff_by_tf": {
+        "Reaccumulation": [
+          "6M",
+          "3M",
+          "M",
+          "W",
+          "H3",
+          "H2",
+          "45m"
+        ],
+        "Distribution": [
+          "H1",
+          "30m",
+          "15m",
+          "5m",
+          "3m",
+          "1m"
+        ]
+      },
+      "wyckoff_laws": {
+        "supply_demand": {
+          "active": true,
+          "tfs": [
+            "6M",
+            "3M",
+            "M",
+            "H3",
+            "H2",
+            "45m",
+            "5m"
+          ],
+          "note": "Demand is absorbing supply at the lows \u2014 buyers in control, price rising"
+        },
+        "cause_effect": {
+          "active": true,
+          "tfs": [
+            "M",
+            "W",
+            "D",
+            "H4",
+            "H3",
+            "H2",
+            "H1",
+            "45m",
+            "30m",
+            "15m",
+            "5m",
+            "3m",
+            "1m"
+          ],
+          "note": "Accumulation cause built in the range \u2192 projecting a markup target higher"
+        },
+        "effort_result": {
+          "active": true,
+          "tfs": [
+            "3M",
+            "M",
+            "W",
+            "H1",
+            "45m",
+            "30m",
+            "15m",
+            "5m",
+            "1m"
+          ],
+          "note": "Effort (volume) confirming the upside result \u2014 bullish displacement"
+        }
+      },
+      "wyckoff_volume": {
+        "confirms": true,
+        "contradicts": false,
+        "score_adj": 0,
+        "clues": [
+          "climax_volume_sc",
+          "shortening_thrust_down",
+          "vp_spring_reclaim_val",
+          "vsa_no_supply",
+          "weis_spring_low_vol",
+          "weis_test_low_vol"
+        ]
+      },
+      "wyckoff_rs_vs_spy": -29.76,
+      "wyckoff_pf_target": 99.9522,
+      "wyckoff_pf_cols": 10,
+      "first_seen": "2026-12-20T01:04:22.012888",
       "live_since": null
     },
     {
@@ -37646,7 +39081,7 @@
       },
       "tv_ticker": "CC1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:22.150731",
+      "timestamp": "2026-12-20T06:07:13.543351",
       "ict": {
         "by_tf": {
           "3m": {
@@ -38425,7 +39860,7 @@
       },
       "tv_ticker": "BNGE",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:25.113825",
+      "timestamp": "2026-12-20T06:07:13.326779",
       "ict": {
         "by_tf": {
           "1h": {
@@ -38576,7 +40011,7 @@
             "session": {
               "high": 23.9078,
               "low": 15.2939,
-              "midpoint": 19.6009,
+              "midpoint": 19.6008,
               "range_pts": 8.6139
             },
             "sweep": null,
@@ -40672,7 +42107,7 @@
       },
       "tv_ticker": "BAGX",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:27.957286",
+      "timestamp": "2026-12-20T06:07:20.929122",
       "ict": {
         "by_tf": {
           "15m": {
@@ -41262,7 +42697,7 @@
       },
       "tv_ticker": "AINF",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:28.696446",
+      "timestamp": "2026-12-20T06:07:22.277234",
       "ict": {
         "by_tf": {
           "15m": {
@@ -41885,7 +43320,7 @@
       },
       "tv_ticker": "SMH",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:31.878809",
+      "timestamp": "2026-12-20T06:07:24.911019",
       "ict": {
         "by_tf": {
           "1m": {
@@ -44093,905 +45528,6 @@
       "wyckoff_pf_target": 1587.897,
       "wyckoff_pf_cols": 11,
       "first_seen": "2026-12-19T12:17:52.066048",
-      "live_since": null
-    },
-    {
-      "ticker": "OKB-USD",
-      "price": 80.7183,
-      "primary_tfs": [
-        "3M"
-      ],
-      "entry_tfs": [],
-      "mtf_score": 1.8,
-      "signals": [
-        "Bullish Engulf",
-        "Morning Star"
-      ],
-      "smc_signals": [
-        "Demand Zone",
-        "Engulfing",
-        "Morning Star",
-        "Liq. Sweep (BEAR)"
-      ],
-      "bear_signals": [
-        "Bear Breaker",
-        "Desc. Trendline",
-        "Supply Zone",
-        "H&S",
-        "LH/LL",
-        "Bear Railway",
-        "Bear Order Block",
-        "UTAD + trigger",
-        "BOS \u2193",
-        "Bear FVG",
-        "Bear Displacement"
-      ],
-      "tech_summary": "3M: at demand zone, bullish engulfing \u00b7 M: breaker block support, at demand zone \u00b7 W: breaker block support, Wyckoff spring",
-      "entry_levels": {
-        "entry_low": 80.693,
-        "entry_high": 80.6992,
-        "mean_threshold": 80.6961,
-        "stop": 80.4912,
-        "t1": 82.3327,
-        "t2": 83.1398,
-        "basis": "1m FVG",
-        "direction": "long",
-        "entry_status": "in_zone",
-        "neckline": 80.695
-      },
-      "fundamentals": {
-        "company_name": "OKB USD",
-        "w52_high": 140.784,
-        "w52_low": 61.745,
-        "market_cap": "$1.7B",
-        "sharpe_ratio": -0.24,
-        "health_kind": "company",
-        "volume": "$13M"
-      },
-      "intrinsic_value": {},
-      "fundamental_conviction": 0.0,
-      "fundamental_grade": "F",
-      "fundamental_sub_scores": {
-        "cheap": null,
-        "good_business": null,
-        "healthy": null,
-        "street": null
-      },
-      "tv_ticker": "CRYPTO:OKBUSD",
-      "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:07.460354",
-      "ict": {
-        "by_tf": {
-          "1m": {
-            "tf": "1m",
-            "session": {
-              "high": 81.576,
-              "low": 80.6255,
-              "midpoint": 81.1008,
-              "range_pts": 0.9504
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (1m) \u2014 range building",
-            "book_clues": [
-              "in_premium"
-            ]
-          },
-          "3m": {
-            "tf": "3m",
-            "session": {
-              "high": 81.576,
-              "low": 80.6255,
-              "midpoint": 81.1008,
-              "range_pts": 0.9504
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (3m) \u2014 range building",
-            "book_clues": [
-              "smash_reversal_long",
-              "in_discount"
-            ]
-          },
-          "5m": {
-            "tf": "5m",
-            "session": {
-              "high": 81.576,
-              "low": 80.6255,
-              "midpoint": 81.1008,
-              "range_pts": 0.9504
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (5m) \u2014 range building",
-            "book_clues": [
-              "smash_reversal_long",
-              "in_discount"
-            ]
-          },
-          "15m": {
-            "tf": "15m",
-            "session": {
-              "high": 81.576,
-              "low": 80.6255,
-              "midpoint": 81.1008,
-              "range_pts": 0.9504
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (15m) \u2014 range building",
-            "book_clues": [
-              "dalton_failed_auction_low",
-              "displacement_down_volume",
-              "in_discount"
-            ]
-          },
-          "30m": {
-            "tf": "30m",
-            "session": {
-              "high": 81.576,
-              "low": 80.6255,
-              "midpoint": 81.1008,
-              "range_pts": 0.9504
-            },
-            "sweep": {
-              "direction": "bullish",
-              "swept_level": 80.6255,
-              "depth_pts": 0.0484,
-              "wick": 80.5772,
-              "timestamp": "2026-12-20T03:00:00+00:00"
-            },
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "SWEPT",
-            "alert": false,
-            "verdict": "WAIT",
-            "status_line": "SWEEP (30m) \u2014 waiting for BOS",
-            "book_clues": [
-              "in_discount"
-            ]
-          },
-          "45m": {
-            "tf": "45m",
-            "session": {
-              "high": 81.576,
-              "low": 80.6255,
-              "midpoint": 81.1008,
-              "range_pts": 0.9504
-            },
-            "sweep": {
-              "direction": "bullish",
-              "swept_level": 80.6255,
-              "depth_pts": 0.0484,
-              "wick": 80.5772,
-              "timestamp": "2026-12-20T03:00:00+00:00"
-            },
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "SWEPT",
-            "alert": false,
-            "verdict": "WAIT",
-            "status_line": "SWEEP (45m) \u2014 waiting for BOS",
-            "book_clues": [
-              "in_discount"
-            ]
-          },
-          "1h": {
-            "tf": "1h",
-            "session": {
-              "high": 81.576,
-              "low": 80.6255,
-              "midpoint": 81.1008,
-              "range_pts": 0.9504
-            },
-            "sweep": {
-              "direction": "bullish",
-              "swept_level": 80.6255,
-              "depth_pts": 0.0484,
-              "wick": 80.5772,
-              "timestamp": "2026-12-20T03:00:00+00:00"
-            },
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "SWEPT",
-            "alert": false,
-            "verdict": "WAIT",
-            "status_line": "SWEEP (1h) \u2014 waiting for BOS",
-            "book_clues": [
-              "brooks_choch_down",
-              "in_discount"
-            ]
-          },
-          "2h": {
-            "tf": "2h",
-            "session": {
-              "high": 81.576,
-              "low": 80.6255,
-              "midpoint": 81.1008,
-              "range_pts": 0.9504
-            },
-            "sweep": {
-              "direction": "bullish",
-              "swept_level": 80.6255,
-              "depth_pts": 0.0484,
-              "wick": 80.5772,
-              "timestamp": "2026-12-20T03:00:00+00:00"
-            },
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "SWEPT",
-            "alert": false,
-            "verdict": "WAIT",
-            "status_line": "SWEEP (2h) \u2014 waiting for BOS",
-            "book_clues": [
-              "brooks_choch_down",
-              "in_discount"
-            ]
-          },
-          "3h": {
-            "tf": "3h",
-            "session": {
-              "high": 81.576,
-              "low": 80.6255,
-              "midpoint": 81.1008,
-              "range_pts": 0.9504
-            },
-            "sweep": {
-              "direction": "bullish",
-              "swept_level": 80.6255,
-              "depth_pts": 0.0484,
-              "wick": 80.5772,
-              "timestamp": "2026-12-20T03:00:00+00:00"
-            },
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "SWEPT",
-            "alert": false,
-            "verdict": "WAIT",
-            "status_line": "SWEEP (3h) \u2014 waiting for BOS",
-            "book_clues": [
-              "brooks_choch_down",
-              "in_discount"
-            ]
-          },
-          "4h": {
-            "tf": "4h",
-            "session": {
-              "high": 81.1593,
-              "low": 80.6255,
-              "midpoint": 80.8924,
-              "range_pts": 0.5338
-            },
-            "sweep": {
-              "direction": "bearish",
-              "swept_level": 81.1593,
-              "depth_pts": 0.4167,
-              "wick": 81.576,
-              "timestamp": "2026-12-20T04:00:00+00:00"
-            },
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "SWEPT",
-            "alert": false,
-            "verdict": "WAIT",
-            "status_line": "SWEEP (4h) \u2014 waiting for BOS",
-            "book_clues": [
-              "brooks_choch_down",
-              "in_discount"
-            ]
-          },
-          "1d": {
-            "tf": "1d",
-            "session": {
-              "high": 140.784,
-              "low": 110.0021,
-              "midpoint": 125.393,
-              "range_pts": 30.7818
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (1d) \u2014 range building",
-            "book_clues": [
-              "in_discount"
-            ]
-          },
-          "1wk": {
-            "tf": "1wk",
-            "session": {
-              "high": 257.0288,
-              "low": 44.4468,
-              "midpoint": 150.7378,
-              "range_pts": 212.582
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (1wk) \u2014 range building",
-            "book_clues": [
-              "dalton_failed_auction_low",
-              "in_discount"
-            ]
-          },
-          "1mo": {
-            "tf": "1mo",
-            "session": {
-              "high": 44.1691,
-              "low": 4.014,
-              "midpoint": 24.0915,
-              "range_pts": 40.1551
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (1mo) \u2014 range building",
-            "book_clues": [
-              "in_premium"
-            ]
-          },
-          "3mo": {
-            "tf": "3mo",
-            "session": {
-              "high": 73.8261,
-              "low": 1.2531,
-              "midpoint": 37.5396,
-              "range_pts": 72.573
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (3mo) \u2014 range building",
-            "book_clues": [
-              "in_premium"
-            ]
-          },
-          "6mo": {
-            "tf": "6mo",
-            "session": {
-              "high": 73.8261,
-              "low": 1.2531,
-              "midpoint": 37.5396,
-              "range_pts": 72.573
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (6mo) \u2014 range building",
-            "book_clues": [
-              "in_premium"
-            ]
-          },
-          "12mo": {
-            "tf": "12mo",
-            "session": {
-              "high": 73.8261,
-              "low": 1.2531,
-              "midpoint": 37.5396,
-              "range_pts": 72.573
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (12mo) \u2014 range building",
-            "book_clues": [
-              "in_premium"
-            ]
-          }
-        },
-        "found_on": {
-          "sweep": [
-            "30m",
-            "45m",
-            "1h",
-            "2h",
-            "3h",
-            "4h"
-          ],
-          "bos": [],
-          "ifvg": [],
-          "entry_zone": [],
-          "approaching": [],
-          "invalidated": []
-        },
-        "book_clues": {
-          "in_premium": [
-            "1m",
-            "1mo",
-            "3mo",
-            "6mo",
-            "12mo"
-          ],
-          "smash_reversal_long": [
-            "3m",
-            "5m"
-          ],
-          "in_discount": [
-            "3m",
-            "5m",
-            "15m",
-            "30m",
-            "45m",
-            "1h",
-            "2h",
-            "3h",
-            "4h",
-            "1d",
-            "1wk"
-          ],
-          "dalton_failed_auction_low": [
-            "15m",
-            "1wk"
-          ],
-          "displacement_down_volume": [
-            "15m"
-          ],
-          "brooks_choch_down": [
-            "1h",
-            "2h",
-            "3h",
-            "4h"
-          ]
-        },
-        "primary_tf": "4h",
-        "session": {
-          "high": 81.1593,
-          "low": 80.6255,
-          "midpoint": 80.8924,
-          "range_pts": 0.5338
-        },
-        "sweep": {
-          "direction": "bearish",
-          "swept_level": 81.1593,
-          "depth_pts": 0.4167,
-          "wick": 81.576,
-          "timestamp": "2026-12-20T04:00:00+00:00"
-        },
-        "bos": null,
-        "ifvg": null,
-        "retrace": null,
-        "targets": [],
-        "stage": "SWEPT",
-        "alert": false,
-        "plan": null,
-        "verdict": "WAIT",
-        "status_line": "SWEEP (4h) \u2014 waiting for BOS"
-      },
-      "golden_entry": false,
-      "golden_spring": false,
-      "golden_spring_tfs": [
-        "W"
-      ],
-      "golden_reversal": false,
-      "golden_reversal_tfs": {
-        "htf": [
-          "D",
-          "H4"
-        ],
-        "ltf": []
-      },
-      "golden_reversal_short": false,
-      "golden_reversal_short_tfs": {
-        "htf": [
-          "W",
-          "D",
-          "H4"
-        ],
-        "ltf": []
-      },
-      "tech_conviction": 5,
-      "tech_pillars": {
-        "line_pattern": true,
-        "candle": true,
-        "volume": true,
-        "correlation": false,
-        "time_of_day": false
-      },
-      "tech_tfs": [
-        "3M",
-        "W",
-        "D",
-        "H4",
-        "H3",
-        "H2",
-        "H1",
-        "45m",
-        "30m",
-        "15m",
-        "5m",
-        "3m",
-        "1m"
-      ],
-      "golden_technical": false,
-      "ict_conviction": 4,
-      "ict_pillars": {
-        "sweep": true,
-        "bos": false,
-        "fvg": false,
-        "order_block": true,
-        "entry_zone": false,
-        "trigger": true
-      },
-      "golden_ict": false,
-      "golden_wyckoff": false,
-      "golden_setup": false,
-      "tech_elite": false,
-      "tech_entry_live": false,
-      "tech_rev_stack_tfs": [
-        "15m",
-        "5m"
-      ],
-      "tech_rev_stack_htf": 0,
-      "tech_ltf_confirm_tfs": [],
-      "tech_entry_timing": "retest",
-      "ict_elite": false,
-      "ict_entry_live": false,
-      "wyckoff_elite": true,
-      "wyckoff_entry_live": false,
-      "rvol": 24.53,
-      "in_killzone": false,
-      "session_weight": 0.4,
-      "session_label": "Pre-market",
-      "pinned": false,
-      "verdict": "HOLD",
-      "verdict_score": 4,
-      "verdict_max": 8,
-      "verdict_pct": 50,
-      "verdict_checklist": {
-        "tech_setup": true,
-        "market_structure": false,
-        "rsi_ok": true,
-        "options_bullish": false,
-        "price_below_maxpain": false,
-        "above_pivot": false,
-        "balance_sheet_ok": true,
-        "analyst_buy": null,
-        "analyst_target_upside": null,
-        "seasonality_positive": true
-      },
-      "bear_verdict": "CLEAR",
-      "bear_score": 0,
-      "bear_score_max": 7,
-      "bear_score_pct": 0,
-      "bear_checklist": {
-        "tech_setup_bear": false,
-        "structure_down": false,
-        "rsi_overbought": false,
-        "options_bearish": false,
-        "price_above_maxpain": false,
-        "below_pivot": false,
-        "analyst_sell": null,
-        "analyst_target_downside": null,
-        "seasonality_negative": false
-      },
-      "verdict_notes": "3M:Demand \u00b7 RSI 60.11 \u00b7 Seasonal +1.5%",
-      "entry_note": "",
-      "options_flow": {},
-      "best_option": {},
-      "value_option": {},
-      "best_contract": {},
-      "pivots": {},
-      "analyst": {},
-      "seasonality": {
-        "month": 12,
-        "hist_avg_return_pct": 1.49,
-        "historically_positive": true
-      },
-      "signals_by_tf": {
-        "Demand Zone": [
-          "3M",
-          "M",
-          "H3",
-          "H2",
-          "45m",
-          "15m"
-        ],
-        "Engulfing": [
-          "3M",
-          "W"
-        ],
-        "Morning Star": [
-          "3M"
-        ],
-        "Breaker": [
-          "M",
-          "W",
-          "D",
-          "H4",
-          "H3",
-          "H2",
-          "H1",
-          "45m",
-          "30m"
-        ],
-        "Trendline": [
-          "M",
-          "D",
-          "H4",
-          "H3",
-          "H2",
-          "H1",
-          "45m",
-          "30m",
-          "15m",
-          "5m",
-          "3m",
-          "1m"
-        ],
-        "Wyckoff Spring": [
-          "W"
-        ],
-        "Spring + trigger": [
-          "W"
-        ],
-        "Railway": [
-          "W"
-        ],
-        "Inv. H&S": [
-          "D",
-          "H4",
-          "H3",
-          "H2",
-          "H1",
-          "45m",
-          "30m",
-          "15m",
-          "5m",
-          "3m",
-          "1m"
-        ],
-        "Liq. Grab": [
-          "15m"
-        ],
-        "HH/HL": [
-          "3m"
-        ],
-        "FVG": [
-          "1m"
-        ]
-      },
-      "bear_signals_by_tf": {
-        "Bear Breaker": [
-          "M",
-          "W",
-          "D",
-          "H4",
-          "H3",
-          "H2",
-          "H1",
-          "45m",
-          "30m",
-          "15m"
-        ],
-        "Desc. Trendline": [
-          "M",
-          "W",
-          "D",
-          "H4",
-          "H3",
-          "H2",
-          "H1",
-          "45m",
-          "30m",
-          "15m",
-          "5m",
-          "3m",
-          "1m"
-        ],
-        "Supply Zone": [
-          "D",
-          "H4",
-          "H1",
-          "30m",
-          "5m",
-          "3m"
-        ],
-        "H&S": [
-          "D",
-          "H4",
-          "H3",
-          "H2",
-          "H1",
-          "45m",
-          "30m",
-          "15m",
-          "5m",
-          "3m",
-          "1m"
-        ],
-        "LH/LL": [
-          "H3",
-          "H2",
-          "H1",
-          "45m",
-          "30m",
-          "15m",
-          "5m"
-        ],
-        "Bear Railway": [
-          "H3"
-        ],
-        "Bear Order Block": [
-          "H2"
-        ],
-        "UTAD + trigger": [
-          "H2"
-        ],
-        "BOS \u2193": [
-          "30m",
-          "15m"
-        ],
-        "Bear FVG": [
-          "15m",
-          "3m"
-        ],
-        "Bear Displacement": [
-          "1m"
-        ]
-      },
-      "short_volume": {},
-      "gex": {},
-      "direction": "long",
-      "wyckoff_cycle": "Reaccumulation",
-      "wyckoff_phase": "C",
-      "wyckoff_conviction": 8,
-      "wyckoff_reason": "BUY \u2014 Reaccumulation \u00b7 Phase C (the test (Spring/UTAD) \u2014 highest-R entry) \u00b7 conviction 8/10",
-      "wyckoff_by_tf": {
-        "Reaccumulation": [
-          "6M",
-          "3M",
-          "M",
-          "W",
-          "H3",
-          "H2",
-          "45m",
-          "1m"
-        ],
-        "Distribution": [
-          "H1",
-          "30m",
-          "15m",
-          "5m",
-          "3m"
-        ]
-      },
-      "wyckoff_laws": {
-        "supply_demand": {
-          "active": true,
-          "tfs": [
-            "6M",
-            "3M",
-            "M",
-            "H3",
-            "H2",
-            "45m",
-            "15m",
-            "3m",
-            "1m"
-          ],
-          "note": "Demand is absorbing supply at the lows \u2014 buyers in control, price rising"
-        },
-        "cause_effect": {
-          "active": true,
-          "tfs": [
-            "M",
-            "W",
-            "D",
-            "H4",
-            "H3",
-            "H2",
-            "H1",
-            "45m",
-            "30m",
-            "15m",
-            "5m",
-            "3m",
-            "1m"
-          ],
-          "note": "Accumulation cause built in the range \u2192 projecting a markup target higher"
-        },
-        "effort_result": {
-          "active": true,
-          "tfs": [
-            "3M",
-            "M",
-            "W",
-            "H2",
-            "H1",
-            "45m",
-            "30m",
-            "15m",
-            "5m",
-            "3m",
-            "1m"
-          ],
-          "note": "Effort (volume) confirming the upside result \u2014 bullish displacement"
-        }
-      },
-      "wyckoff_volume": {
-        "confirms": true,
-        "contradicts": false,
-        "score_adj": 0,
-        "clues": [
-          "climax_volume_sc",
-          "effort_no_result_down",
-          "jac_supply_line",
-          "shortening_thrust_down",
-          "vp_spring_reclaim_val",
-          "vsa_no_supply",
-          "weis_spring_low_vol",
-          "weis_test_low_vol"
-        ]
-      },
-      "wyckoff_rs_vs_spy": -29.76,
-      "wyckoff_pf_target": 99.9522,
-      "wyckoff_pf_cols": 10,
-      "first_seen": "2026-12-20T01:04:22.012888",
       "live_since": null
     },
     {
@@ -47672,7 +48208,7 @@
       },
       "tv_ticker": "DICE",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:40.534549",
+      "timestamp": "2026-12-20T06:07:40.586360",
       "ict": {
         "by_tf": {
           "15m": {
@@ -49060,7 +49596,7 @@
       },
       "tv_ticker": "NYMEX:NG1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:46.149133",
+      "timestamp": "2026-12-20T06:07:51.803716",
       "ict": {
         "by_tf": {
           "3m": {
@@ -50213,7 +50749,7 @@
       },
       "tv_ticker": "ZM1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:46.992185",
+      "timestamp": "2026-12-20T06:07:51.275033",
       "ict": {
         "by_tf": {
           "3m": {
@@ -51506,7 +52042,7 @@
       },
       "tv_ticker": "NYMEX:CL1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:49.141357",
+      "timestamp": "2026-12-20T06:07:53.398847",
       "ict": {
         "by_tf": {
           "3m": {
@@ -52580,7 +53116,7 @@
       },
       "tv_ticker": "ZL1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:51.507861",
+      "timestamp": "2026-12-20T06:07:57.177002",
       "ict": {
         "by_tf": {
           "3m": {
@@ -53753,7 +54289,7 @@
       },
       "tv_ticker": "ZION",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:53.897996",
+      "timestamp": "2026-12-20T06:08:02.455164",
       "ict": {
         "by_tf": {
           "1m": {
@@ -54264,7 +54800,7 @@
               "high": 59.5637,
               "low": 4.2465,
               "midpoint": 31.9051,
-              "range_pts": 55.3172
+              "range_pts": 55.3173
             },
             "sweep": {
               "direction": "bearish",
@@ -54990,7 +55526,7 @@
       },
       "tv_ticker": "PL1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:54.097579",
+      "timestamp": "2026-12-20T06:08:03.103636",
       "ict": {
         "by_tf": {
           "3m": {
@@ -56129,7 +56665,7 @@
       },
       "tv_ticker": "CBOT:ZW1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:55.888679",
+      "timestamp": "2026-12-20T06:08:04.637170",
       "ict": {
         "by_tf": {
           "3m": {
@@ -57305,7 +57841,7 @@
       },
       "tv_ticker": "SB1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:37:58.062002",
+      "timestamp": "2026-12-20T06:08:08.062995",
       "ict": {
         "by_tf": {
           "3m": {
@@ -58443,7 +58979,7 @@
       },
       "tv_ticker": "JOBY",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:38:00.870259",
+      "timestamp": "2026-12-20T06:08:12.954758",
       "ict": {
         "by_tf": {
           "1m": {
@@ -59189,110 +59725,44 @@
       "session_label": "Closing dash",
       "pinned": true,
       "verdict": "HOLD",
-      "verdict_score": 6,
-      "verdict_max": 10,
-      "verdict_pct": 60,
+      "verdict_score": 4,
+      "verdict_max": 8,
+      "verdict_pct": 50,
       "verdict_checklist": {
         "tech_setup": true,
         "market_structure": true,
         "rsi_ok": true,
-        "options_bullish": true,
+        "options_bullish": false,
         "price_below_maxpain": false,
         "above_pivot": false,
         "balance_sheet_ok": true,
-        "analyst_buy": false,
-        "analyst_target_upside": true,
+        "analyst_buy": null,
+        "analyst_target_upside": null,
         "seasonality_positive": false
       },
       "bear_verdict": "CLEAR",
-      "bear_score": 4,
-      "bear_score_max": 9,
-      "bear_score_pct": 44,
+      "bear_score": 3,
+      "bear_score_max": 7,
+      "bear_score_pct": 43,
       "bear_checklist": {
         "tech_setup_bear": true,
         "structure_down": true,
         "rsi_overbought": false,
         "options_bearish": false,
-        "price_above_maxpain": true,
+        "price_above_maxpain": false,
         "below_pivot": false,
-        "analyst_sell": false,
-        "analyst_target_downside": false,
+        "analyst_sell": null,
+        "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "H4:HH/HL H4:BOS H4:FVG H1:FVG \u00b7 RSI 43.55 \u00b7 P/C 0.19 \u00b7 MaxPain $3.50 \u00b7 Call wall $4 (2026-12-24) \u00b7 Target $8.84 (+131%) \u00b7 Seasonal -6.2%",
+      "verdict_notes": "H4:HH/HL H4:BOS H4:FVG H1:FVG \u00b7 RSI 43.55 \u00b7 Seasonal -6.2%",
       "entry_note": "",
-      "options_flow": {
-        "total_call_oi": 6074,
-        "total_put_oi": 1175,
-        "pc_ratio": 0.19,
-        "max_pain": 3.5,
-        "top_call_wall": 4.0,
-        "top_call_oi": 1994,
-        "top_put_wall": 3.5,
-        "top_put_oi": 717,
-        "expiry": "2026-12-24",
-        "call_walls_by_expiry": {
-          "2026-12-24": {
-            "strike": 4.0,
-            "oi": 1994
-          },
-          "2026-12-31": {
-            "strike": 4.0,
-            "oi": 2052
-          },
-          "2027-01-08": {
-            "strike": 4.0,
-            "oi": 5473
-          },
-          "2027-01-15": {
-            "strike": 10.0,
-            "oi": 31696
-          }
-        }
-      },
-      "best_option": {
-        "type": "put",
-        "strike": 4.0,
-        "expiry": "2027-03-19",
-        "dte": 89,
-        "ask": 1.02,
-        "bid": 0.59,
-        "cost": 102.0,
-        "open_interest": 4805,
-        "volume": 52,
-        "iv": 90.2,
-        "breakeven": 2.98,
-        "delta": -0.451,
-        "gamma": 0.2351,
-        "theta": -0.003,
-        "vega": 0.007
-      },
-      "value_option": {
-        "type": "put",
-        "strike": 10.0,
-        "expiry": "2028-01-21",
-        "dte": 397,
-        "ask": 6.55,
-        "bid": 6.25,
-        "cost": 655.0,
-        "open_interest": 2092,
-        "volume": 50,
-        "iv": 69.7,
-        "breakeven": 3.45,
-        "delta": -0.816,
-        "gamma": 0.0968,
-        "theta": 0.0,
-        "vega": 0.01
-      },
+      "options_flow": {},
+      "best_option": {},
+      "value_option": {},
       "best_contract": {},
       "pivots": {},
-      "analyst": {
-        "target_mean": 8.84,
-        "target_high": 18.0,
-        "target_low": 4.0,
-        "n_analysts": 9,
-        "rating_key": "hold"
-      },
+      "analyst": {},
       "seasonality": {
         "month": 12,
         "hist_avg_return_pct": -6.15,
@@ -59427,16 +59897,7 @@
         ]
       },
       "short_volume": {},
-      "gex": {
-        "net_gex": 532719,
-        "net_gex_bn": 0.001,
-        "expiry": "2026-12-31",
-        "regime": "Long Gamma",
-        "call_wall": 4.0,
-        "put_wall": 3.5,
-        "zero_gamma": 2.54,
-        "zero_gamma_method": "flip"
-      },
+      "gex": {},
       "direction": "short",
       "wyckoff_cycle": "Redistribution",
       "wyckoff_phase": "D",
@@ -59585,7 +60046,7 @@
       },
       "tv_ticker": "PA1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:38:03.182256",
+      "timestamp": "2026-12-20T06:08:14.548656",
       "ict": {
         "by_tf": {
           "3m": {
@@ -60588,7 +61049,13 @@
         "entry_status": "wait_for_retest",
         "neckline": 7372.75
       },
-      "fundamentals": {},
+      "fundamentals": {
+        "company_name": "E-Mini S&P 500 Mar 27",
+        "w52_high": 7897.5,
+        "w52_low": 6353.25,
+        "sharpe_ratio": 0.2,
+        "health_kind": "company"
+      },
       "intrinsic_value": {},
       "fundamental_conviction": 0.0,
       "fundamental_grade": "F",
@@ -61691,7 +62158,7 @@
       },
       "tv_ticker": "LE1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:38:02.682330",
+      "timestamp": "2026-12-20T06:08:15.213231",
       "ict": {
         "by_tf": {
           "3m": {
@@ -62759,7 +63226,7 @@
       },
       "tv_ticker": "GF1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:38:04.022799",
+      "timestamp": "2026-12-20T06:08:17.784025",
       "ict": {
         "by_tf": {
           "3m": {
@@ -63836,7 +64303,7 @@
       },
       "tv_ticker": "OJ1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:38:07.075877",
+      "timestamp": "2026-12-20T06:08:23.161432",
       "ict": {
         "by_tf": {
           "3m": {
@@ -64751,7 +65218,7 @@
       },
       "tv_ticker": "BZ1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:38:09.883770",
+      "timestamp": "2026-12-20T06:08:26.045449",
       "ict": {
         "by_tf": {
           "3m": {
@@ -65932,7 +66399,7 @@
       },
       "tv_ticker": "CBOT:ZC1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:38:09.713752",
+      "timestamp": "2026-12-20T06:08:25.697531",
       "ict": {
         "by_tf": {
           "3m": {
@@ -67091,7 +67558,7 @@
       },
       "tv_ticker": "HE1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:38:10.110232",
+      "timestamp": "2026-12-20T06:08:27.683155",
       "ict": {
         "by_tf": {
           "3m": {
@@ -68149,7 +68616,7 @@
       },
       "tv_ticker": "RB1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:38:13.644118",
+      "timestamp": "2026-12-20T06:08:33.520675",
       "ict": {
         "by_tf": {
           "3m": {
@@ -69140,13 +69607,7 @@
         "entry_status": "wait_for_retest",
         "neckline": 43.07
       },
-      "fundamentals": {
-        "company_name": "Silver Mar 27",
-        "w52_high": 121.3,
-        "w52_low": 40.052,
-        "sharpe_ratio": -0.4,
-        "health_kind": "company"
-      },
+      "fundamentals": {},
       "intrinsic_value": {},
       "fundamental_conviction": 0.0,
       "fundamental_grade": "F",
@@ -69158,7 +69619,7 @@
       },
       "tv_ticker": "COMEX:SI1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:38:17.023344",
+      "timestamp": "2026-12-20T06:08:37.268931",
       "ict": {
         "by_tf": {
           "3m": {
@@ -69695,82 +70156,6 @@
               "meets_1to2": true
             }
           },
-          "1mo": {
-            "tf": "1mo",
-            "session": {
-              "high": 30.16,
-              "low": 13.9,
-              "midpoint": 22.03,
-              "range_pts": 16.26
-            },
-            "sweep": {
-              "direction": "bearish",
-              "swept_level": 30.16,
-              "depth_pts": 1.545,
-              "wick": 31.705,
-              "timestamp": "2024-07-01T00:00:00"
-            },
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "SWEPT",
-            "alert": false,
-            "verdict": "WAIT",
-            "status_line": "SWEEP (1mo) \u2014 waiting for BOS",
-            "book_clues": [
-              "brooks_choch_down",
-              "in_premium"
-            ]
-          },
-          "3mo": {
-            "tf": "3mo",
-            "session": {
-              "high": 37.48,
-              "low": 13.635,
-              "midpoint": 25.5575,
-              "range_pts": 23.845
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (3mo) \u2014 range building",
-            "book_clues": [
-              "in_premium"
-            ]
-          },
-          "6mo": {
-            "tf": "6mo",
-            "session": {
-              "high": 49.52,
-              "low": 8.78,
-              "midpoint": 29.15,
-              "range_pts": 40.74
-            },
-            "sweep": {
-              "direction": "bearish",
-              "swept_level": 49.52,
-              "depth_pts": 18.585,
-              "wick": 68.105,
-              "timestamp": "2026-09-01T00:00:00"
-            },
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "SWEPT",
-            "alert": false,
-            "verdict": "WAIT",
-            "status_line": "SWEEP (6mo) \u2014 waiting for BOS",
-            "book_clues": [
-              "in_premium"
-            ]
-          },
           "12mo": {
             "tf": "12mo",
             "session": {
@@ -69801,9 +70186,7 @@
             "1h",
             "2h",
             "3h",
-            "1wk",
-            "1mo",
-            "6mo"
+            "1wk"
           ],
           "bos": [
             "1h",
@@ -69833,9 +70216,6 @@
             "3h",
             "1d",
             "1wk",
-            "1mo",
-            "3mo",
-            "6mo",
             "12mo"
           ],
           "brooks_choch_up": [
@@ -69863,9 +70243,6 @@
           ],
           "oops_short": [
             "1d"
-          ],
-          "brooks_choch_down": [
-            "1mo"
           ]
         },
         "primary_tf": "1wk",
@@ -70375,13 +70752,7 @@
         "entry_status": "wait_for_retest",
         "neckline": 3675.65
       },
-      "fundamentals": {
-        "company_name": "Gold Feb 27",
-        "w52_high": 5586.2,
-        "w52_low": 3425.2,
-        "sharpe_ratio": -0.67,
-        "health_kind": "company"
-      },
+      "fundamentals": {},
       "intrinsic_value": {},
       "fundamental_conviction": 0.0,
       "fundamental_grade": "F",
@@ -70393,7 +70764,7 @@
       },
       "tv_ticker": "COMEX:GC1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:38:17.506005",
+      "timestamp": "2026-12-20T06:08:36.918811",
       "ict": {
         "by_tf": {
           "3m": {
@@ -71150,29 +71521,6 @@
               "meets_1to2": true
             }
           },
-          "1mo": {
-            "tf": "1mo",
-            "session": {
-              "high": 2089.2,
-              "low": 1266.0,
-              "midpoint": 1677.6,
-              "range_pts": 823.2
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (1mo) \u2014 range building",
-            "book_clues": [
-              "dalton_failed_auction_high",
-              "brooks_choch_down",
-              "in_premium"
-            ]
-          },
           "3mo": {
             "tf": "3mo",
             "session": {
@@ -71306,7 +71654,6 @@
             "1h",
             "2h",
             "3h",
-            "1mo",
             "3mo",
             "6mo",
             "12mo"
@@ -71332,12 +71679,8 @@
             "3h"
           ],
           "dalton_failed_auction_high": [
-            "1mo",
             "3mo",
             "6mo"
-          ],
-          "brooks_choch_down": [
-            "1mo"
           ],
           "displacement_down_volume": [
             "3mo",
@@ -71846,7 +72189,7 @@
       },
       "tv_ticker": "HO1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-20T04:38:17.455790",
+      "timestamp": "2026-12-20T06:08:39.133485",
       "ict": {
         "by_tf": {
           "3m": {
@@ -71977,62 +72320,6 @@
             "book_clues": [
               "dalton_failed_auction_high",
               "brooks_choch_down",
-              "in_discount"
-            ]
-          },
-          "1h": {
-            "tf": "1h",
-            "session": {
-              "high": 3.3576,
-              "low": 3.2694,
-              "midpoint": 3.3135,
-              "range_pts": 0.0882
-            },
-            "sweep": {
-              "direction": "bearish",
-              "swept_level": 3.3576,
-              "depth_pts": 0.0045,
-              "wick": 3.3621,
-              "timestamp": "2026-12-18T14:00:00-05:00"
-            },
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "SWEPT",
-            "alert": false,
-            "verdict": "WAIT",
-            "status_line": "SWEEP (1h) \u2014 waiting for BOS",
-            "book_clues": [
-              "dalton_failed_auction_high",
-              "in_discount"
-            ]
-          },
-          "2h": {
-            "tf": "2h",
-            "session": {
-              "high": 3.3576,
-              "low": 3.2694,
-              "midpoint": 3.3135,
-              "range_pts": 0.0882
-            },
-            "sweep": {
-              "direction": "bearish",
-              "swept_level": 3.3576,
-              "depth_pts": 0.0045,
-              "wick": 3.3621,
-              "timestamp": "2026-12-18T14:00:00-05:00"
-            },
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "SWEPT",
-            "alert": false,
-            "verdict": "WAIT",
-            "status_line": "SWEEP (2h) \u2014 waiting for BOS",
-            "book_clues": [
-              "dalton_failed_auction_high",
               "in_discount"
             ]
           },
@@ -72307,8 +72594,6 @@
             "15m",
             "30m",
             "45m",
-            "1h",
-            "2h",
             "3h",
             "1d",
             "1mo",
@@ -72350,8 +72635,6 @@
             "15m",
             "30m",
             "45m",
-            "1h",
-            "2h",
             "3h",
             "4h",
             "1d"
@@ -72359,8 +72642,6 @@
           "dalton_failed_auction_high": [
             "30m",
             "45m",
-            "1h",
-            "2h",
             "3h"
           ],
           "brooks_choch_down": [
