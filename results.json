@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-20T04:50:18.056431+00:00",
+  "last_scan": "2026-12-20T04:53:01.624451+00:00",
   "setups": [
     {
       "ticker": "BELFA",
@@ -3562,7 +3562,16 @@
         ]
       },
       "short_volume": {},
-      "gex": {},
+      "gex": {
+        "net_gex": 96901,
+        "net_gex_bn": 0.0,
+        "expiry": "2027-01-15",
+        "regime": "Long Gamma",
+        "call_wall": 30.0,
+        "put_wall": 15.0,
+        "zero_gamma": 27.18,
+        "zero_gamma_method": "flip"
+      },
       "direction": "long",
       "wyckoff_cycle": "Reaccumulation",
       "wyckoff_phase": "D",
@@ -5254,20 +5263,20 @@
       },
       "value_option": {
         "type": "call",
-        "strike": 35.0,
-        "expiry": "2028-06-16",
-        "dte": 545,
-        "ask": 69.7,
-        "bid": 56.0,
-        "cost": 6970.0,
-        "open_interest": 599,
-        "volume": 21,
-        "iv": 87.5,
-        "breakeven": 104.7,
-        "delta": 0.935,
-        "gamma": 0.0013,
+        "strike": 37.5,
+        "expiry": "2028-12-15",
+        "dte": 727,
+        "ask": 69.6,
+        "bid": 60.9,
+        "cost": 6960.0,
+        "open_interest": 967,
+        "volume": 2,
+        "iv": 94.9,
+        "breakeven": 107.1,
+        "delta": 0.922,
+        "gamma": 0.0012,
         "theta": -0.015,
-        "vega": 0.144
+        "vega": 0.191
       },
       "best_contract": {
         "budget_picks": {
@@ -7781,8 +7790,8 @@
       "session_label": "Prime PM",
       "pinned": true,
       "verdict": "HOLD",
-      "verdict_score": 4,
-      "verdict_max": 8,
+      "verdict_score": 5,
+      "verdict_max": 10,
       "verdict_pct": 50,
       "verdict_checklist": {
         "tech_setup": true,
@@ -7792,49 +7801,99 @@
         "price_below_maxpain": false,
         "above_pivot": false,
         "balance_sheet_ok": true,
-        "analyst_buy": null,
-        "analyst_target_upside": null,
+        "analyst_buy": true,
+        "analyst_target_upside": false,
         "seasonality_positive": false
       },
       "bear_verdict": "CLEAR",
-      "bear_score": 2,
-      "bear_score_max": 7,
-      "bear_score_pct": 29,
+      "bear_score": 3,
+      "bear_score_max": 9,
+      "bear_score_pct": 33,
       "bear_checklist": {
         "tech_setup_bear": true,
         "structure_down": false,
         "rsi_overbought": false,
         "options_bearish": false,
-        "price_above_maxpain": false,
+        "price_above_maxpain": true,
         "below_pivot": false,
-        "analyst_sell": null,
-        "analyst_target_downside": null,
+        "analyst_sell": false,
+        "analyst_target_downside": false,
         "seasonality_negative": true
       },
-      "verdict_notes": "6M:BOS 6M:Demand 3M:HH/HL 3M:BOS \u00b7 RSI 52.01 \u00b7 Seasonal -1.5%",
+      "verdict_notes": "6M:BOS 6M:Demand 3M:HH/HL 3M:BOS \u00b7 RSI 52.01 \u00b7 P/C 0.54 \u00b7 MaxPain $35.00 \u00b7 Call wall $55 (2027-01-15) \u00b7 Target $44.78 (+6%) \u00b7 Seasonal -1.5%",
       "entry_note": "",
-      "options_flow": {},
-      "best_option": {},
+      "options_flow": {
+        "total_call_oi": 22524,
+        "total_put_oi": 12155,
+        "pc_ratio": 0.54,
+        "max_pain": 35.0,
+        "top_call_wall": 55.0,
+        "top_call_oi": 5552,
+        "top_put_wall": 27.5,
+        "top_put_oi": 3429,
+        "expiry": "2027-01-15",
+        "call_walls_by_expiry": {
+          "2027-01-15": {
+            "strike": 55.0,
+            "oi": 5552
+          },
+          "2027-02-19": {
+            "strike": 42.5,
+            "oi": 124
+          },
+          "2027-03-19": {
+            "strike": 35.0,
+            "oi": 1480
+          },
+          "2027-06-17": {
+            "strike": 50.0,
+            "oi": 127
+          }
+        }
+      },
+      "best_option": {
+        "type": "call",
+        "strike": 42.5,
+        "expiry": "2027-01-15",
+        "dte": 27,
+        "ask": 1.4,
+        "bid": 1.15,
+        "cost": 140.0,
+        "open_interest": 2773,
+        "volume": 129,
+        "iv": 31.2,
+        "breakeven": 43.9,
+        "delta": 0.527,
+        "gamma": 0.1107,
+        "theta": -0.029,
+        "vega": 0.046
+      },
       "value_option": {
         "type": "call",
-        "strike": 27.5,
+        "strike": 35.0,
         "expiry": "2028-01-21",
         "dte": 398,
-        "ask": 18.2,
-        "bid": 14.1,
-        "cost": 1820.0,
-        "open_interest": 38,
-        "volume": 2,
-        "iv": 62.4,
-        "breakeven": 45.7,
-        "delta": 0.857,
-        "gamma": 0.0082,
-        "theta": -0.01,
-        "vega": 0.1
+        "ask": 13.0,
+        "bid": 9.2,
+        "cost": 1300.0,
+        "open_interest": 632,
+        "volume": 3,
+        "iv": 55.4,
+        "breakeven": 48.0,
+        "delta": 0.763,
+        "gamma": 0.0126,
+        "theta": -0.012,
+        "vega": 0.137
       },
       "best_contract": {},
       "pivots": {},
-      "analyst": {},
+      "analyst": {
+        "target_mean": 44.78,
+        "target_high": 52.0,
+        "target_low": 36.0,
+        "n_analysts": 18,
+        "rating_key": "buy"
+      },
       "seasonality": {
         "month": 12,
         "hist_avg_return_pct": -1.53,
@@ -11285,7 +11344,7 @@
         "type": "call",
         "strike": 3.0,
         "expiry": "2028-01-21",
-        "dte": 398,
+        "dte": 397,
         "ask": 3.8,
         "bid": 0.7,
         "cost": 380.0,
@@ -11294,7 +11353,7 @@
         "iv": 79.9,
         "breakeven": 6.8,
         "delta": 0.846,
-        "gamma": 0.0607,
+        "gamma": 0.0608,
         "theta": -0.001,
         "vega": 0.012
       },
@@ -11421,7 +11480,7 @@
       },
       "short_volume": {},
       "gex": {
-        "net_gex": 934059,
+        "net_gex": 942491,
         "net_gex_bn": 0.001,
         "expiry": "2027-01-15",
         "regime": "Long Gamma",
@@ -11580,7 +11639,7 @@
         "company_name": "Copper Mar 27",
         "w52_high": 6.83,
         "w52_low": 5.191,
-        "sharpe_ratio": -0.04,
+        "sharpe_ratio": 0.0,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -12617,7 +12676,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "H4:Demand H3:Demand 30m:HH/HL 5m:BOS \u00b7 RSI 46.07 \u00b7 Seasonal -0.9%",
+      "verdict_notes": "H4:Demand H3:Demand 30m:HH/HL 5m:BOS \u00b7 RSI 49.41 \u00b7 Seasonal -0.9%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -14233,91 +14292,91 @@
         "budget_picks": {
           "100": {
             "type": "call_debit_spread",
-            "dte": 180,
-            "long_strike": 152.0,
-            "short_strike": 154.0,
+            "dte": 397,
+            "long_strike": 154.0,
+            "short_strike": 156.0,
             "width": 2.0,
-            "net_debit": 0.8,
-            "cost": 80.0,
-            "max_profit": 1.2,
-            "max_profit_total": 120.0,
-            "max_loss": 0.8,
-            "max_loss_total": 80.0,
-            "breakeven": 152.8,
-            "value_at_target": 2.0,
-            "roi_pct": 150.0,
-            "max_roi_pct": 150.0,
-            "open_interest": 159,
-            "spread_pct": 16.7,
-            "theta_ratio": 1.0,
-            "expiry": "2027-06-17",
-            "pays_1to1": true
+            "net_debit": 0.4,
+            "cost": 40.0,
+            "max_profit": 1.6,
+            "max_profit_total": 160.0,
+            "max_loss": 0.4,
+            "max_loss_total": 40.0,
+            "breakeven": 154.4,
+            "value_at_target": 0.68,
+            "roi_pct": 71.2,
+            "max_roi_pct": 400.0,
+            "open_interest": 44,
+            "spread_pct": 19.0,
+            "theta_ratio": 2.2,
+            "expiry": "2028-01-21",
+            "pays_1to1": false
           },
           "250": {
             "type": "call_debit_spread",
-            "dte": 180,
-            "long_strike": 152.0,
-            "short_strike": 154.0,
+            "dte": 397,
+            "long_strike": 154.0,
+            "short_strike": 156.0,
             "width": 2.0,
-            "net_debit": 0.8,
-            "cost": 80.0,
-            "max_profit": 1.2,
-            "max_profit_total": 120.0,
-            "max_loss": 0.8,
-            "max_loss_total": 80.0,
-            "breakeven": 152.8,
-            "value_at_target": 2.0,
-            "roi_pct": 150.0,
-            "max_roi_pct": 150.0,
-            "open_interest": 159,
-            "spread_pct": 16.7,
-            "theta_ratio": 1.0,
-            "expiry": "2027-06-17",
-            "pays_1to1": true
+            "net_debit": 0.4,
+            "cost": 40.0,
+            "max_profit": 1.6,
+            "max_profit_total": 160.0,
+            "max_loss": 0.4,
+            "max_loss_total": 40.0,
+            "breakeven": 154.4,
+            "value_at_target": 0.68,
+            "roi_pct": 71.2,
+            "max_roi_pct": 400.0,
+            "open_interest": 44,
+            "spread_pct": 19.0,
+            "theta_ratio": 2.2,
+            "expiry": "2028-01-21",
+            "pays_1to1": false
           },
           "500": {
             "type": "call_debit_spread",
-            "dte": 180,
-            "long_strike": 152.0,
-            "short_strike": 154.0,
+            "dte": 397,
+            "long_strike": 154.0,
+            "short_strike": 156.0,
             "width": 2.0,
-            "net_debit": 0.8,
-            "cost": 80.0,
-            "max_profit": 1.2,
-            "max_profit_total": 120.0,
-            "max_loss": 0.8,
-            "max_loss_total": 80.0,
-            "breakeven": 152.8,
-            "value_at_target": 2.0,
-            "roi_pct": 150.0,
-            "max_roi_pct": 150.0,
-            "open_interest": 159,
-            "spread_pct": 16.7,
-            "theta_ratio": 1.0,
-            "expiry": "2027-06-17",
-            "pays_1to1": true
+            "net_debit": 0.4,
+            "cost": 40.0,
+            "max_profit": 1.6,
+            "max_profit_total": 160.0,
+            "max_loss": 0.4,
+            "max_loss_total": 40.0,
+            "breakeven": 154.4,
+            "value_at_target": 0.68,
+            "roi_pct": 71.2,
+            "max_roi_pct": 400.0,
+            "open_interest": 44,
+            "spread_pct": 19.0,
+            "theta_ratio": 2.2,
+            "expiry": "2028-01-21",
+            "pays_1to1": false
           },
           "1000": {
             "type": "call_debit_spread",
-            "dte": 180,
-            "long_strike": 152.0,
-            "short_strike": 154.0,
+            "dte": 397,
+            "long_strike": 154.0,
+            "short_strike": 156.0,
             "width": 2.0,
-            "net_debit": 0.8,
-            "cost": 80.0,
-            "max_profit": 1.2,
-            "max_profit_total": 120.0,
-            "max_loss": 0.8,
-            "max_loss_total": 80.0,
-            "breakeven": 152.8,
-            "value_at_target": 2.0,
-            "roi_pct": 150.0,
-            "max_roi_pct": 150.0,
-            "open_interest": 159,
-            "spread_pct": 16.7,
-            "theta_ratio": 1.0,
-            "expiry": "2027-06-17",
-            "pays_1to1": true
+            "net_debit": 0.4,
+            "cost": 40.0,
+            "max_profit": 1.6,
+            "max_profit_total": 160.0,
+            "max_loss": 0.4,
+            "max_loss_total": 40.0,
+            "breakeven": 154.4,
+            "value_at_target": 0.68,
+            "roi_pct": 71.2,
+            "max_roi_pct": 400.0,
+            "open_interest": 44,
+            "spread_pct": 19.0,
+            "theta_ratio": 2.2,
+            "expiry": "2028-01-21",
+            "pays_1to1": false
           }
         },
         "quick": null,
@@ -14326,7 +14385,7 @@
         "edge_note": null,
         "spread": {
           "type": "call_debit_spread",
-          "dte": 398,
+          "dte": 397,
           "long_strike": 148.0,
           "short_strike": 158.0,
           "width": 10.0,
@@ -14337,8 +14396,8 @@
           "max_loss": 3.75,
           "max_loss_total": 375.0,
           "breakeven": 151.75,
-          "value_at_target": 4.63,
-          "roi_pct": 23.5,
+          "value_at_target": 4.64,
+          "roi_pct": 23.6,
           "max_roi_pct": 166.7,
           "open_interest": 52,
           "spread_pct": 19.6,
@@ -14348,30 +14407,30 @@
         "pick": "spread",
         "spread_small": {
           "type": "call_debit_spread",
-          "dte": 180,
-          "long_strike": 152.0,
-          "short_strike": 154.0,
+          "dte": 397,
+          "long_strike": 154.0,
+          "short_strike": 156.0,
           "width": 2.0,
-          "net_debit": 0.8,
-          "cost": 80.0,
-          "max_profit": 1.2,
-          "max_profit_total": 120.0,
-          "max_loss": 0.8,
-          "max_loss_total": 80.0,
-          "breakeven": 152.8,
-          "value_at_target": 2.0,
-          "roi_pct": 150.0,
-          "max_roi_pct": 150.0,
-          "open_interest": 159,
-          "spread_pct": 16.7,
-          "theta_ratio": 1.0,
-          "expiry": "2027-06-17"
+          "net_debit": 0.4,
+          "cost": 40.0,
+          "max_profit": 1.6,
+          "max_profit_total": 160.0,
+          "max_loss": 0.4,
+          "max_loss_total": 40.0,
+          "breakeven": 154.4,
+          "value_at_target": 0.68,
+          "roi_pct": 71.2,
+          "max_roi_pct": 400.0,
+          "open_interest": 44,
+          "spread_pct": 19.0,
+          "theta_ratio": 2.2,
+          "expiry": "2028-01-21"
         },
         "ranked": [
           {
             "type": "call",
             "strike": 138.0,
-            "dte": 398,
+            "dte": 397,
             "bid": 40.4,
             "ask": 48.4,
             "mid": 44.4,
@@ -14385,9 +14444,9 @@
             "delta": 0.714,
             "gamma": 0.0035,
             "theta": -0.05,
-            "vega": 0.543,
-            "value_at_target": 39.45,
-            "roi_pct": -11.1,
+            "vega": 0.542,
+            "value_at_target": 39.38,
+            "roi_pct": -11.3,
             "req_vol_pct": 3.2,
             "edge_ratio": 0.05,
             "cheap": false,
@@ -14398,7 +14457,7 @@
           {
             "type": "call",
             "strike": 142.0,
-            "dte": 398,
+            "dte": 397,
             "bid": 39.2,
             "ask": 46.8,
             "mid": 43.0,
@@ -14412,9 +14471,9 @@
             "delta": 0.699,
             "gamma": 0.0035,
             "theta": -0.052,
-            "vega": 0.556,
-            "value_at_target": 37.5,
-            "roi_pct": -12.8,
+            "vega": 0.555,
+            "value_at_target": 37.42,
+            "roi_pct": -13.0,
             "req_vol_pct": 3.2,
             "edge_ratio": 0.05,
             "cheap": false,
@@ -14425,7 +14484,7 @@
           {
             "type": "call",
             "strike": 144.0,
-            "dte": 398,
+            "dte": 397,
             "bid": 38.6,
             "ask": 45.0,
             "mid": 41.8,
@@ -14440,8 +14499,8 @@
             "gamma": 0.0036,
             "theta": -0.052,
             "vega": 0.562,
-            "value_at_target": 36.17,
-            "roi_pct": -13.5,
+            "value_at_target": 36.1,
+            "roi_pct": -13.6,
             "req_vol_pct": 3.2,
             "edge_ratio": 0.05,
             "cheap": false,
@@ -14452,7 +14511,7 @@
           {
             "type": "call",
             "strike": 145.0,
-            "dte": 398,
+            "dte": 397,
             "bid": 41.0,
             "ask": 45.1,
             "mid": 43.05,
@@ -14463,12 +14522,12 @@
             "iv": 64.1,
             "iv_at_target": 62.6,
             "breakeven": 188.05,
-            "delta": 0.69,
+            "delta": 0.689,
             "gamma": 0.0035,
-            "theta": -0.053,
+            "theta": -0.054,
             "vega": 0.563,
-            "value_at_target": 36.85,
-            "roi_pct": -14.4,
+            "value_at_target": 36.78,
+            "roi_pct": -14.6,
             "req_vol_pct": 3.2,
             "edge_ratio": 0.05,
             "cheap": false,
@@ -14479,7 +14538,7 @@
           {
             "type": "call",
             "strike": 148.0,
-            "dte": 398,
+            "dte": 397,
             "bid": 36.8,
             "ask": 43.0,
             "mid": 39.9,
@@ -14488,14 +14547,14 @@
             "open_interest": 283,
             "volume": 2,
             "iv": 60.8,
-            "iv_at_target": 59.2,
+            "iv_at_target": 59.1,
             "breakeven": 187.9,
             "delta": 0.675,
             "gamma": 0.0037,
             "theta": -0.052,
             "vega": 0.574,
-            "value_at_target": 33.92,
-            "roi_pct": -15.0,
+            "value_at_target": 33.84,
+            "roi_pct": -15.2,
             "req_vol_pct": 3.2,
             "edge_ratio": 0.05,
             "cheap": false,
@@ -14506,7 +14565,7 @@
           {
             "type": "call",
             "strike": 150.0,
-            "dte": 398,
+            "dte": 397,
             "bid": 35.4,
             "ask": 43.0,
             "mid": 39.2,
@@ -14520,9 +14579,9 @@
             "delta": 0.667,
             "gamma": 0.0037,
             "theta": -0.053,
-            "vega": 0.58,
-            "value_at_target": 32.98,
-            "roi_pct": -15.9,
+            "vega": 0.579,
+            "value_at_target": 32.91,
+            "roi_pct": -16.0,
             "req_vol_pct": 3.2,
             "edge_ratio": 0.05,
             "cheap": false,
@@ -14706,13 +14765,13 @@
       },
       "short_volume": {},
       "gex": {
-        "net_gex": 3731693,
-        "net_gex_bn": 0.004,
-        "expiry": "2026-12-24",
+        "net_gex": 593970,
+        "net_gex_bn": 0.001,
+        "expiry": "2026-12-31",
         "regime": "Long Gamma",
-        "call_wall": 155.0,
-        "put_wall": 145.0,
-        "zero_gamma": 141.69,
+        "call_wall": 160.0,
+        "put_wall": 155.0,
+        "zero_gamma": 144.27,
         "zero_gamma_method": "flip"
       },
       "direction": "long",
@@ -14867,7 +14926,7 @@
         "company_name": "Cotton Mar 27",
         "w52_high": 92.85,
         "w52_low": 60.71,
-        "sharpe_ratio": 1.43,
+        "sharpe_ratio": 1.44,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -15903,7 +15962,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": false
       },
-      "verdict_notes": "H1:Demand H1:LiqGrab 45m:Demand 45m:LiqGrab \u00b7 RSI 80.62 \u00b7 Seasonal +4.8%",
+      "verdict_notes": "H1:Demand H1:LiqGrab 45m:Demand 45m:LiqGrab \u00b7 RSI 80.61 \u00b7 Seasonal +4.8%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -17831,13 +17890,13 @@
             "strike": 140.0,
             "oi": 7173
           },
+          "2026-12-31": {
+            "strike": 135.0,
+            "oi": 8221
+          },
           "2027-01-08": {
             "strike": 77.0,
             "oi": 1819
-          },
-          "2027-01-15": {
-            "strike": 130.0,
-            "oi": 42811
           }
         }
       },
@@ -19902,6 +19961,10 @@
           "2027-01-08": {
             "strike": 160.0,
             "oi": 705
+          },
+          "2027-01-15": {
+            "strike": 200.0,
+            "oi": 18089
           }
         }
       },
@@ -21104,7 +21167,7 @@
       },
       "tv_ticker": "AIHY",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T21:57:06.194021",
+      "timestamp": "2026-12-19T23:50:10.263234",
       "ict": {
         "by_tf": {
           "3m": {
@@ -22936,7 +22999,7 @@
       },
       "tv_ticker": "NG.L",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T21:57:21.402952",
+      "timestamp": "2026-12-19T23:50:14.055952",
       "ict": {
         "by_tf": {
           "1m": {
@@ -23241,7 +23304,7 @@
               "high": 1090.8628,
               "low": 803.1576,
               "midpoint": 947.0102,
-              "range_pts": 287.7052
+              "range_pts": 287.7053
             },
             "sweep": {
               "direction": "bearish",
@@ -23265,15 +23328,15 @@
           "3mo": {
             "tf": "3mo",
             "session": {
-              "high": 1245.4979,
+              "high": 1245.4977,
               "low": 655.5281,
-              "midpoint": 950.513,
-              "range_pts": 589.9698
+              "midpoint": 950.5129,
+              "range_pts": 589.9696
             },
             "sweep": {
               "direction": "bearish",
-              "swept_level": 1245.4979,
-              "depth_pts": 20.8297,
+              "swept_level": 1245.4977,
+              "depth_pts": 20.8298,
               "wick": 1266.3276,
               "timestamp": "2026-06-01T00:00:00"
             },
@@ -23292,16 +23355,16 @@
           "6mo": {
             "tf": "6mo",
             "session": {
-              "high": 1159.9114,
+              "high": 1159.9111,
               "low": 292.791,
-              "midpoint": 726.3512,
-              "range_pts": 867.1204
+              "midpoint": 726.351,
+              "range_pts": 867.1201
             },
             "sweep": {
               "direction": "bearish",
-              "swept_level": 1159.9114,
+              "swept_level": 1159.9111,
               "depth_pts": 66.9613,
-              "wick": 1226.8727,
+              "wick": 1226.8724,
               "timestamp": "2023-03-01T00:00:00"
             },
             "bos": null,
@@ -23320,9 +23383,9 @@
             "tf": "12mo",
             "session": {
               "high": 1159.9113,
-              "low": 292.7909,
-              "midpoint": 726.3511,
-              "range_pts": 867.1204
+              "low": 292.7911,
+              "midpoint": 726.3512,
+              "range_pts": 867.1202
             },
             "sweep": {
               "direction": "bearish",
@@ -23929,7 +23992,7 @@
       },
       "tv_ticker": "BIIB",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T21:57:23.100782",
+      "timestamp": "2026-12-19T23:50:14.267331",
       "ict": {
         "by_tf": {
           "1m": {
@@ -24563,7 +24626,7 @@
         "type": "call",
         "strike": 300.0,
         "expiry": "2027-01-15",
-        "dte": 27,
+        "dte": 26,
         "ask": 11.7,
         "bid": 9.2,
         "cost": 1170.0,
@@ -24571,16 +24634,16 @@
         "volume": 36,
         "iv": 37.9,
         "breakeven": 311.7,
-        "delta": 0.519,
-        "gamma": 0.0129,
-        "theta": -0.247,
-        "vega": 0.324
+        "delta": 0.518,
+        "gamma": 0.0132,
+        "theta": -0.251,
+        "vega": 0.318
       },
       "value_option": {
         "type": "call",
         "strike": 200.0,
         "expiry": "2028-01-21",
-        "dte": 398,
+        "dte": 397,
         "ask": 122.0,
         "bid": 114.0,
         "cost": 12200.0,
@@ -24591,7 +24654,7 @@
         "delta": 0.861,
         "gamma": 0.0013,
         "theta": -0.065,
-        "vega": 0.69
+        "vega": 0.689
       },
       "best_contract": {},
       "pivots": {},
@@ -24772,13 +24835,13 @@
       },
       "short_volume": {},
       "gex": {
-        "net_gex": -125014,
-        "net_gex_bn": -0.0,
-        "expiry": "2026-12-24",
-        "regime": "Short Gamma",
-        "call_wall": 295.0,
-        "put_wall": 290.0,
-        "zero_gamma": 188.02,
+        "net_gex": 51628,
+        "net_gex_bn": 0.0,
+        "expiry": "2026-12-31",
+        "regime": "Long Gamma",
+        "call_wall": 325.0,
+        "put_wall": 205.0,
+        "zero_gamma": 170.76,
         "zero_gamma_method": "flip"
       },
       "direction": "long",
@@ -24978,7 +25041,7 @@
       },
       "tv_ticker": "AUXX",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T21:58:18.688175",
+      "timestamp": "2026-12-19T23:50:29.754398",
       "ict": {
         "by_tf": {
           "1m": {
@@ -27287,7 +27350,7 @@
       },
       "tv_ticker": "CC1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T21:58:32.644388",
+      "timestamp": "2026-12-19T23:50:36.454176",
       "ict": {
         "by_tf": {
           "3m": {
@@ -27311,76 +27374,6 @@
               "turtle_soup_short",
               "dalton_failed_auction_high",
               "oops_short",
-              "in_premium"
-            ]
-          },
-          "5m": {
-            "tf": "5m",
-            "session": {
-              "high": 5592.0,
-              "low": 5528.0,
-              "midpoint": 5560.0,
-              "range_pts": 64.0
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (5m) \u2014 range building",
-            "book_clues": [
-              "turtle_soup_short",
-              "dalton_failed_auction_high",
-              "oops_short",
-              "in_premium"
-            ]
-          },
-          "15m": {
-            "tf": "15m",
-            "session": {
-              "high": 5655.0,
-              "low": 5424.0,
-              "midpoint": 5539.5,
-              "range_pts": 231.0
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (15m) \u2014 range building",
-            "book_clues": [
-              "turtle_soup_short",
-              "dalton_failed_auction_high",
-              "in_premium"
-            ]
-          },
-          "30m": {
-            "tf": "30m",
-            "session": {
-              "high": 5655.0,
-              "low": 5261.0,
-              "midpoint": 5458.0,
-              "range_pts": 394.0
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (30m) \u2014 range building",
-            "book_clues": [
-              "turtle_soup_short",
-              "dalton_failed_auction_high",
               "in_premium"
             ]
           },
@@ -27636,9 +27629,6 @@
         "book_clues": {
           "turtle_soup_short": [
             "3m",
-            "5m",
-            "15m",
-            "30m",
             "45m",
             "1h",
             "2h",
@@ -27646,23 +27636,16 @@
           ],
           "dalton_failed_auction_high": [
             "3m",
-            "5m",
-            "15m",
-            "30m",
             "45m",
             "1h",
             "2h",
             "3h"
           ],
           "oops_short": [
-            "3m",
-            "5m"
+            "3m"
           ],
           "in_premium": [
             "3m",
-            "5m",
-            "15m",
-            "30m",
             "45m",
             "1h",
             "2h",
@@ -28092,7 +28075,7 @@
       },
       "tv_ticker": "BNGE",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T21:58:21.187249",
+      "timestamp": "2026-12-19T23:50:32.365786",
       "ict": {
         "by_tf": {
           "1h": {
@@ -28213,51 +28196,6 @@
             "book_clues": [
               "in_premium"
             ]
-          },
-          "1wk": {
-            "tf": "1wk",
-            "session": {
-              "high": 40.7464,
-              "low": 33.553,
-              "midpoint": 37.1497,
-              "range_pts": 7.1935
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (1wk) \u2014 range building",
-            "book_clues": [
-              "turtle_soup_short",
-              "equal_highs_run",
-              "smash_reversal_short",
-              "in_discount"
-            ]
-          },
-          "1mo": {
-            "tf": "1mo",
-            "session": {
-              "high": 23.9078,
-              "low": 15.2939,
-              "midpoint": 19.6008,
-              "range_pts": 8.6139
-            },
-            "sweep": null,
-            "bos": null,
-            "ifvg": null,
-            "retrace": null,
-            "targets": [],
-            "stage": "ACCUMULATION",
-            "alert": false,
-            "verdict": "SCANNING",
-            "status_line": "NO SWEEP (1mo) \u2014 range building",
-            "book_clues": [
-              "in_premium"
-            ]
           }
         },
         "found_on": {
@@ -28281,20 +28219,7 @@
             "2h",
             "3h",
             "4h",
-            "1d",
-            "1mo"
-          ],
-          "turtle_soup_short": [
-            "1wk"
-          ],
-          "equal_highs_run": [
-            "1wk"
-          ],
-          "smash_reversal_short": [
-            "1wk"
-          ],
-          "in_discount": [
-            "1wk"
+            "1d"
           ]
         },
         "primary_tf": "1d",
@@ -30339,7 +30264,7 @@
       },
       "tv_ticker": "BAGX",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T21:59:07.128270",
+      "timestamp": "2026-12-19T23:50:47.958558",
       "ict": {
         "by_tf": {
           "15m": {
@@ -34693,7 +34618,7 @@
       },
       "tv_ticker": "NYMEX:NG1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T21:59:54.137767",
+      "timestamp": "2026-12-19T23:51:12.343936",
       "ict": {
         "by_tf": {
           "1m": {
@@ -35878,7 +35803,7 @@
       },
       "tv_ticker": "ZM1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T21:59:52.680721",
+      "timestamp": "2026-12-19T23:51:11.625054",
       "ict": {
         "by_tf": {
           "1m": {
@@ -37215,7 +37140,7 @@
       },
       "tv_ticker": "NYMEX:CL1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T21:59:57.699633",
+      "timestamp": "2026-12-19T23:51:19.124818",
       "ict": {
         "by_tf": {
           "1m": {
@@ -38312,7 +38237,7 @@
         "company_name": "Soybean Oil Futures,Mar-2027",
         "w52_high": 79.69,
         "w52_low": 47.87,
-        "sharpe_ratio": 0.75,
+        "sharpe_ratio": 0.73,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -38326,7 +38251,7 @@
       },
       "tv_ticker": "ZL1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T21:59:58.192705",
+      "timestamp": "2026-12-19T23:51:18.305094",
       "ict": {
         "by_tf": {
           "1m": {
@@ -39162,7 +39087,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "H4:HH/HL H4:Demand H1:HH/HL H1:Demand \u00b7 RSI 49.96 \u00b7 Seasonal -10.3%",
+      "verdict_notes": "H4:HH/HL H4:Demand H1:HH/HL H1:Demand \u00b7 RSI 52.04 \u00b7 Seasonal -10.3%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -39530,7 +39455,7 @@
       },
       "tv_ticker": "ZION",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T22:01:08.950520",
+      "timestamp": "2026-12-19T23:51:33.950303",
       "ict": {
         "by_tf": {
           "1m": {
@@ -40394,7 +40319,7 @@
         "type": "put",
         "strike": 55.0,
         "expiry": "2027-01-15",
-        "dte": 27,
+        "dte": 26,
         "ask": 1.5,
         "bid": 1.1,
         "cost": 150.0,
@@ -40402,10 +40327,10 @@
         "volume": 7,
         "iv": 29.7,
         "breakeven": 53.5,
-        "delta": -0.413,
-        "gamma": 0.0866,
-        "theta": -0.029,
-        "vega": 0.059
+        "delta": -0.412,
+        "gamma": 0.0882,
+        "theta": -0.03,
+        "vega": 0.058
       },
       "value_option": {},
       "best_contract": {},
@@ -40593,7 +40518,7 @@
       },
       "short_volume": {},
       "gex": {
-        "net_gex": -1301175,
+        "net_gex": -1323323,
         "net_gex_bn": -0.001,
         "expiry": "2027-01-15",
         "regime": "Short Gamma",
@@ -40773,7 +40698,7 @@
       },
       "tv_ticker": "PL1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T22:01:37.092777",
+      "timestamp": "2026-12-19T23:51:38.801967",
       "ict": {
         "by_tf": {
           "1m": {
@@ -41944,7 +41869,7 @@
       },
       "tv_ticker": "CBOT:ZW1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T22:01:34.552558",
+      "timestamp": "2026-12-19T23:51:40.797946",
       "ict": {
         "by_tf": {
           "1m": {
@@ -43173,7 +43098,7 @@
         "company_name": "Sugar #11 Mar 27",
         "w52_high": 21.29,
         "w52_low": 13.22,
-        "sharpe_ratio": 0.62,
+        "sharpe_ratio": 0.59,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -43187,7 +43112,7 @@
       },
       "tv_ticker": "SB1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T22:01:33.596657",
+      "timestamp": "2026-12-19T23:51:40.706554",
       "ict": {
         "by_tf": {
           "1m": {
@@ -43976,7 +43901,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "D:Demand H3:Demand H2:HH/HL \u00b7 RSI 31.33 \u00b7 Seasonal -7.1%",
+      "verdict_notes": "D:Demand H3:Demand H2:HH/HL \u00b7 RSI 31.45 \u00b7 Seasonal -7.1%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -44362,7 +44287,7 @@
       },
       "tv_ticker": "JOBY",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T22:02:01.895069",
+      "timestamp": "2026-12-19T23:51:55.745105",
       "ict": {
         "by_tf": {
           "1m": {
@@ -45172,25 +45097,25 @@
       "best_option": {
         "type": "put",
         "strike": 4.0,
-        "expiry": "2027-01-15",
-        "dte": 27,
-        "ask": 0.55,
-        "bid": 0.39,
-        "cost": 55.0,
-        "open_interest": 2986,
-        "volume": 127,
-        "iv": 82.8,
-        "breakeven": 3.45,
-        "delta": -0.549,
-        "gamma": 0.4651,
-        "theta": -0.006,
-        "vega": 0.004
+        "expiry": "2027-03-19",
+        "dte": 89,
+        "ask": 1.02,
+        "bid": 0.59,
+        "cost": 102.0,
+        "open_interest": 4805,
+        "volume": 52,
+        "iv": 90.2,
+        "breakeven": 2.98,
+        "delta": -0.451,
+        "gamma": 0.2351,
+        "theta": -0.003,
+        "vega": 0.007
       },
       "value_option": {
         "type": "put",
         "strike": 10.0,
         "expiry": "2028-01-21",
-        "dte": 398,
+        "dte": 397,
         "ask": 6.55,
         "bid": 6.25,
         "cost": 655.0,
@@ -45198,10 +45123,10 @@
         "volume": 50,
         "iv": 69.7,
         "breakeven": 3.45,
-        "delta": -0.815,
-        "gamma": 0.0969,
+        "delta": -0.816,
+        "gamma": 0.0968,
         "theta": 0.0,
-        "vega": 0.011
+        "vega": 0.01
       },
       "best_contract": {},
       "pivots": {},
@@ -45346,7 +45271,16 @@
         ]
       },
       "short_volume": {},
-      "gex": {},
+      "gex": {
+        "net_gex": 532719,
+        "net_gex_bn": 0.001,
+        "expiry": "2026-12-31",
+        "regime": "Long Gamma",
+        "call_wall": 4.0,
+        "put_wall": 3.5,
+        "zero_gamma": 2.54,
+        "zero_gamma_method": "flip"
+      },
       "direction": "short",
       "wyckoff_cycle": "Redistribution",
       "wyckoff_phase": "D",
@@ -45501,7 +45435,7 @@
       },
       "tv_ticker": "PA1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T22:02:10.986178",
+      "timestamp": "2026-12-19T23:52:02.219486",
       "ict": {
         "by_tf": {
           "1m": {
@@ -46535,7 +46469,7 @@
       },
       "tv_ticker": "OJ1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T22:02:07.083121",
+      "timestamp": "2026-12-19T23:52:00.726336",
       "ict": {
         "by_tf": {
           "1m": {
@@ -48604,7 +48538,7 @@
         "company_name": "Live Cattle Futures,Feb-2027",
         "w52_high": 258.725,
         "w52_low": 209.575,
-        "sharpe_ratio": -0.54,
+        "sharpe_ratio": -0.44,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -48618,7 +48552,7 @@
       },
       "tv_ticker": "LE1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T22:02:09.354274",
+      "timestamp": "2026-12-19T23:52:00.666604",
       "ict": {
         "by_tf": {
           "1m": {
@@ -49357,7 +49291,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": false
       },
-      "verdict_notes": "D:LiqGrab D:Spring H2:BOS H2:Demand \u00b7 RSI 35.51 \u00b7 Seasonal +2.3%",
+      "verdict_notes": "D:LiqGrab D:Spring H2:BOS H2:Demand \u00b7 RSI 45.41 \u00b7 Seasonal +2.3%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -49708,7 +49642,7 @@
         "company_name": "Feeder Cattle",
         "w52_high": 378.5,
         "w52_low": 312.075,
-        "sharpe_ratio": -0.71,
+        "sharpe_ratio": -0.82,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -49722,7 +49656,7 @@
       },
       "tv_ticker": "GF1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T22:02:29.489696",
+      "timestamp": "2026-12-19T23:52:16.750425",
       "ict": {
         "by_tf": {
           "1m": {
@@ -50506,7 +50440,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": false
       },
-      "verdict_notes": "6M:HH/HL 3M:HH/HL 3M:Demand M:Demand \u00b7 RSI 37.43 \u00b7 Seasonal +0.9%",
+      "verdict_notes": "6M:HH/HL 3M:HH/HL 3M:Demand M:Demand \u00b7 RSI 33.39 \u00b7 Seasonal +0.9%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -50821,7 +50755,7 @@
         "company_name": "Brent Crude Oil Last Day Financial Futures",
         "w52_high": 126.1,
         "w52_low": 59.45,
-        "sharpe_ratio": 0.92,
+        "sharpe_ratio": 0.83,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -50835,7 +50769,7 @@
       },
       "tv_ticker": "BZ1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T22:02:36.651362",
+      "timestamp": "2026-12-19T23:52:26.753523",
       "ict": {
         "by_tf": {
           "1m": {
@@ -51718,7 +51652,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "H4:HH/HL H4:Demand H4:FVG H3:HH/HL \u00b7 RSI 37.8 \u00b7 Seasonal -8.9%",
+      "verdict_notes": "H4:HH/HL H4:Demand H4:FVG H3:HH/HL \u00b7 RSI 34.04 \u00b7 Seasonal -8.9%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -52055,7 +51989,7 @@
       },
       "tv_ticker": "CBOT:ZC1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T22:02:37.848450",
+      "timestamp": "2026-12-19T23:52:26.321325",
       "ict": {
         "by_tf": {
           "1m": {
@@ -53237,7 +53171,7 @@
         "company_name": "Lean Hog Futures,Feb-2027",
         "w52_high": 103.35,
         "w52_low": 49.825,
-        "sharpe_ratio": -1.17,
+        "sharpe_ratio": -1.2,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -53251,7 +53185,7 @@
       },
       "tv_ticker": "HE1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T22:02:35.482393",
+      "timestamp": "2026-12-19T23:52:25.012907",
       "ict": {
         "by_tf": {
           "1m": {
@@ -54332,7 +54266,7 @@
         "company_name": "RBOB Gasoline Feb 27",
         "w52_high": 3.8232,
         "w52_low": 1.6656,
-        "sharpe_ratio": 0.91,
+        "sharpe_ratio": 0.87,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -54346,7 +54280,7 @@
       },
       "tv_ticker": "RB1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T22:02:58.351273",
+      "timestamp": "2026-12-19T23:52:44.046877",
       "ict": {
         "by_tf": {
           "1m": {
@@ -55056,7 +54990,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "H2:HH/HL H1:HH/HL 15m:BOS 15m:Demand \u00b7 RSI 51.38 \u00b7 Seasonal -9.7%",
+      "verdict_notes": "H2:HH/HL H1:HH/HL 15m:BOS 15m:Demand \u00b7 RSI 51.37 \u00b7 Seasonal -9.7%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -55386,7 +55320,7 @@
         "company_name": "Silver Mar 27",
         "w52_high": 121.3,
         "w52_low": 40.052,
-        "sharpe_ratio": -0.39,
+        "sharpe_ratio": -0.4,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -55400,7 +55334,7 @@
       },
       "tv_ticker": "COMEX:SI1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T20:19:28.240935",
+      "timestamp": "2026-12-19T23:52:50.423499",
       "ict": {
         "by_tf": {
           "1m": {
@@ -56332,7 +56266,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": false
       },
-      "verdict_notes": "H1:HH/HL 15m:BOS 15m:Demand 3m:HH/HL \u00b7 RSI 49.4 \u00b7 Seasonal +4.3%",
+      "verdict_notes": "H1:HH/HL 15m:BOS 15m:Demand 3m:HH/HL \u00b7 RSI 50.79 \u00b7 Seasonal +4.3%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -56652,7 +56586,7 @@
         "company_name": "Gold Feb 27",
         "w52_high": 5586.2,
         "w52_low": 3425.2,
-        "sharpe_ratio": -0.6,
+        "sharpe_ratio": -0.67,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -56666,7 +56600,7 @@
       },
       "tv_ticker": "COMEX:GC1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T20:19:28.836299",
+      "timestamp": "2026-12-19T23:52:51.224641",
       "ict": {
         "by_tf": {
           "1m": {
@@ -58131,7 +58065,7 @@
         "company_name": "Heating Oil Feb 27",
         "w52_high": 5.4275,
         "w52_low": 2.0469,
-        "sharpe_ratio": 1.0,
+        "sharpe_ratio": 0.97,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -58145,7 +58079,7 @@
       },
       "tv_ticker": "HO1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-19T20:19:29.577112",
+      "timestamp": "2026-12-19T23:52:52.911782",
       "ict": {
         "by_tf": {
           "1m": {
@@ -58888,7 +58822,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "H4:HH/HL H4:Demand H3:HH/HL H3:Demand \u00b7 RSI 34.99 \u00b7 Seasonal -12.3%",
+      "verdict_notes": "H4:HH/HL H4:Demand H3:HH/HL H3:Demand \u00b7 RSI 35.12 \u00b7 Seasonal -12.3%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
