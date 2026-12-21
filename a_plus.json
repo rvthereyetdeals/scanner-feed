@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21T15:30:02+00:00",
+ "updated_at": "2026-12-21T17:30:06+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -49,7 +49,7 @@
   "score": 0,
   "reasons": []
  },
- "scanned": 66,
+ "scanned": 68,
  "open": [
   {
    "call_id": "AP-ZL=F-20261120T1530Z",
@@ -113,77 +113,9 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 59.33000183105469,
+    "last": 59.15999984741211,
     "took_t1": false,
-    "r_now": 0.22
-   }
-  },
-  {
-   "call_id": "AP-LE=F-20261216T1730Z",
-   "ticker": "LE=F",
-   "side": "short",
-   "company": "Live Cattle Futures,Feb-2027",
-   "plan": {
-    "basis": "45m Bear Order Block",
-    "entry": 219.0,
-    "r1": 2.43,
-    "stop": 220.8,
-    "t1": 214.62,
-    "t2": 212.43,
-    "zone": [
-     219.0,
-     220.2
-    ]
-   },
-   "pattern_tf": "M",
-   "time_limit_days": 270,
-   "trigger_tfs": [
-    "H1",
-    "30m"
-   ],
-   "checks": [
-    {
-     "k": "business",
-     "note": "Not a company, so there is no business to read.",
-     "ok": null
-    },
-    {
-     "k": "market",
-     "note": "Market read unavailable.",
-     "ok": null
-    },
-    {
-     "k": "pattern",
-     "note": "Top on the line chart (M, H4) with a matching engulfing (H1, 30m).",
-     "ok": true
-    },
-    {
-     "k": "confirm",
-     "note": "Wyckoff Phase C on the right side.",
-     "ok": true
-    },
-    {
-     "k": "entry",
-     "note": "In the zone and the trigger has fired.",
-     "ok": true
-    },
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 2.4\u00d7 the risk from here.",
-     "ok": true
-    },
-    {
-     "k": "money",
-     "note": "No earnings or insiders to read.",
-     "ok": null
-    }
-   ],
-   "timestamp_utc": "2026-12-16T17:30:02+00:00",
-   "now": {
-    "open": true,
-    "last": 219.125,
-    "took_t1": false,
-    "r_now": -0.07
+    "r_now": 0.26
    }
   },
   {
@@ -251,9 +183,9 @@
    "timestamp_utc": "2026-12-18T15:30:02+00:00",
    "now": {
     "open": true,
-    "last": 1293.25,
+    "last": 1291.0,
     "took_t1": true,
-    "r_now": 6.52
+    "r_now": 6.25
    }
   }
  ],
@@ -282,6 +214,31 @@
     "zone": [
      47.185,
      47.4
+    ]
+   },
+   "called": "2026-12-16T17:30:02+00:00"
+  },
+  {
+   "type": "result",
+   "call_id": "AP-LE=F-20261216T1730Z",
+   "ticker": "LE=F",
+   "side": "short",
+   "result": "LOSS",
+   "exit": "stop",
+   "r": -1.0,
+   "days": 3,
+   "exit_price": 220.8,
+   "date": "2026-12-21",
+   "plan": {
+    "basis": "45m Bear Order Block",
+    "entry": 219.0,
+    "r1": 2.43,
+    "stop": 220.8,
+    "t1": 214.62,
+    "t2": 212.43,
+    "zone": [
+     219.0,
+     220.2
     ]
    },
    "called": "2026-12-16T17:30:02+00:00"
@@ -401,32 +358,36 @@
  ],
  "watch": [
   {
-   "ticker": "BZ=F",
-   "side": "short",
+   "ticker": "KC=F",
+   "side": "long",
    "company": null,
-   "price": 88.63,
-   "agree": 6,
+   "price": 286.5,
+   "agree": 5,
    "missing": [
     {
-     "k": "payoff",
-     "note": "No clean levels from the chart."
+     "k": "pattern",
+     "note": "No line-chart reversal + engulfing right now."
+    },
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
     }
    ]
   },
   {
-   "ticker": "NOK",
+   "ticker": "ES=F",
    "side": "long",
-   "company": "Nokia Oyj",
-   "price": 8.42,
+   "company": null,
+   "price": 7401.25,
    "agree": 5,
    "missing": [
     {
-     "k": "business",
-     "note": "Business grade D, price 1.1\u00d7 our value estimate. The numbers argue against owning it."
-    },
-    {
      "k": "confirm",
      "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    },
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 1.7\u00d7 the risk from here."
     }
    ]
   },
@@ -444,6 +405,23 @@
     {
      "k": "confirm",
      "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "GDX",
+   "side": "long",
+   "company": "VanEck Gold Miners ETF",
+   "price": 76.48,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
     }
    ]
   },
@@ -482,15 +460,15 @@
    ]
   },
   {
-   "ticker": "SMH",
+   "ticker": "BRHY",
    "side": "long",
-   "company": "VanEck Semiconductor ETF",
-   "price": 467.21,
+   "company": null,
+   "price": 48.9022,
    "agree": 5,
    "missing": [
     {
      "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
     },
     {
      "k": "entry",
@@ -499,32 +477,15 @@
    ]
   },
   {
-   "ticker": "AIHY",
+   "ticker": "ACGR",
    "side": "long",
-   "company": "Defiance AI Hyperscale Leaders ETF",
-   "price": 20.58,
+   "company": null,
+   "price": 64.81,
    "agree": 5,
    "missing": [
     {
      "k": "confirm",
-     "note": "Wyckoff Accumulation Phase E; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "RB=F",
-   "side": "long",
-   "company": "RBOB Gasoline Feb 27",
-   "price": 2.4643,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "pattern",
-     "note": "No line-chart reversal + engulfing right now."
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
     },
     {
      "k": "entry",
@@ -534,11 +495,11 @@
   }
  ],
  "record": {
-  "graded": 5,
+  "graded": 6,
   "wins": 1,
-  "losses": 4,
+  "losses": 5,
   "timed_out": 0,
-  "avg_r": -0.3
+  "avg_r": -0.42
  },
  "scanner_record": {
   "graded": 67,
@@ -546,7 +507,7 @@
   "losses": 47
  },
  "chain": {
-  "records": 14,
+  "records": 15,
   "ok": true
  }
 }
