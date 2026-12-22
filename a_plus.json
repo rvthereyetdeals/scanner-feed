@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T15:30:01+00:00",
+ "updated_at": "2026-12-22T17:30:01+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -113,16 +113,91 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 58.91999816894531,
+    "last": 58.59000015258789,
     "took_t1": false,
-    "r_now": 0.33
+    "r_now": 0.42
    }
   },
   {
+   "call_id": "AP-GDX-20261222T1730Z",
+   "ticker": "GDX",
+   "side": "long",
+   "company": "VanEck Gold Miners ETF",
+   "plan": {
+    "entry": 76.075,
+    "zone": [
+     73.032,
+     76.075
+    ],
+    "stop": 71.5105,
+    "t1": 85.204,
+    "t2": 89.7685,
+    "r1": 2.0,
+    "basis": "M Order Block"
+   },
+   "pattern_tf": "W",
+   "time_limit_days": 90,
+   "trigger_tfs": [
+    "H4",
+    "H3",
+    "H2",
+    "H1",
+    "30m",
+    "5m"
+   ],
+   "checks": [
+    {
+     "k": "business",
+     "ok": null,
+     "note": "Not a company, so there is no business to read."
+    },
+    {
+     "k": "market",
+     "ok": null,
+     "note": "Market read unavailable."
+    },
+    {
+     "k": "pattern",
+     "ok": true,
+     "note": "Bottom on the line chart (W, D, H4) with a matching engulfing (H4, H3, H2, H1, 30m, 5m)."
+    },
+    {
+     "k": "confirm",
+     "ok": true,
+     "note": "Wyckoff Phase C on the right side."
+    },
+    {
+     "k": "entry",
+     "ok": true,
+     "note": "In the zone and the trigger has fired."
+    },
+    {
+     "k": "payoff",
+     "ok": true,
+     "note": "Target 1 pays 2.0\u00d7 the risk from here."
+    },
+    {
+     "k": "money",
+     "ok": null,
+     "note": "No earnings or insiders to read."
+    }
+   ],
+   "timestamp_utc": "2026-12-22T17:30:01+00:00",
+   "now": null
+  }
+ ],
+ "closed": [
+  {
+   "type": "result",
    "call_id": "AP-ZS=F-20261218T1530Z",
    "ticker": "ZS=F",
    "side": "long",
-   "company": null,
+   "result": "WIN",
+   "exit": "stop after Target 1",
+   "r": 3.04,
+   "days": 2,
+   "exit_price": 1264.25,
+   "date": "2026-12-22",
    "plan": {
     "basis": "30m FVG",
     "entry": 1264.25,
@@ -135,61 +210,8 @@
      1264.25
     ]
    },
-   "pattern_tf": "W",
-   "time_limit_days": 90,
-   "trigger_tfs": [
-    "H4",
-    "H1",
-    "30m",
-    "15m"
-   ],
-   "checks": [
-    {
-     "k": "business",
-     "note": "Not a company, so there is no business to read.",
-     "ok": null
-    },
-    {
-     "k": "market",
-     "note": "Market read unavailable.",
-     "ok": null
-    },
-    {
-     "k": "pattern",
-     "note": "Bottom on the line chart (W, H4) with a matching engulfing (H4, H1, 30m, 15m).",
-     "ok": true
-    },
-    {
-     "k": "confirm",
-     "note": " ICT sweep, break and retest are live.",
-     "ok": true
-    },
-    {
-     "k": "entry",
-     "note": "In the zone and the trigger has fired.",
-     "ok": true
-    },
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 6.1\u00d7 the risk from here.",
-     "ok": true
-    },
-    {
-     "k": "money",
-     "note": "No earnings or insiders to read.",
-     "ok": null
-    }
-   ],
-   "timestamp_utc": "2026-12-18T15:30:02+00:00",
-   "now": {
-    "open": true,
-    "last": 1278.0,
-    "took_t1": true,
-    "r_now": 4.69
-   }
-  }
- ],
- "closed": [
+   "called": "2026-12-18T15:30:02+00:00"
+  },
   {
    "call_id": "AP-CSX-20261216T1730Z",
    "date": "2026-12-18",
@@ -361,15 +383,28 @@
  ],
  "watch": [
   {
-   "ticker": "BLX",
+   "ticker": "DICE",
    "side": "long",
-   "company": null,
-   "price": 49.23,
+   "company": "Tema Trading & Prediction Markets ETF",
+   "price": 19.7402,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "pattern",
+     "note": "No line-chart reversal + engulfing right now."
+    }
+   ]
+  },
+  {
+   "ticker": "CT=F",
+   "side": "long",
+   "company": "Cotton Mar 27",
+   "price": 90.07,
    "agree": 6,
    "missing": [
     {
      "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
     }
    ]
   },
@@ -377,7 +412,7 @@
    "ticker": "UPRO",
    "side": "long",
    "company": "ProShares UltraPro S&P500",
-   "price": 121.78,
+   "price": 120.57,
    "agree": 6,
    "missing": [
     {
@@ -387,83 +422,66 @@
    ]
   },
   {
-   "ticker": "GDX",
+   "ticker": "RUN",
    "side": "long",
-   "company": "VanEck Gold Miners ETF",
-   "price": 76.54,
+   "company": "Sunrun Inc.",
+   "price": 8.09,
    "agree": 5,
    "missing": [
+    {
+     "k": "business",
+     "note": "Business grade D, price 0.2\u00d7 our value estimate. The numbers argue against owning it."
+    },
     {
      "k": "confirm",
      "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
     }
    ]
   },
   {
-   "ticker": "BCUS",
-   "side": "long",
-   "company": "Bancreek U.S. Large Cap ETF",
-   "price": 32.9192,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "JPFP",
-   "side": "long",
-   "company": "JPMorgan Managed Futures Plus ETF",
-   "price": 46.1166,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Accumulation Phase E; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "BARC.L",
-   "side": "long",
-   "company": "Barclays PLC",
-   "price": 403.05,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "AFEM",
+   "ticker": "XLI",
    "side": "long",
    "company": null,
-   "price": 86.4132,
+   "price": 165.92,
    "agree": 5,
    "missing": [
     {
      "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    },
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 1.9\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "XVAZ",
+   "side": "long",
+   "company": null,
+   "price": 30.45,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Accumulation Phase B; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "LE=F",
+   "side": "long",
+   "company": null,
+   "price": 221.4,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
     },
     {
      "k": "entry",
@@ -490,11 +508,11 @@
   }
  ],
  "record": {
-  "graded": 6,
-  "wins": 1,
+  "graded": 7,
+  "wins": 2,
   "losses": 5,
   "timed_out": 0,
-  "avg_r": -0.42
+  "avg_r": 0.08
  },
  "scanner_record": {
   "graded": 68,
@@ -502,7 +520,7 @@
   "losses": 48
  },
  "chain": {
-  "records": 15,
+  "records": 17,
   "ok": true
  }
 }
