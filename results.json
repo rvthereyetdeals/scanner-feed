@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-22T20:36:38.187940+00:00",
+  "last_scan": "2026-12-22T20:39:32.043720+00:00",
   "setups": [
     {
       "ticker": "KC=F",
@@ -72,8 +72,8 @@
         "street": null
       },
       "tv_ticker": "KC1!",
-      "session": "PRIME AFTERNOON",
-      "timestamp": "2026-12-22T15:01:20.871306",
+      "session": "CLOSE DASH",
+      "timestamp": "2026-12-22T15:39:27.970226",
       "ict": {
         "by_tf": {
           "1m": {
@@ -1259,7 +1259,7 @@
           "weis_test_low_vol"
         ]
       },
-      "wyckoff_rs_vs_spy": 3.3,
+      "wyckoff_rs_vs_spy": 3.22,
       "wyckoff_pf_target": 319.39,
       "wyckoff_pf_cols": 7,
       "first_seen": "2026-12-19T10:47:25.331476",
@@ -3583,7 +3583,7 @@
     },
     {
       "ticker": "XLI",
-      "price": 166.1301,
+      "price": 166.295,
       "primary_tfs": [
         "H4",
         "H3",
@@ -3591,22 +3591,33 @@
         "H1",
         "30m",
         "15m",
+        "5m",
+        "3m",
         "1m"
       ],
       "entry_tfs": [
-        "5m"
+        "30m"
       ],
-      "mtf_score": 7.3,
+      "mtf_score": 7.7,
       "signals": [
         "Trendline Bounce",
-        "Inverted H&S"
+        "Inverted H&S",
+        "Morning Star",
+        "Railway Tracks",
+        "Bullish Engulf"
       ],
       "smc_signals": [
         "Breaker",
         "Trendline",
         "Inv. H&S",
-        "HH/HL",
+        "Morning Star",
+        "Railway",
+        "Liq. Grab",
         "Demand Zone",
+        "Spring + trigger",
+        "Engulfing",
+        "BOS \u2191",
+        "FVG",
         "Liq. Sweep (BEAR)",
         "BOS \u00b7 CISD",
         "IFVG"
@@ -3620,24 +3631,22 @@
         "Desc. Trendline",
         "H&S",
         "M / Double Top",
-        "Bear FVG",
         "Bear Order Block",
         "Upthrust / UTAD",
-        "Bear Railway",
         "Supply Grab"
       ],
       "tech_summary": "Y: HH/HL uptrend, BOS confirmed \u00b7 6M: HH/HL uptrend, BOS confirmed \u00b7 3M: HH/HL uptrend, at demand zone",
       "entry_levels": {
-        "entry_low": 166.075,
-        "entry_high": 166.08,
-        "mean_threshold": 166.0775,
-        "stop": 165.6597,
-        "t1": 169.4527,
-        "t2": 171.114,
-        "basis": "45m FVG",
+        "entry_low": 166.225,
+        "entry_high": 166.29,
+        "mean_threshold": 166.2575,
+        "stop": 165.8093,
+        "t1": 169.6209,
+        "t2": 171.2838,
+        "basis": "3m FVG",
         "direction": "long",
         "entry_status": "in_zone",
-        "neckline": 166.175
+        "neckline": 166.3425
       },
       "fundamentals": {},
       "intrinsic_value": {},
@@ -3650,8 +3659,8 @@
         "street": null
       },
       "tv_ticker": "XLI",
-      "session": "PRIME AFTERNOON",
-      "timestamp": "2026-12-22T15:00:49.769695",
+      "session": "CLOSE DASH",
+      "timestamp": "2026-12-22T15:38:59.036677",
       "ict": {
         "by_tf": {
           "1m": {
@@ -3672,9 +3681,8 @@
             "verdict": "SCANNING",
             "status_line": "NO SWEEP (1m) \u2014 range building",
             "book_clues": [
-              "displacement_down_volume",
-              "brooks_mtr_short",
-              "in_discount"
+              "brooks_choch_down",
+              "in_premium"
             ]
           },
           "3m": {
@@ -3771,14 +3779,19 @@
             },
             "retrace": {
               "status": "BELOW_ZONE",
-              "current_price": 166.1301,
+              "current_price": 166.295,
               "zone_top": 166.53,
               "zone_bottom": 166.39,
               "zone_mid": 166.46,
-              "pct_from_mid": -0.198,
+              "pct_from_mid": -0.099,
               "alert": false
             },
             "targets": [
+              {
+                "label": "Equal Lows (SSL)",
+                "price": 165.9893,
+                "type": "liquidity"
+              },
               {
                 "label": "Session Low (SSL)",
                 "price": 165.62,
@@ -3788,11 +3801,6 @@
                 "label": "Equal Lows (SSL)",
                 "price": 164.4667,
                 "type": "liquidity"
-              },
-              {
-                "label": "Equal Lows (SSL)",
-                "price": 163.8333,
-                "type": "liquidity"
               }
             ],
             "stage": "IFVG_FORMED",
@@ -3800,7 +3808,7 @@
             "verdict": "WAIT",
             "status_line": "30m IFVG formed \u2014 waiting for retrace (bearish)",
             "book_clues": [
-              "in_discount"
+              "in_premium"
             ],
             "plan": {
               "entry": 166.46,
@@ -3810,6 +3818,11 @@
               "risk_pts": 0.52,
               "targets": [
                 {
+                  "label": "Equal Lows (SSL)",
+                  "price": 165.9893,
+                  "rr": 0.91
+                },
+                {
                   "label": "Session Low (SSL)",
                   "price": 165.62,
                   "rr": 1.62
@@ -3818,14 +3831,9 @@
                   "label": "Equal Lows (SSL)",
                   "price": 164.4667,
                   "rr": 3.83
-                },
-                {
-                  "label": "Equal Lows (SSL)",
-                  "price": 163.8333,
-                  "rr": 5.05
                 }
               ],
-              "best_rr": 5.05,
+              "best_rr": 3.83,
               "meets_1to2": true
             }
           },
@@ -3860,14 +3868,19 @@
             },
             "retrace": {
               "status": "BELOW_ZONE",
-              "current_price": 166.1301,
+              "current_price": 166.295,
               "zone_top": 166.53,
               "zone_bottom": 166.39,
               "zone_mid": 166.46,
-              "pct_from_mid": -0.198,
+              "pct_from_mid": -0.099,
               "alert": false
             },
             "targets": [
+              {
+                "label": "Equal Lows (SSL)",
+                "price": 165.9893,
+                "type": "liquidity"
+              },
               {
                 "label": "Session Low (SSL)",
                 "price": 165.62,
@@ -3877,11 +3890,6 @@
                 "label": "Equal Lows (SSL)",
                 "price": 164.4667,
                 "type": "liquidity"
-              },
-              {
-                "label": "Equal Lows (SSL)",
-                "price": 163.8333,
-                "type": "liquidity"
               }
             ],
             "stage": "IFVG_FORMED",
@@ -3889,7 +3897,7 @@
             "verdict": "WAIT",
             "status_line": "45m IFVG formed \u2014 waiting for retrace (bearish)",
             "book_clues": [
-              "in_discount"
+              "in_premium"
             ],
             "plan": {
               "entry": 166.46,
@@ -3899,6 +3907,11 @@
               "risk_pts": 0.52,
               "targets": [
                 {
+                  "label": "Equal Lows (SSL)",
+                  "price": 165.9893,
+                  "rr": 0.91
+                },
+                {
                   "label": "Session Low (SSL)",
                   "price": 165.62,
                   "rr": 1.62
@@ -3907,14 +3920,9 @@
                   "label": "Equal Lows (SSL)",
                   "price": 164.4667,
                   "rr": 3.83
-                },
-                {
-                  "label": "Equal Lows (SSL)",
-                  "price": 163.8333,
-                  "rr": 5.05
                 }
               ],
-              "best_rr": 5.05,
+              "best_rr": 3.83,
               "meets_1to2": true
             }
           },
@@ -3949,14 +3957,19 @@
             },
             "retrace": {
               "status": "BELOW_ZONE",
-              "current_price": 166.1301,
+              "current_price": 166.295,
               "zone_top": 166.56,
               "zone_bottom": 166.46,
               "zone_mid": 166.51,
-              "pct_from_mid": -0.228,
+              "pct_from_mid": -0.129,
               "alert": false
             },
             "targets": [
+              {
+                "label": "Equal Lows (SSL)",
+                "price": 165.9548,
+                "type": "liquidity"
+              },
               {
                 "label": "Session Low (SSL)",
                 "price": 165.62,
@@ -3966,11 +3979,6 @@
                 "label": "Equal Lows (SSL)",
                 "price": 165.105,
                 "type": "liquidity"
-              },
-              {
-                "label": "Equal Lows (SSL)",
-                "price": 164.475,
-                "type": "liquidity"
               }
             ],
             "stage": "IFVG_FORMED",
@@ -3978,7 +3986,7 @@
             "verdict": "WAIT",
             "status_line": "1h IFVG formed \u2014 waiting for retrace (bearish)",
             "book_clues": [
-              "in_discount"
+              "in_premium"
             ],
             "plan": {
               "entry": 166.51,
@@ -3988,6 +3996,11 @@
               "risk_pts": 0.55,
               "targets": [
                 {
+                  "label": "Equal Lows (SSL)",
+                  "price": 165.9548,
+                  "rr": 1.01
+                },
+                {
                   "label": "Session Low (SSL)",
                   "price": 165.62,
                   "rr": 1.62
@@ -3996,14 +4009,9 @@
                   "label": "Equal Lows (SSL)",
                   "price": 165.105,
                   "rr": 2.55
-                },
-                {
-                  "label": "Equal Lows (SSL)",
-                  "price": 164.475,
-                  "rr": 3.7
                 }
               ],
-              "best_rr": 3.7,
+              "best_rr": 2.55,
               "meets_1to2": true
             }
           },
@@ -4038,14 +4046,19 @@
             },
             "retrace": {
               "status": "BELOW_ZONE",
-              "current_price": 166.1301,
+              "current_price": 166.295,
               "zone_top": 166.56,
               "zone_bottom": 166.46,
               "zone_mid": 166.51,
-              "pct_from_mid": -0.228,
+              "pct_from_mid": -0.129,
               "alert": false
             },
             "targets": [
+              {
+                "label": "Equal Lows (SSL)",
+                "price": 165.9548,
+                "type": "liquidity"
+              },
               {
                 "label": "Session Low (SSL)",
                 "price": 165.62,
@@ -4055,11 +4068,6 @@
                 "label": "Equal Lows (SSL)",
                 "price": 165.105,
                 "type": "liquidity"
-              },
-              {
-                "label": "Equal Lows (SSL)",
-                "price": 164.475,
-                "type": "liquidity"
               }
             ],
             "stage": "IFVG_FORMED",
@@ -4067,7 +4075,7 @@
             "verdict": "WAIT",
             "status_line": "2h IFVG formed \u2014 waiting for retrace (bearish)",
             "book_clues": [
-              "in_discount"
+              "in_premium"
             ],
             "plan": {
               "entry": 166.51,
@@ -4077,6 +4085,11 @@
               "risk_pts": 0.55,
               "targets": [
                 {
+                  "label": "Equal Lows (SSL)",
+                  "price": 165.9548,
+                  "rr": 1.01
+                },
+                {
                   "label": "Session Low (SSL)",
                   "price": 165.62,
                   "rr": 1.62
@@ -4085,14 +4098,9 @@
                   "label": "Equal Lows (SSL)",
                   "price": 165.105,
                   "rr": 2.55
-                },
-                {
-                  "label": "Equal Lows (SSL)",
-                  "price": 164.475,
-                  "rr": 3.7
                 }
               ],
-              "best_rr": 3.7,
+              "best_rr": 2.55,
               "meets_1to2": true
             }
           },
@@ -4127,14 +4135,19 @@
             },
             "retrace": {
               "status": "BELOW_ZONE",
-              "current_price": 166.1301,
+              "current_price": 166.295,
               "zone_top": 166.56,
               "zone_bottom": 166.46,
               "zone_mid": 166.51,
-              "pct_from_mid": -0.228,
+              "pct_from_mid": -0.129,
               "alert": false
             },
             "targets": [
+              {
+                "label": "Equal Lows (SSL)",
+                "price": 165.9548,
+                "type": "liquidity"
+              },
               {
                 "label": "Session Low (SSL)",
                 "price": 165.62,
@@ -4144,11 +4157,6 @@
                 "label": "Equal Lows (SSL)",
                 "price": 165.105,
                 "type": "liquidity"
-              },
-              {
-                "label": "Equal Lows (SSL)",
-                "price": 164.475,
-                "type": "liquidity"
               }
             ],
             "stage": "IFVG_FORMED",
@@ -4156,7 +4164,7 @@
             "verdict": "WAIT",
             "status_line": "3h IFVG formed \u2014 waiting for retrace (bearish)",
             "book_clues": [
-              "in_discount"
+              "in_premium"
             ],
             "plan": {
               "entry": 166.51,
@@ -4166,6 +4174,11 @@
               "risk_pts": 0.55,
               "targets": [
                 {
+                  "label": "Equal Lows (SSL)",
+                  "price": 165.9548,
+                  "rr": 1.01
+                },
+                {
                   "label": "Session Low (SSL)",
                   "price": 165.62,
                   "rr": 1.62
@@ -4174,14 +4187,9 @@
                   "label": "Equal Lows (SSL)",
                   "price": 165.105,
                   "rr": 2.55
-                },
-                {
-                  "label": "Equal Lows (SSL)",
-                  "price": 164.475,
-                  "rr": 3.7
                 }
               ],
-              "best_rr": 3.7,
+              "best_rr": 2.55,
               "meets_1to2": true
             }
           },
@@ -4242,7 +4250,7 @@
           "1wk": {
             "tf": "1wk",
             "session": {
-              "high": 154.7061,
+              "high": 154.706,
               "low": 138.6518,
               "midpoint": 146.6789,
               "range_pts": 16.0543
@@ -4264,8 +4272,8 @@
             "tf": "1mo",
             "session": {
               "high": 99.5453,
-              "low": 51.5401,
-              "midpoint": 75.5427,
+              "low": 51.5402,
+              "midpoint": 75.5428,
               "range_pts": 48.0052
             },
             "sweep": null,
@@ -4374,31 +4382,28 @@
           "invalidated": []
         },
         "book_clues": {
-          "displacement_down_volume": [
+          "brooks_choch_down": [
             "1m"
           ],
-          "brooks_mtr_short": [
-            "1m"
-          ],
-          "in_discount": [
+          "in_premium": [
             "1m",
+            "3m",
+            "5m",
+            "15m",
             "30m",
             "45m",
             "1h",
             "2h",
             "3h",
-            "1d",
-            "1wk"
-          ],
-          "in_premium": [
-            "3m",
-            "5m",
-            "15m",
             "4h",
             "1mo",
             "3mo",
             "6mo",
             "12mo"
+          ],
+          "in_discount": [
+            "1d",
+            "1wk"
           ]
         },
         "primary_tf": "3h",
@@ -4431,14 +4436,19 @@
         },
         "retrace": {
           "status": "BELOW_ZONE",
-          "current_price": 166.1301,
+          "current_price": 166.295,
           "zone_top": 166.56,
           "zone_bottom": 166.46,
           "zone_mid": 166.51,
-          "pct_from_mid": -0.228,
+          "pct_from_mid": -0.129,
           "alert": false
         },
         "targets": [
+          {
+            "label": "Equal Lows (SSL)",
+            "price": 165.9548,
+            "type": "liquidity"
+          },
           {
             "label": "Session Low (SSL)",
             "price": 165.62,
@@ -4447,11 +4457,6 @@
           {
             "label": "Equal Lows (SSL)",
             "price": 165.105,
-            "type": "liquidity"
-          },
-          {
-            "label": "Equal Lows (SSL)",
-            "price": 164.475,
             "type": "liquidity"
           }
         ],
@@ -4465,6 +4470,11 @@
           "risk_pts": 0.55,
           "targets": [
             {
+              "label": "Equal Lows (SSL)",
+              "price": 165.9548,
+              "rr": 1.01
+            },
+            {
               "label": "Session Low (SSL)",
               "price": 165.62,
               "rr": 1.62
@@ -4473,14 +4483,9 @@
               "label": "Equal Lows (SSL)",
               "price": 165.105,
               "rr": 2.55
-            },
-            {
-              "label": "Equal Lows (SSL)",
-              "price": 164.475,
-              "rr": 3.7
             }
           ],
-          "best_rr": 3.7,
+          "best_rr": 2.55,
           "meets_1to2": true
         },
         "verdict": "WAIT",
@@ -4497,8 +4502,9 @@
         ],
         "ltf": [
           "H1",
+          "30m",
           "5m",
-          "1m"
+          "3m"
         ]
       },
       "golden_reversal_short": false,
@@ -4550,8 +4556,7 @@
       "tech_rev_stack_tfs": [
         "H4",
         "30m",
-        "3m",
-        "1m"
+        "3m"
       ],
       "tech_rev_stack_htf": 1,
       "tech_ltf_confirm_tfs": [
@@ -4605,7 +4610,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "30m:HH/HL 30m:Demand 15m:HH/HL 1m:HH/HL \u00b7 RSI 42.71 \u00b7 Seasonal -0.6%",
+      "verdict_notes": "30m:Demand 30m:LiqGrab 5m:BOS 5m:FVG \u00b7 RSI 43.0 \u00b7 Seasonal -0.6%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -4615,7 +4620,7 @@
       "analyst": {},
       "seasonality": {
         "month": 12,
-        "hist_avg_return_pct": -0.58,
+        "hist_avg_return_pct": -0.55,
         "historically_positive": false
       },
       "signals_by_tf": {
@@ -4623,21 +4628,21 @@
           "Y",
           "6M",
           "3M",
-          "M",
-          "30m",
-          "15m",
-          "1m"
+          "M"
         ],
         "BOS \u2191": [
           "Y",
           "6M",
-          "D"
+          "D",
+          "5m",
+          "1m"
         ],
         "FVG": [
           "Y",
           "6M",
           "D",
-          "45m"
+          "5m",
+          "3m"
         ],
         "Demand Zone": [
           "3M",
@@ -4645,12 +4650,12 @@
           "D",
           "45m",
           "30m",
-          "5m",
+          "3m",
           "1m"
         ],
         "Liq. Grab": [
           "M",
-          "5m"
+          "30m"
         ],
         "Breaker": [
           "M",
@@ -4681,7 +4686,8 @@
           "W"
         ],
         "Spring + trigger": [
-          "D"
+          "D",
+          "30m"
         ],
         "Inv. H&S": [
           "H4",
@@ -4695,8 +4701,14 @@
           "3m",
           "1m"
         ],
+        "Morning Star": [
+          "H4"
+        ],
+        "Railway": [
+          "H1"
+        ],
         "Engulfing": [
-          "5m"
+          "30m"
         ]
       },
       "bear_signals_by_tf": {
@@ -4719,6 +4731,7 @@
         ],
         "LH/LL": [
           "W",
+          "H4",
           "H2",
           "H1",
           "45m"
@@ -4730,7 +4743,7 @@
           "H2",
           "H1",
           "15m",
-          "3m"
+          "5m"
         ],
         "Desc. Trendline": [
           "W",
@@ -4762,9 +4775,6 @@
         "M / Double Top": [
           "D"
         ],
-        "Bear FVG": [
-          "H4"
-        ],
         "Bear Order Block": [
           "H4",
           "H3",
@@ -4773,13 +4783,10 @@
         "Upthrust / UTAD": [
           "H4",
           "H3",
-          "1m"
-        ],
-        "Bear Railway": [
-          "15m",
-          "1m"
+          "H2"
         ],
         "Supply Grab": [
+          "3m",
           "1m"
         ]
       },
@@ -4797,16 +4804,16 @@
           "3M",
           "M",
           "D",
+          "H4",
           "H3",
           "45m",
           "30m",
-          "15m",
           "5m",
+          "3m",
           "1m"
         ],
         "Distribution": [
-          "W",
-          "3m"
+          "W"
         ]
       },
       "wyckoff_laws": {
@@ -4826,6 +4833,7 @@
             "30m",
             "15m",
             "5m",
+            "3m",
             "1m"
           ],
           "note": "Demand is absorbing supply at the lows \u2014 buyers in control, price rising"
@@ -4856,9 +4864,8 @@
           "tfs": [
             "M",
             "W",
-            "5m",
-            "3m",
-            "1m"
+            "H4",
+            "30m"
           ],
           "note": "Effort (volume) confirming the upside result \u2014 bullish displacement"
         }
@@ -4870,12 +4877,11 @@
         "clues": [
           "climax_volume_sc",
           "jac_supply_line",
-          "shortening_thrust_down",
           "vp_spring_reclaim_val",
           "weis_test_low_vol"
         ]
       },
-      "wyckoff_rs_vs_spy": 4.78,
+      "wyckoff_rs_vs_spy": 4.81,
       "wyckoff_pf_target": 199.7453,
       "wyckoff_pf_cols": 7,
       "first_seen": "2026-12-21T11:54:15.830406",
@@ -12099,31 +12105,70 @@
       },
       "fundamentals": {
         "company_name": "Tesla, Inc.",
+        "ceo": "Elon R. Musk",
         "w52_high": 491.97,
         "w52_low": 297.38,
         "market_cap": "$1.5T",
-        "pe_ratio": 412.4,
-        "price_to_book": 17.34,
-        "sharpe_ratio": -0.3,
+        "sector": "Consumer Cyclical",
+        "pe_ratio": 408.8,
+        "peg_ratio": 37.07,
+        "eps": 0.95,
+        "gross_margin": 19.29,
+        "operating_margin": 3.4,
+        "profit_margin": 3.11,
+        "ebitda_margin": 9.88,
+        "roe": 3.84,
+        "roa": 1.51,
+        "debt_to_equity": 0.18,
+        "current_ratio": 1.74,
+        "price_to_book": 17.19,
+        "price_to_sales": 14.82,
+        "fcf": "$5.2B",
+        "beta": 1.71,
+        "sharpe_ratio": -0.32,
+        "alpha": -22.73,
+        "earnings_yield": 0.67,
+        "roc": 1.51,
+        "magic_formula_grade": "F",
+        "owner_earnings": "$5.2B",
+        "fcf_margin": 5.03,
+        "roic": 4.62,
+        "owner_earnings_yield": 0.34,
+        "debt_to_fcf": 3.16,
         "health_kind": "company",
         "share_count_change": 16.64,
-        "net_cash_raw": 29340000000,
-        "net_cash": "$29.3B",
-        "debt_to_equity": 0.18,
+        "net_cash_raw": 29002000384,
+        "net_cash": "$29.0B",
         "interest_coverage": 16.6,
-        "altman_z": 18.45,
+        "altman_z": 18.3,
         "altman_zone": "safe",
         "piotroski": 5,
+        "revenue_growth": -0.2,
+        "earnings_growth": -43.6,
+        "ev_to_fcf": 291.5,
+        "fcf_yield": 0.34,
+        "analyst_rating": "Buy",
         "earnings_date": "Jan 27"
       },
-      "intrinsic_value": {},
-      "fundamental_conviction": 3.6,
+      "intrinsic_value": {
+        "iv": 26.45,
+        "price_to_iv": 14.684,
+        "upside_pct": -93.2,
+        "discount_pct": 0,
+        "methods_used": 3,
+        "low_confidence": false,
+        "undervalued": false,
+        "dcf_iv": 27.67,
+        "ev_ebitda_iv": 38.33,
+        "pe_iv": 13.34
+      },
+      "fundamental_conviction": 2.6,
       "fundamental_grade": "D",
       "fundamental_sub_scores": {
         "cheap": 0.0,
-        "good_business": null,
-        "healthy": 8.3,
-        "street": 0.0
+        "good_business": 0.4,
+        "healthy": 7.0,
+        "street": 2.0
       },
       "tv_ticker": "TSLA",
       "session": "CLOSE DASH",
@@ -12954,397 +12999,32 @@
         "analyst_target_upside": null,
         "seasonality_positive": false
       },
-      "bear_verdict": "CAUTION",
-      "bear_score": 4,
+      "bear_verdict": "CLEAR",
+      "bear_score": 3,
       "bear_score_max": 7,
-      "bear_score_pct": 57,
+      "bear_score_pct": 43,
       "bear_checklist": {
         "tech_setup_bear": true,
         "structure_down": true,
         "rsi_overbought": false,
         "options_bearish": false,
-        "price_above_maxpain": true,
+        "price_above_maxpain": false,
         "below_pivot": false,
         "analyst_sell": null,
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "3M:HH/HL 3M:Demand H1:HH/HL 30m:HH/HL \u00b7 RSI 37.34 \u00b7 P/C 1.37 \u00b7 MaxPain $385.00 \u00b7 Call wall $420 (2026-12-23) \u00b7 Seasonal -3.4%",
+      "verdict_notes": "3M:HH/HL 3M:Demand H1:HH/HL 30m:HH/HL \u00b7 RSI 37.41 \u00b7 Seasonal -3.4%",
       "entry_note": "",
-      "options_flow": {
-        "total_call_oi": 25820,
-        "total_put_oi": 35396,
-        "pc_ratio": 1.37,
-        "max_pain": 385.0,
-        "top_call_wall": 420.0,
-        "top_call_oi": 4775,
-        "top_put_wall": 240.0,
-        "top_put_oi": 9000,
-        "expiry": "2026-12-23",
-        "call_walls_by_expiry": {
-          "2026-12-23": {
-            "strike": 420.0,
-            "oi": 4775
-          },
-          "2026-12-24": {
-            "strike": 380.0,
-            "oi": 13634
-          },
-          "2026-12-28": {
-            "strike": 400.0,
-            "oi": 1410
-          },
-          "2026-12-30": {
-            "strike": 397.5,
-            "oi": 4981
-          }
-        }
-      },
-      "best_option": {
-        "type": "call",
-        "strike": 395.0,
-        "expiry": "2027-01-15",
-        "dte": 24,
-        "ask": 15.0,
-        "bid": 14.75,
-        "cost": 1500.0,
-        "open_interest": 3686,
-        "volume": 416,
-        "iv": 40.4,
-        "breakeven": 410.0,
-        "delta": 0.501,
-        "gamma": 0.0098,
-        "theta": -0.362,
-        "vega": 0.401
-      },
+      "options_flow": {},
+      "best_option": {},
       "value_option": {},
-      "best_contract": {
-        "budget_picks": {
-          "100": null,
-          "250": null,
-          "500": {
-            "type": "call_debit_spread",
-            "dte": 395,
-            "long_strike": 400.0,
-            "short_strike": 410.0,
-            "width": 10.0,
-            "net_debit": 4.57,
-            "cost": 457.5,
-            "max_profit": 5.43,
-            "max_profit_total": 542.5,
-            "max_loss": 4.57,
-            "max_loss_total": 457.5,
-            "breakeven": 404.57,
-            "value_at_target": 6.29,
-            "roi_pct": 37.5,
-            "max_roi_pct": 118.6,
-            "open_interest": 1050,
-            "spread_pct": 3.9,
-            "theta_ratio": 2.2,
-            "expiry": "2028-01-21",
-            "pays_1to1": false
-          },
-          "1000": {
-            "type": "call_debit_spread",
-            "dte": 395,
-            "long_strike": 400.0,
-            "short_strike": 410.0,
-            "width": 10.0,
-            "net_debit": 4.57,
-            "cost": 457.5,
-            "max_profit": 5.43,
-            "max_profit_total": 542.5,
-            "max_loss": 4.57,
-            "max_loss_total": 457.5,
-            "breakeven": 404.57,
-            "value_at_target": 6.29,
-            "roi_pct": 37.5,
-            "max_roi_pct": 118.6,
-            "open_interest": 1050,
-            "spread_pct": 3.9,
-            "theta_ratio": 2.2,
-            "expiry": "2028-01-21",
-            "pays_1to1": false
-          }
-        },
-        "quick": {
-          "type": "call",
-          "strike": 360.0,
-          "dte": 360,
-          "bid": 92.85,
-          "ask": 94.4,
-          "mid": 93.62,
-          "cost": 9362.5,
-          "spread_pct": 1.7,
-          "open_interest": 1244,
-          "volume": 5,
-          "iv": 52.0,
-          "iv_at_target": 51.6,
-          "breakeven": 453.62,
-          "delta": 0.697,
-          "gamma": 0.0017,
-          "theta": -0.122,
-          "vega": 1.358,
-          "value_at_target": 97.93,
-          "roi_pct": 4.6,
-          "req_vol_pct": 10.6,
-          "edge_ratio": 0.2,
-          "cheap": false,
-          "target_vs_breakeven": -8.0,
-          "theta_ratio": 2.0,
-          "expiry": "2027-12-17"
-        },
-        "value": {
-          "type": "call",
-          "strike": 360.0,
-          "dte": 395,
-          "bid": 96.1,
-          "ask": 97.95,
-          "mid": 97.03,
-          "cost": 9702.5,
-          "spread_pct": 1.9,
-          "open_interest": 886,
-          "volume": 6,
-          "iv": 52.0,
-          "iv_at_target": 51.6,
-          "breakeven": 457.02,
-          "delta": 0.701,
-          "gamma": 0.0016,
-          "theta": -0.116,
-          "vega": 1.415,
-          "value_at_target": 103.46,
-          "roi_pct": 6.6,
-          "req_vol_pct": 10.6,
-          "edge_ratio": 0.2,
-          "cheap": false,
-          "target_vs_breakeven": -8.9,
-          "theta_ratio": 2.2,
-          "expiry": "2028-01-21"
-        },
-        "edge": null,
-        "edge_note": null,
-        "spread": {
-          "type": "call_debit_spread",
-          "dte": 360,
-          "long_strike": 360.0,
-          "short_strike": 430.0,
-          "width": 70.0,
-          "net_debit": 32.72,
-          "cost": 3272.5,
-          "max_profit": 37.28,
-          "max_profit_total": 3727.5,
-          "max_loss": 32.72,
-          "max_loss_total": 3272.5,
-          "breakeven": 392.73,
-          "value_at_target": 41.48,
-          "roi_pct": 26.8,
-          "max_roi_pct": 113.9,
-          "open_interest": 1244,
-          "spread_pct": 1.7,
-          "theta_ratio": 2.0,
-          "expiry": "2027-12-17"
-        },
-        "pick": "spread",
-        "spread_small": {
-          "type": "call_debit_spread",
-          "dte": 395,
-          "long_strike": 400.0,
-          "short_strike": 410.0,
-          "width": 10.0,
-          "net_debit": 4.57,
-          "cost": 457.5,
-          "max_profit": 5.43,
-          "max_profit_total": 542.5,
-          "max_loss": 4.57,
-          "max_loss_total": 457.5,
-          "breakeven": 404.57,
-          "value_at_target": 6.29,
-          "roi_pct": 37.5,
-          "max_roi_pct": 118.6,
-          "open_interest": 1050,
-          "spread_pct": 3.9,
-          "theta_ratio": 2.2,
-          "expiry": "2028-01-21"
-        },
-        "ranked": [
-          {
-            "type": "call",
-            "strike": 360.0,
-            "dte": 395,
-            "bid": 96.1,
-            "ask": 97.95,
-            "mid": 97.03,
-            "cost": 9702.5,
-            "spread_pct": 1.9,
-            "open_interest": 886,
-            "volume": 6,
-            "iv": 52.0,
-            "iv_at_target": 51.6,
-            "breakeven": 457.02,
-            "delta": 0.701,
-            "gamma": 0.0016,
-            "theta": -0.116,
-            "vega": 1.415,
-            "value_at_target": 103.46,
-            "roi_pct": 6.6,
-            "req_vol_pct": 10.6,
-            "edge_ratio": 0.2,
-            "cheap": false,
-            "target_vs_breakeven": -8.9,
-            "theta_ratio": 2.2,
-            "expiry": "2028-01-21"
-          },
-          {
-            "type": "call",
-            "strike": 370.0,
-            "dte": 395,
-            "bid": 90.95,
-            "ask": 93.4,
-            "mid": 92.18,
-            "cost": 9217.5,
-            "spread_pct": 2.7,
-            "open_interest": 642,
-            "volume": 2,
-            "iv": 51.7,
-            "iv_at_target": 51.1,
-            "breakeven": 462.18,
-            "delta": 0.683,
-            "gamma": 0.0017,
-            "theta": -0.118,
-            "vega": 1.452,
-            "value_at_target": 97.1,
-            "roi_pct": 5.3,
-            "req_vol_pct": 10.6,
-            "edge_ratio": 0.21,
-            "cheap": false,
-            "target_vs_breakeven": -10.2,
-            "theta_ratio": 2.2,
-            "expiry": "2028-01-21"
-          },
-          {
-            "type": "call",
-            "strike": 360.0,
-            "dte": 360,
-            "bid": 92.85,
-            "ask": 94.4,
-            "mid": 93.62,
-            "cost": 9362.5,
-            "spread_pct": 1.7,
-            "open_interest": 1244,
-            "volume": 5,
-            "iv": 52.0,
-            "iv_at_target": 51.6,
-            "breakeven": 453.62,
-            "delta": 0.697,
-            "gamma": 0.0017,
-            "theta": -0.122,
-            "vega": 1.358,
-            "value_at_target": 97.93,
-            "roi_pct": 4.6,
-            "req_vol_pct": 10.6,
-            "edge_ratio": 0.2,
-            "cheap": false,
-            "target_vs_breakeven": -8.0,
-            "theta_ratio": 2.0,
-            "expiry": "2027-12-17"
-          },
-          {
-            "type": "call",
-            "strike": 380.0,
-            "dte": 395,
-            "bid": 85.05,
-            "ask": 87.5,
-            "mid": 86.28,
-            "cost": 8627.5,
-            "spread_pct": 2.8,
-            "open_interest": 1885,
-            "volume": 2,
-            "iv": 50.6,
-            "iv_at_target": 49.8,
-            "breakeven": 466.27,
-            "delta": 0.664,
-            "gamma": 0.0018,
-            "theta": -0.118,
-            "vega": 1.486,
-            "value_at_target": 90.1,
-            "roi_pct": 4.4,
-            "req_vol_pct": 10.6,
-            "edge_ratio": 0.21,
-            "cheap": false,
-            "target_vs_breakeven": -11.3,
-            "theta_ratio": 2.2,
-            "expiry": "2028-01-21"
-          },
-          {
-            "type": "call",
-            "strike": 370.0,
-            "dte": 360,
-            "bid": 87.5,
-            "ask": 89.1,
-            "mid": 88.3,
-            "cost": 8830.0,
-            "spread_pct": 1.8,
-            "open_interest": 3740,
-            "volume": 27,
-            "iv": 51.5,
-            "iv_at_target": 50.7,
-            "breakeven": 458.3,
-            "delta": 0.679,
-            "gamma": 0.0018,
-            "theta": -0.123,
-            "vega": 1.394,
-            "value_at_target": 91.1,
-            "roi_pct": 3.2,
-            "req_vol_pct": 10.6,
-            "edge_ratio": 0.21,
-            "cheap": false,
-            "target_vs_breakeven": -9.2,
-            "theta_ratio": 2.0,
-            "expiry": "2027-12-17"
-          },
-          {
-            "type": "call",
-            "strike": 390.0,
-            "dte": 395,
-            "bid": 81.55,
-            "ask": 82.45,
-            "mid": 82.0,
-            "cost": 8200.0,
-            "spread_pct": 1.1,
-            "open_interest": 1179,
-            "volume": 197,
-            "iv": 50.5,
-            "iv_at_target": 49.4,
-            "breakeven": 472.0,
-            "delta": 0.646,
-            "gamma": 0.0018,
-            "theta": -0.119,
-            "vega": 1.516,
-            "value_at_target": 84.34,
-            "roi_pct": 2.9,
-            "req_vol_pct": 10.6,
-            "edge_ratio": 0.21,
-            "cheap": false,
-            "target_vs_breakeven": -12.7,
-            "theta_ratio": 2.2,
-            "expiry": "2028-01-21"
-          }
-        ],
-        "inputs": {
-          "ticker": "TSLA",
-          "side": "call",
-          "spot": 391.69,
-          "target": 422.11,
-          "horizon_days": 180,
-          "target_move_pct": 7.8
-        },
-        "target_label": "T1"
-      },
+      "best_contract": {},
       "pivots": {},
       "analyst": {},
       "seasonality": {
         "month": 12,
-        "hist_avg_return_pct": -3.4,
+        "hist_avg_return_pct": -3.39,
         "historically_positive": false
       },
       "signals_by_tf": {
@@ -40898,7 +40578,7 @@
         "company_name": "Nasdaq 100 Mar 27",
         "w52_high": 31616.5,
         "w52_low": 22961.5,
-        "sharpe_ratio": 0.26,
+        "sharpe_ratio": 0.27,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -41713,7 +41393,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "H4:HH/HL H4:LiqGrab H3:HH/HL H3:Demand \u00b7 RSI 52.64 \u00b7 Seasonal -1.2%",
+      "verdict_notes": "H4:HH/HL H4:LiqGrab H3:HH/HL H3:Demand \u00b7 RSI 52.71 \u00b7 Seasonal -1.2%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -41723,7 +41403,7 @@
       "analyst": {},
       "seasonality": {
         "month": 12,
-        "hist_avg_return_pct": -1.2,
+        "hist_avg_return_pct": -1.19,
         "historically_positive": false
       },
       "signals_by_tf": {
@@ -48152,7 +47832,7 @@
         "company_name": "E-Mini S&P 500 Mar 27",
         "w52_high": 7897.5,
         "w52_low": 6353.25,
-        "sharpe_ratio": 0.2,
+        "sharpe_ratio": 0.21,
         "health_kind": "company"
       },
       "intrinsic_value": {},
@@ -48987,7 +48667,7 @@
         "analyst_target_downside": null,
         "seasonality_negative": true
       },
-      "verdict_notes": "H4:HH/HL H4:LiqGrab 1m:HH/HL 1m:BOS \u00b7 RSI 48.31 \u00b7 Seasonal -0.7%",
+      "verdict_notes": "H4:HH/HL H4:LiqGrab 1m:HH/HL 1m:BOS \u00b7 RSI 48.52 \u00b7 Seasonal -0.7%",
       "entry_note": "",
       "options_flow": {},
       "best_option": {},
@@ -48997,7 +48677,7 @@
       "analyst": {},
       "seasonality": {
         "month": 12,
-        "hist_avg_return_pct": -0.68,
+        "hist_avg_return_pct": -0.67,
         "historically_positive": false
       },
       "signals_by_tf": {
