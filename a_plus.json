@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T17:30:01+00:00",
+ "updated_at": "2026-12-22T20:30:02+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -113,9 +113,9 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 58.59000015258789,
+    "last": 58.540000915527344,
     "took_t1": false,
-    "r_now": 0.42
+    "r_now": 0.44
    }
   },
   {
@@ -124,16 +124,16 @@
    "side": "long",
    "company": "VanEck Gold Miners ETF",
    "plan": {
+    "basis": "M Order Block",
     "entry": 76.075,
-    "zone": [
-     73.032,
-     76.075
-    ],
+    "r1": 2.0,
     "stop": 71.5105,
     "t1": 85.204,
     "t2": 89.7685,
-    "r1": 2.0,
-    "basis": "M Order Block"
+    "zone": [
+     73.032,
+     76.075
+    ]
    },
    "pattern_tf": "W",
    "time_limit_days": 90,
@@ -144,6 +144,72 @@
     "H1",
     "30m",
     "5m"
+   ],
+   "checks": [
+    {
+     "k": "business",
+     "note": "Not a company, so there is no business to read.",
+     "ok": null
+    },
+    {
+     "k": "market",
+     "note": "Market read unavailable.",
+     "ok": null
+    },
+    {
+     "k": "pattern",
+     "note": "Bottom on the line chart (W, D, H4) with a matching engulfing (H4, H3, H2, H1, 30m, 5m).",
+     "ok": true
+    },
+    {
+     "k": "confirm",
+     "note": "Wyckoff Phase C on the right side.",
+     "ok": true
+    },
+    {
+     "k": "entry",
+     "note": "In the zone and the trigger has fired.",
+     "ok": true
+    },
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 2.0\u00d7 the risk from here.",
+     "ok": true
+    },
+    {
+     "k": "money",
+     "note": "No earnings or insiders to read.",
+     "ok": null
+    }
+   ],
+   "timestamp_utc": "2026-12-22T17:30:01+00:00",
+   "now": null
+  },
+  {
+   "call_id": "AP-CT=F-20261222T2030Z",
+   "ticker": "CT=F",
+   "side": "long",
+   "company": "Cotton Mar 27",
+   "plan": {
+    "entry": 90.1,
+    "zone": [
+     90.0,
+     90.08
+    ],
+    "stop": 89.7748,
+    "t1": 91.902,
+    "t2": 92.803,
+    "r1": 5.54,
+    "basis": "3m FVG"
+   },
+   "pattern_tf": "W",
+   "time_limit_days": 90,
+   "trigger_tfs": [
+    "H1",
+    "15m",
+    "5m",
+    "3m",
+    "1m"
    ],
    "checks": [
     {
@@ -159,7 +225,7 @@
     {
      "k": "pattern",
      "ok": true,
-     "note": "Bottom on the line chart (W, D, H4) with a matching engulfing (H4, H3, H2, H1, 30m, 5m)."
+     "note": "Bottom on the line chart (W, H4) with a matching engulfing (H1, 15m, 5m, 3m, 1m)."
     },
     {
      "k": "confirm",
@@ -174,7 +240,7 @@
     {
      "k": "payoff",
      "ok": true,
-     "note": "Target 1 pays 2.0\u00d7 the risk from here."
+     "note": "Target 1 pays 5.5\u00d7 the risk from here."
     },
     {
      "k": "money",
@@ -182,22 +248,25 @@
      "note": "No earnings or insiders to read."
     }
    ],
-   "timestamp_utc": "2026-12-22T17:30:01+00:00",
+   "timestamp_utc": "2026-12-22T20:30:02+00:00",
    "now": null
   }
  ],
  "closed": [
   {
-   "type": "result",
    "call_id": "AP-ZS=F-20261218T1530Z",
-   "ticker": "ZS=F",
-   "side": "long",
-   "result": "WIN",
-   "exit": "stop after Target 1",
-   "r": 3.04,
-   "days": 2,
-   "exit_price": 1264.25,
    "date": "2026-12-22",
+   "days": 2,
+   "exit": "stop after Target 1",
+   "exit_price": 1264.25,
+   "hash": "43bc726d847fdd00767b0d936ed3758ffcdcac83f8f7c719d144f2bc2857f426",
+   "prev_hash": "8ae46769b51c15648985684c1caca347e7c7a38491620a6217c41ccbee573eb6",
+   "r": 3.04,
+   "result": "WIN",
+   "side": "long",
+   "ticker": "ZS=F",
+   "timestamp_utc": "2026-12-22T17:30:01+00:00",
+   "type": "result",
    "plan": {
     "basis": "30m FVG",
     "entry": 1264.25,
@@ -383,6 +452,19 @@
  ],
  "watch": [
   {
+   "ticker": "RB=F",
+   "side": "long",
+   "company": null,
+   "price": 2.5057,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "pattern",
+     "note": "The pattern is only on H4: below the daily chart."
+    }
+   ]
+  },
+  {
    "ticker": "DICE",
    "side": "long",
    "company": "Tema Trading & Prediction Markets ETF",
@@ -396,53 +478,23 @@
    ]
   },
   {
-   "ticker": "CT=F",
-   "side": "long",
-   "company": "Cotton Mar 27",
-   "price": 90.07,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    }
-   ]
-  },
-  {
-   "ticker": "UPRO",
-   "side": "long",
-   "company": "ProShares UltraPro S&P500",
-   "price": 120.57,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    }
-   ]
-  },
-  {
-   "ticker": "RUN",
-   "side": "long",
-   "company": "Sunrun Inc.",
-   "price": 8.09,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "business",
-     "note": "Business grade D, price 0.2\u00d7 our value estimate. The numbers argue against owning it."
-    },
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    }
-   ]
-  },
-  {
    "ticker": "XLI",
    "side": "long",
    "company": null,
-   "price": 165.92,
+   "price": 166.1301,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "OJ=F",
+   "side": "long",
+   "company": null,
+   "price": 135.4,
    "agree": 5,
    "missing": [
     {
@@ -451,32 +503,15 @@
     },
     {
      "k": "payoff",
-     "note": "Target 1 pays 1.9\u00d7 the risk from here."
-    }
-   ]
-  },
-  {
-   "ticker": "XVAZ",
-   "side": "long",
-   "company": null,
-   "price": 30.45,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Accumulation Phase B; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
+     "note": "Target 1 pays 1.3\u00d7 the risk from here."
     }
    ]
   },
   {
    "ticker": "LE=F",
    "side": "long",
-   "company": null,
-   "price": 221.4,
+   "company": "Live Cattle Futures,Feb-2027",
+   "price": 224.125,
    "agree": 5,
    "missing": [
     {
@@ -505,6 +540,40 @@
      "note": "In the zone, but no trigger yet."
     }
    ]
+  },
+  {
+   "ticker": "OKB-USD",
+   "side": "long",
+   "company": "OKB USD",
+   "price": 79.2908,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "WDC",
+   "side": "long",
+   "company": "Western Digital Corporation",
+   "price": 349.15,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
   }
  ],
  "record": {
@@ -520,7 +589,7 @@
   "losses": 48
  },
  "chain": {
-  "records": 17,
+  "records": 18,
   "ok": true
  }
 }
