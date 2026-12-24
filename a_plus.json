@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T20:30:02+00:00",
+ "updated_at": "2026-12-24T15:30:02+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -49,7 +49,7 @@
   "score": 0,
   "reasons": []
  },
- "scanned": 95,
+ "scanned": 120,
  "open": [
   {
    "call_id": "AP-ZL=F-20261120T1530Z",
@@ -113,9 +113,9 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 58.540000915527344,
+    "last": 58.79999923706055,
     "took_t1": false,
-    "r_now": 0.44
+    "r_now": 0.36
    }
   },
   {
@@ -183,76 +183,40 @@
     }
    ],
    "timestamp_utc": "2026-12-22T17:30:01+00:00",
-   "now": null
-  },
-  {
-   "call_id": "AP-CT=F-20261222T2030Z",
-   "ticker": "CT=F",
-   "side": "long",
-   "company": "Cotton Mar 27",
-   "plan": {
-    "entry": 90.1,
-    "zone": [
-     90.0,
-     90.08
-    ],
-    "stop": 89.7748,
-    "t1": 91.902,
-    "t2": 92.803,
-    "r1": 5.54,
-    "basis": "3m FVG"
-   },
-   "pattern_tf": "W",
-   "time_limit_days": 90,
-   "trigger_tfs": [
-    "H1",
-    "15m",
-    "5m",
-    "3m",
-    "1m"
-   ],
-   "checks": [
-    {
-     "k": "business",
-     "ok": null,
-     "note": "Not a company, so there is no business to read."
-    },
-    {
-     "k": "market",
-     "ok": null,
-     "note": "Market read unavailable."
-    },
-    {
-     "k": "pattern",
-     "ok": true,
-     "note": "Bottom on the line chart (W, H4) with a matching engulfing (H1, 15m, 5m, 3m, 1m)."
-    },
-    {
-     "k": "confirm",
-     "ok": true,
-     "note": "Wyckoff Phase C on the right side."
-    },
-    {
-     "k": "entry",
-     "ok": true,
-     "note": "In the zone and the trigger has fired."
-    },
-    {
-     "k": "payoff",
-     "ok": true,
-     "note": "Target 1 pays 5.5\u00d7 the risk from here."
-    },
-    {
-     "k": "money",
-     "ok": null,
-     "note": "No earnings or insiders to read."
-    }
-   ],
-   "timestamp_utc": "2026-12-22T20:30:02+00:00",
-   "now": null
+   "now": {
+    "open": true,
+    "last": 77.95500183105469,
+    "took_t1": false,
+    "r_now": 0.41
+   }
   }
  ],
  "closed": [
+  {
+   "type": "result",
+   "call_id": "AP-CT=F-20261222T2030Z",
+   "ticker": "CT=F",
+   "side": "long",
+   "result": "LOSS",
+   "exit": "stop",
+   "r": -1.0,
+   "days": 1,
+   "exit_price": 89.7748,
+   "date": "2026-12-23",
+   "plan": {
+    "basis": "3m FVG",
+    "entry": 90.1,
+    "r1": 5.54,
+    "stop": 89.7748,
+    "t1": 91.902,
+    "t2": 92.803,
+    "zone": [
+     90.0,
+     90.08
+    ]
+   },
+   "called": "2026-12-22T20:30:02+00:00"
+  },
   {
    "call_id": "AP-ZS=F-20261218T1530Z",
    "date": "2026-12-22",
@@ -452,36 +416,10 @@
  ],
  "watch": [
   {
-   "ticker": "RB=F",
+   "ticker": "GRID",
    "side": "long",
-   "company": null,
-   "price": 2.5057,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "pattern",
-     "note": "The pattern is only on H4: below the daily chart."
-    }
-   ]
-  },
-  {
-   "ticker": "DICE",
-   "side": "long",
-   "company": "Tema Trading & Prediction Markets ETF",
-   "price": 19.7402,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "pattern",
-     "note": "No line-chart reversal + engulfing right now."
-    }
-   ]
-  },
-  {
-   "ticker": "XLI",
-   "side": "long",
-   "company": null,
-   "price": 166.1301,
+   "company": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
+   "price": 160.8068,
    "agree": 6,
    "missing": [
     {
@@ -491,10 +429,79 @@
    ]
   },
   {
-   "ticker": "OJ=F",
+   "ticker": "BVS",
+   "side": "long",
+   "company": "Bioventus Inc.",
+   "price": 11.08,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "LE=F",
+   "side": "long",
+   "company": "Live Cattle Futures,Feb-2027",
+   "price": 224.525,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "IQDF",
    "side": "long",
    "company": null,
-   "price": 135.4,
+   "price": 32.05,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Accumulation Phase E; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "AVR",
+   "side": "long",
+   "company": "Anteris Technologies Global Corp.",
+   "price": 6.02,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "KC=F",
+   "side": "long",
+   "company": null,
+   "price": 293.8,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
+    },
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 1.5\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "AEIS",
+   "side": "long",
+   "company": "Advanced Energy Industries, Inc.",
+   "price": 221.91,
    "agree": 5,
    "missing": [
     {
@@ -503,85 +510,34 @@
     },
     {
      "k": "payoff",
-     "note": "Target 1 pays 1.3\u00d7 the risk from here."
+     "note": "No clean levels from the chart."
     }
    ]
   },
   {
-   "ticker": "LE=F",
+   "ticker": "ACEI",
    "side": "long",
-   "company": "Live Cattle Futures,Feb-2027",
-   "price": 224.125,
+   "company": "Innovator Equity Autocallable I",
+   "price": 22.6,
    "agree": 5,
    "missing": [
+    {
+     "k": "pattern",
+     "note": "No line-chart reversal + engulfing right now."
+    },
     {
      "k": "confirm",
      "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "NFLX",
-   "side": "long",
-   "company": "Netflix, Inc.",
-   "price": 62.995,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "OKB-USD",
-   "side": "long",
-   "company": "OKB USD",
-   "price": 79.2908,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "WDC",
-   "side": "long",
-   "company": "Western Digital Corporation",
-   "price": 349.15,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
     }
    ]
   }
  ],
  "record": {
-  "graded": 7,
+  "graded": 8,
   "wins": 2,
-  "losses": 5,
+  "losses": 6,
   "timed_out": 0,
-  "avg_r": 0.08
+  "avg_r": -0.06
  },
  "scanner_record": {
   "graded": 68,
@@ -589,7 +545,7 @@
   "losses": 48
  },
  "chain": {
-  "records": 18,
+  "records": 19,
   "ok": true
  }
 }
