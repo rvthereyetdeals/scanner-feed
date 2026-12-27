@@ -1,5 +1,5 @@
 {
-  "last_scan": "2026-12-27T04:18:25.556133+00:00",
+  "last_scan": "2026-12-27T04:21:02.264531+00:00",
   "setups": [
     {
       "ticker": "CEG",
@@ -14719,7 +14719,7 @@
       },
       "tv_ticker": "CME_MINI:ES1!",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-26T21:39:53.300877",
+      "timestamp": "2026-12-26T23:18:21.328578",
       "ict": {
         "by_tf": {
           "1m": {
@@ -18089,8 +18089,8 @@
       "session_label": "Prime PM",
       "pinned": false,
       "verdict": "HOLD",
-      "verdict_score": 4,
-      "verdict_max": 8,
+      "verdict_score": 5,
+      "verdict_max": 10,
       "verdict_pct": 50,
       "verdict_checklist": {
         "tech_setup": true,
@@ -18100,14 +18100,14 @@
         "price_below_maxpain": false,
         "above_pivot": false,
         "balance_sheet_ok": true,
-        "analyst_buy": null,
-        "analyst_target_upside": null,
+        "analyst_buy": true,
+        "analyst_target_upside": false,
         "seasonality_positive": false
       },
       "bear_verdict": "CLEAR",
       "bear_score": 3,
-      "bear_score_max": 7,
-      "bear_score_pct": 43,
+      "bear_score_max": 9,
+      "bear_score_pct": 33,
       "bear_checklist": {
         "tech_setup_bear": true,
         "structure_down": false,
@@ -18115,11 +18115,11 @@
         "options_bearish": false,
         "price_above_maxpain": true,
         "below_pivot": false,
-        "analyst_sell": null,
-        "analyst_target_downside": null,
+        "analyst_sell": false,
+        "analyst_target_downside": false,
         "seasonality_negative": true
       },
-      "verdict_notes": "3M:HH/HL 3M:Demand 45m:HH/HL 1m:HH/HL \u00b7 RSI 42.76 \u00b7 P/C 0.66 \u00b7 MaxPain $385.00 \u00b7 Call wall $410 (2026-12-28) \u00b7 Seasonal -3.3%",
+      "verdict_notes": "3M:HH/HL 3M:Demand 45m:HH/HL 1m:HH/HL \u00b7 RSI 42.76 \u00b7 P/C 0.66 \u00b7 MaxPain $385.00 \u00b7 Call wall $410 (2026-12-28) \u00b7 Target $407.37 (+4%) \u00b7 Seasonal -3.3%",
       "entry_note": "",
       "options_flow": {
         "total_call_oi": 13945,
@@ -18200,7 +18200,13 @@
         "target_label": "T1"
       },
       "pivots": {},
-      "analyst": {},
+      "analyst": {
+        "target_mean": 407.37,
+        "target_high": 600.0,
+        "target_low": 128.11,
+        "n_analysts": 43,
+        "rating_key": "buy"
+      },
       "seasonality": {
         "month": 12,
         "hist_avg_return_pct": -3.31,
@@ -38929,9 +38935,9 @@
       "session_label": "Prime PM",
       "pinned": false,
       "verdict": "BUY",
-      "verdict_score": 9,
-      "verdict_max": 10,
-      "verdict_pct": 90,
+      "verdict_score": 7,
+      "verdict_max": 8,
+      "verdict_pct": 88,
       "verdict_checklist": {
         "tech_setup": true,
         "market_structure": true,
@@ -38940,14 +38946,14 @@
         "price_below_maxpain": true,
         "above_pivot": false,
         "balance_sheet_ok": true,
-        "analyst_buy": true,
-        "analyst_target_upside": true,
+        "analyst_buy": null,
+        "analyst_target_upside": null,
         "seasonality_positive": true
       },
       "bear_verdict": "CLEAR",
       "bear_score": 1,
-      "bear_score_max": 9,
-      "bear_score_pct": 11,
+      "bear_score_max": 7,
+      "bear_score_pct": 14,
       "bear_checklist": {
         "tech_setup_bear": true,
         "structure_down": false,
@@ -38955,11 +38961,11 @@
         "options_bearish": false,
         "price_above_maxpain": false,
         "below_pivot": false,
-        "analyst_sell": false,
-        "analyst_target_downside": false,
+        "analyst_sell": null,
+        "analyst_target_downside": null,
         "seasonality_negative": false
       },
-      "verdict_notes": "D:HH/HL D:Demand 5m:Demand \u00b7 RSI 53.69 \u00b7 P/C 0.38 \u00b7 MaxPain $775.00 \u00b7 Call wall $850 (2026-12-28) \u00b7 Target $1287.37 (+70%) \u00b7 Seasonal +3.2%",
+      "verdict_notes": "D:HH/HL D:Demand 5m:Demand \u00b7 RSI 53.69 \u00b7 P/C 0.38 \u00b7 MaxPain $775.00 \u00b7 Call wall $850 (2026-12-28) \u00b7 Seasonal +3.2%",
       "entry_note": "",
       "options_flow": {
         "total_call_oi": 19129,
@@ -38970,9 +38976,39 @@
         "top_call_oi": 3416,
         "top_put_wall": 750.0,
         "top_put_oi": 1006,
-        "expiry": "2026-12-28"
+        "expiry": "2026-12-28",
+        "call_walls_by_expiry": {
+          "2026-12-30": {
+            "strike": 900.0,
+            "oi": 365
+          },
+          "2026-12-31": {
+            "strike": 900.0,
+            "oi": 4824
+          },
+          "2027-01-08": {
+            "strike": 1000.0,
+            "oi": 2589
+          }
+        }
       },
-      "best_option": {},
+      "best_option": {
+        "type": "call",
+        "strike": 760.0,
+        "expiry": "2027-01-15",
+        "dte": 20,
+        "ask": 41.6,
+        "bid": 40.1,
+        "cost": 4160.0,
+        "open_interest": 2271,
+        "volume": 1119,
+        "iv": 57.5,
+        "breakeven": 801.6,
+        "delta": 0.536,
+        "gamma": 0.0039,
+        "theta": -1.066,
+        "vega": 0.707
+      },
       "value_option": {
         "type": "call",
         "strike": 500.0,
@@ -38985,20 +39021,14 @@
         "volume": 1,
         "iv": 65.4,
         "breakeven": 879.35,
-        "delta": 0.846,
+        "delta": 0.847,
         "gamma": 0.0003,
         "theta": -0.148,
-        "vega": 2.526
+        "vega": 2.525
       },
       "best_contract": {},
       "pivots": {},
-      "analyst": {
-        "target_mean": 1287.37,
-        "target_high": 3000.0,
-        "target_low": 361.0,
-        "n_analysts": 46,
-        "rating_key": "strong_buy"
-      },
+      "analyst": {},
       "seasonality": {
         "month": 12,
         "hist_avg_return_pct": 3.21,
@@ -39153,16 +39183,7 @@
         ]
       },
       "short_volume": {},
-      "gex": {
-        "net_gex": 1676797,
-        "net_gex_bn": 0.002,
-        "expiry": "2026-12-31",
-        "regime": "Long Gamma",
-        "call_wall": 800.0,
-        "put_wall": 750.0,
-        "zero_gamma": 821.27,
-        "zero_gamma_method": "flip"
-      },
+      "gex": {},
       "direction": "long",
       "wyckoff_cycle": "Reaccumulation",
       "wyckoff_phase": "D",
@@ -53791,7 +53812,7 @@
       },
       "tv_ticker": "SMH",
       "session": "AFTER HOURS",
-      "timestamp": "2026-12-26T21:40:43.781183",
+      "timestamp": "2026-12-26T23:19:08.617622",
       "ict": {
         "by_tf": {
           "1m": {
@@ -54355,10 +54376,6 @@
           "2026-12-28": {
             "strike": 440.0,
             "oi": 182
-          },
-          "2026-12-30": {
-            "strike": 440.0,
-            "oi": 166
           },
           "2026-12-31": {
             "strike": 500.0,
