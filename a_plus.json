@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T20:30:06+00:00",
+ "updated_at": "2026-12-28T15:30:02+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -49,7 +49,7 @@
   "score": 0,
   "reasons": []
  },
- "scanned": 60,
+ "scanned": 136,
  "open": [
   {
    "call_id": "AP-ZL=F-20261120T1530Z",
@@ -113,9 +113,9 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 57.9900016784668,
+    "last": 58.63999938964844,
     "took_t1": false,
-    "r_now": 0.59
+    "r_now": 0.41
    }
   },
   {
@@ -185,10 +185,74 @@
    "timestamp_utc": "2026-12-22T17:30:01+00:00",
    "now": {
     "open": true,
-    "last": 77.72000122070312,
+    "last": 76.44999694824219,
     "took_t1": false,
-    "r_now": 0.36
+    "r_now": 0.08
    }
+  },
+  {
+   "call_id": "AP-2382.HK-20261228T1530Z",
+   "ticker": "2382.HK",
+   "side": "long",
+   "company": "Sunny Optical Technology (Group) Company Limited",
+   "plan": {
+    "entry": 65.7,
+    "zone": [
+     65.65,
+     65.7
+    ],
+    "stop": 65.4858,
+    "t1": 66.4,
+    "t2": 67.057,
+    "r1": 3.27,
+    "basis": "3m FVG"
+   },
+   "pattern_tf": "M",
+   "time_limit_days": 270,
+   "trigger_tfs": [
+    "H1",
+    "30m",
+    "1m"
+   ],
+   "checks": [
+    {
+     "k": "business",
+     "ok": true,
+     "note": "Business grade B, price 0.5\u00d7 our value estimate. The numbers don't argue against it."
+    },
+    {
+     "k": "market",
+     "ok": null,
+     "note": "Market read unavailable."
+    },
+    {
+     "k": "pattern",
+     "ok": true,
+     "note": "Bottom on the line chart (M, W, H4) with a matching engulfing (H1, 30m, 1m)."
+    },
+    {
+     "k": "confirm",
+     "ok": true,
+     "note": "Wyckoff Phase C on the right side."
+    },
+    {
+     "k": "entry",
+     "ok": true,
+     "note": "In the zone and the trigger has fired."
+    },
+    {
+     "k": "payoff",
+     "ok": true,
+     "note": "Target 1 pays 3.3\u00d7 the risk from here."
+    },
+    {
+     "k": "money",
+     "ok": true,
+     "note": "No earnings in the way; insiders not trading against it."
+    }
+   ],
+   "timestamp_utc": "2026-12-28T15:30:02+00:00",
+   "now": null
   }
  ],
  "closed": [
@@ -419,29 +483,12 @@
  ],
  "watch": [
   {
-   "ticker": "CC=F",
+   "ticker": "CEG",
    "side": "long",
-   "company": "Cocoa May 27",
-   "price": 5699.0,
+   "company": "Constellation Energy Corporation",
+   "price": 278.15,
    "agree": 6,
    "missing": [
-    {
-     "k": "pattern",
-     "note": "The pattern is only on H4: below the daily chart."
-    }
-   ]
-  },
-  {
-   "ticker": "KC=F",
-   "side": "long",
-   "company": null,
-   "price": 293.5,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
     {
      "k": "payoff",
      "note": "Target 1 pays 1.7\u00d7 the risk from here."
@@ -449,19 +496,28 @@
    ]
   },
   {
-   "ticker": "ES=F",
+   "ticker": "GOOGL",
    "side": "long",
-   "company": "E-Mini S&P 500 Mar 27",
-   "price": 7495.0,
-   "agree": 5,
+   "company": "Alphabet Inc.",
+   "price": 288.7235,
+   "agree": 6,
    "missing": [
     {
      "k": "confirm",
      "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
+    }
+   ]
+  },
+  {
+   "ticker": "NIY=F",
+   "side": "long",
+   "company": "Nikkei/Yen Futures,Mar-2027",
+   "price": 60965.0,
+   "agree": 6,
+   "missing": [
     {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
     }
    ]
   },
@@ -469,7 +525,58 @@
    "ticker": "6954.T",
    "side": "long",
    "company": "Fanuc Corporation",
-   "price": 6118.0,
+   "price": 6125.0,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "entry",
+     "note": "Not back in the entry zone. We don't chase."
+    },
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 0.9\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "IBRN",
+   "side": "long",
+   "company": "iShares Neuroscience and Healthcare ETF",
+   "price": 36.13,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "entry",
+     "note": "Not back in the entry zone. We don't chase."
+    },
+    {
+     "k": "payoff",
+     "note": "Target 1 pays 0.9\u00d7 the risk from here."
+    }
+   ]
+  },
+  {
+   "ticker": "ZW=F",
+   "side": "long",
+   "company": null,
+   "price": 543.5,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase B; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "PLD",
+   "side": "long",
+   "company": "Prologis, Inc.",
+   "price": 133.69,
    "agree": 5,
    "missing": [
     {
@@ -483,61 +590,10 @@
    ]
   },
   {
-   "ticker": "ARKK",
+   "ticker": "KC=F",
    "side": "long",
-   "company": "ARK Innovation ETF",
-   "price": 77.0,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "pattern",
-     "note": "No line-chart reversal + engulfing right now."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "GANZ",
-   "side": "long",
-   "company": "Tuttle Capital Thematic ETF",
-   "price": 22.875,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Accumulation Phase B; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "Not back in the entry zone. We don't chase."
-    }
-   ]
-  },
-  {
-   "ticker": "BSCW",
-   "side": "long",
-   "company": "Invesco Bulletshares 2032 Corporate Bond ETF",
-   "price": 19.755,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "NQ=F",
-   "side": "long",
-   "company": "Nasdaq 100 Mar 27",
-   "price": 28276.5,
+   "company": "Coffee May 27",
+   "price": 288.55,
    "agree": 5,
    "missing": [
     {
@@ -564,7 +620,7 @@
   "losses": 48
  },
  "chain": {
-  "records": 19,
+  "records": 20,
   "ok": true
  }
 }
