@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T20:30:07+00:00",
+ "updated_at": "2026-12-29T15:30:02+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -49,7 +49,7 @@
   "score": 0,
   "reasons": []
  },
- "scanned": 139,
+ "scanned": 131,
  "open": [
   {
    "call_id": "AP-ZL=F-20261120T1530Z",
@@ -113,9 +113,9 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 58.709999084472656,
+    "last": 59.20000076293945,
     "took_t1": false,
-    "r_now": 0.39
+    "r_now": 0.25
    }
   },
   {
@@ -185,16 +185,87 @@
    "timestamp_utc": "2026-12-22T17:30:01+00:00",
    "now": {
     "open": true,
-    "last": 76.6449966430664,
+    "last": 76.04499816894531,
     "took_t1": false,
-    "r_now": 0.12
+    "r_now": -0.01
    }
   },
   {
+   "call_id": "AP-KC=F-20261229T1530Z",
+   "ticker": "KC=F",
+   "side": "long",
+   "company": null,
+   "plan": {
+    "entry": 284.1,
+    "zone": [
+     279.65,
+     284.1
+    ],
+    "stop": 277.425,
+    "t1": 297.45,
+    "t2": 304.1251,
+    "r1": 2.0,
+    "basis": "D Order Block"
+   },
+   "pattern_tf": "M",
+   "time_limit_days": 270,
+   "trigger_tfs": [
+    "H3",
+    "1m"
+   ],
+   "checks": [
+    {
+     "k": "business",
+     "ok": null,
+     "note": "Not a company, so there is no business to read."
+    },
+    {
+     "k": "market",
+     "ok": null,
+     "note": "Market read unavailable."
+    },
+    {
+     "k": "pattern",
+     "ok": true,
+     "note": "Bottom on the line chart (M, W, H4) with a matching engulfing (H3, 1m)."
+    },
+    {
+     "k": "confirm",
+     "ok": true,
+     "note": " ICT sweep, break and retest are live."
+    },
+    {
+     "k": "entry",
+     "ok": true,
+     "note": "In the zone and the trigger has fired."
+    },
+    {
+     "k": "payoff",
+     "ok": true,
+     "note": "Target 1 pays 2.0\u00d7 the risk from here."
+    },
+    {
+     "k": "money",
+     "ok": null,
+     "note": "No earnings or insiders to read."
+    }
+   ],
+   "timestamp_utc": "2026-12-29T15:30:02+00:00",
+   "now": null
+  }
+ ],
+ "closed": [
+  {
+   "type": "result",
    "call_id": "AP-2382.HK-20261228T1530Z",
    "ticker": "2382.HK",
    "side": "long",
-   "company": "Sunny Optical Technology (Group) Company Limited",
+   "result": "WIN",
+   "exit": "Target 2",
+   "r": 4.8,
+   "days": 1,
+   "exit_price": 67.057,
+   "date": "2026-12-29",
    "plan": {
     "basis": "3m FVG",
     "entry": 65.7,
@@ -207,55 +278,8 @@
      65.7
     ]
    },
-   "pattern_tf": "M",
-   "time_limit_days": 270,
-   "trigger_tfs": [
-    "H1",
-    "30m",
-    "1m"
-   ],
-   "checks": [
-    {
-     "k": "business",
-     "note": "Business grade B, price 0.5\u00d7 our value estimate. The numbers don't argue against it.",
-     "ok": true
-    },
-    {
-     "k": "market",
-     "note": "Market read unavailable.",
-     "ok": null
-    },
-    {
-     "k": "pattern",
-     "note": "Bottom on the line chart (M, W, H4) with a matching engulfing (H1, 30m, 1m).",
-     "ok": true
-    },
-    {
-     "k": "confirm",
-     "note": "Wyckoff Phase C on the right side.",
-     "ok": true
-    },
-    {
-     "k": "entry",
-     "note": "In the zone and the trigger has fired.",
-     "ok": true
-    },
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 3.3\u00d7 the risk from here.",
-     "ok": true
-    },
-    {
-     "k": "money",
-     "note": "No earnings in the way; insiders not trading against it.",
-     "ok": true
-    }
-   ],
-   "timestamp_utc": "2026-12-28T15:30:02+00:00",
-   "now": null
-  }
- ],
- "closed": [
+   "called": "2026-12-28T15:30:02+00:00"
+  },
   {
    "call_id": "AP-CT=F-20261222T2030Z",
    "date": "2026-12-23",
@@ -496,36 +520,62 @@
    ]
   },
   {
+   "ticker": "AIT",
+   "side": "long",
+   "company": "Applied Industrial Technologies, Inc.",
+   "price": 292.92,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "BAI",
+   "side": "long",
+   "company": null,
+   "price": 38.0,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "CURI",
+   "side": "long",
+   "company": "CuriosityStream Inc.",
+   "price": 2.82,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "OPTZ",
+   "side": "long",
+   "company": "Optimize Strategy Index ETF",
+   "price": 41.3185,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
+    }
+   ]
+  },
+  {
    "ticker": "HUBB",
    "side": "long",
    "company": "Hubbell Incorporated",
-   "price": 447.735,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    }
-   ]
-  },
-  {
-   "ticker": "SMH",
-   "side": "long",
-   "company": "VanEck Semiconductor ETF",
-   "price": 447.68,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    }
-   ]
-  },
-  {
-   "ticker": "SLVM",
-   "side": "long",
-   "company": "Sylvamo Corporation",
-   "price": 37.48,
+   "price": 445.155,
    "agree": 6,
    "missing": [
     {
@@ -538,20 +588,7 @@
    "ticker": "JPM",
    "side": "long",
    "company": "JPMorgan Chase & Co.",
-   "price": 311.31,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    }
-   ]
-  },
-  {
-   "ticker": "NIY=F",
-   "side": "long",
-   "company": "Nikkei/Yen Futures,Mar-2027",
-   "price": 60965.0,
+   "price": 311.57,
    "agree": 6,
    "missing": [
     {
@@ -561,42 +598,25 @@
    ]
   },
   {
-   "ticker": "BZ=F",
-   "side": "short",
-   "company": "Brent Crude Oil Last Day Financial Futures",
-   "price": 87.94,
+   "ticker": "AMBQ",
+   "side": "long",
+   "company": "Ambiq Micro, Inc.",
+   "price": 48.53,
    "agree": 6,
    "missing": [
     {
-     "k": "payoff",
-     "note": "Target 1 pays 1.4\u00d7 the risk from here."
-    }
-   ]
-  },
-  {
-   "ticker": "6954.T",
-   "side": "long",
-   "company": "Fanuc Corporation",
-   "price": 6125.0,
-   "agree": 5,
-   "missing": [
-    {
      "k": "entry",
-     "note": "Not back in the entry zone. We don't chase."
-    },
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 0.9\u00d7 the risk from here."
+     "note": "In the zone, but no trigger yet."
     }
    ]
   }
  ],
  "record": {
-  "graded": 8,
-  "wins": 2,
+  "graded": 9,
+  "wins": 3,
   "losses": 6,
   "timed_out": 0,
-  "avg_r": -0.06
+  "avg_r": 0.48
  },
  "scanner_record": {
   "graded": 68,
@@ -604,7 +624,7 @@
   "losses": 48
  },
  "chain": {
-  "records": 20,
+  "records": 22,
   "ok": true
  }
 }
