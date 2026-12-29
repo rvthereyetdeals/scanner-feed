@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T15:30:02+00:00",
+ "updated_at": "2026-12-29T17:30:11+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -49,7 +49,7 @@
   "score": 0,
   "reasons": []
  },
- "scanned": 131,
+ "scanned": 130,
  "open": [
   {
    "call_id": "AP-ZL=F-20261120T1530Z",
@@ -113,9 +113,9 @@
    "timestamp_utc": "2026-11-20T15:30:00+00:00",
    "now": {
     "open": true,
-    "last": 59.20000076293945,
+    "last": 58.540000915527344,
     "took_t1": false,
-    "r_now": 0.25
+    "r_now": 0.44
    }
   },
   {
@@ -185,9 +185,9 @@
    "timestamp_utc": "2026-12-22T17:30:01+00:00",
    "now": {
     "open": true,
-    "last": 76.04499816894531,
+    "last": 75.61499786376953,
     "took_t1": false,
-    "r_now": -0.01
+    "r_now": -0.1
    }
   },
   {
@@ -196,16 +196,16 @@
    "side": "long",
    "company": null,
    "plan": {
+    "basis": "D Order Block",
     "entry": 284.1,
-    "zone": [
-     279.65,
-     284.1
-    ],
+    "r1": 2.0,
     "stop": 277.425,
     "t1": 297.45,
     "t2": 304.1251,
-    "r1": 2.0,
-    "basis": "D Order Block"
+    "zone": [
+     279.65,
+     284.1
+    ]
    },
    "pattern_tf": "M",
    "time_limit_days": 270,
@@ -216,38 +216,38 @@
    "checks": [
     {
      "k": "business",
-     "ok": null,
-     "note": "Not a company, so there is no business to read."
+     "note": "Not a company, so there is no business to read.",
+     "ok": null
     },
     {
      "k": "market",
-     "ok": null,
-     "note": "Market read unavailable."
+     "note": "Market read unavailable.",
+     "ok": null
     },
     {
      "k": "pattern",
-     "ok": true,
-     "note": "Bottom on the line chart (M, W, H4) with a matching engulfing (H3, 1m)."
+     "note": "Bottom on the line chart (M, W, H4) with a matching engulfing (H3, 1m).",
+     "ok": true
     },
     {
      "k": "confirm",
-     "ok": true,
-     "note": " ICT sweep, break and retest are live."
+     "note": " ICT sweep, break and retest are live.",
+     "ok": true
     },
     {
      "k": "entry",
-     "ok": true,
-     "note": "In the zone and the trigger has fired."
+     "note": "In the zone and the trigger has fired.",
+     "ok": true
     },
     {
      "k": "payoff",
-     "ok": true,
-     "note": "Target 1 pays 2.0\u00d7 the risk from here."
+     "note": "Target 1 pays 2.0\u00d7 the risk from here.",
+     "ok": true
     },
     {
      "k": "money",
-     "ok": null,
-     "note": "No earnings or insiders to read."
+     "note": "No earnings or insiders to read.",
+     "ok": null
     }
    ],
    "timestamp_utc": "2026-12-29T15:30:02+00:00",
@@ -256,16 +256,19 @@
  ],
  "closed": [
   {
-   "type": "result",
    "call_id": "AP-2382.HK-20261228T1530Z",
-   "ticker": "2382.HK",
-   "side": "long",
-   "result": "WIN",
-   "exit": "Target 2",
-   "r": 4.8,
-   "days": 1,
-   "exit_price": 67.057,
    "date": "2026-12-29",
+   "days": 1,
+   "exit": "Target 2",
+   "exit_price": 67.057,
+   "hash": "db9f5772db68c42fa89773a53c847704d05ac637788d8b5202580f319c354f05",
+   "prev_hash": "00af8b2c69c76d11851add68a118f8bcade466311c87c0c5a014a84328fd617f",
+   "r": 4.8,
+   "result": "WIN",
+   "side": "long",
+   "ticker": "2382.HK",
+   "timestamp_utc": "2026-12-29T15:30:02+00:00",
+   "type": "result",
    "plan": {
     "basis": "3m FVG",
     "entry": 65.7,
@@ -507,19 +510,6 @@
  ],
  "watch": [
   {
-   "ticker": "TXRH",
-   "side": "long",
-   "company": "Texas Roadhouse, Inc.",
-   "price": 183.16,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "business",
-     "note": "Business grade D, price 1.8\u00d7 our value estimate. The numbers argue against owning it."
-    }
-   ]
-  },
-  {
    "ticker": "AIT",
    "side": "long",
    "company": "Applied Industrial Technologies, Inc.",
@@ -575,7 +565,20 @@
    "ticker": "HUBB",
    "side": "long",
    "company": "Hubbell Incorporated",
-   "price": 445.155,
+   "price": 444.915,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "ASML",
+   "side": "long",
+   "company": "ASML Holding N.V.",
+   "price": 1384.225,
    "agree": 6,
    "missing": [
     {
@@ -588,12 +591,12 @@
    "ticker": "JPM",
    "side": "long",
    "company": "JPMorgan Chase & Co.",
-   "price": 311.57,
+   "price": 311.14,
    "agree": 6,
    "missing": [
     {
      "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
     }
    ]
   },
