@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T17:30:06+00:00",
+ "updated_at": "2026-12-30T20:30:02+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -49,7 +49,7 @@
   "score": 0,
   "reasons": []
  },
- "scanned": 107,
+ "scanned": 106,
  "open": [
   {
    "call_id": "AP-GDX-20261222T1730Z",
@@ -118,9 +118,9 @@
    "timestamp_utc": "2026-12-22T17:30:01+00:00",
    "now": {
     "open": true,
-    "last": 74.44999694824219,
+    "last": 74.26000213623047,
     "took_t1": false,
-    "r_now": -0.36
+    "r_now": -0.4
    }
   },
   {
@@ -183,6 +183,70 @@
     }
    ],
    "timestamp_utc": "2026-12-30T15:30:03+00:00",
+   "now": null
+  },
+  {
+   "call_id": "AP-MFG-20261230T2030Z",
+   "ticker": "MFG",
+   "side": "long",
+   "company": "Mizuho Financial Group, Inc.",
+   "plan": {
+    "entry": 9.315,
+    "zone": [
+     9.305,
+     9.315
+    ],
+    "stop": 9.2817,
+    "t1": 9.5013,
+    "t2": 9.5944,
+    "r1": 5.59,
+    "basis": "5m FVG"
+   },
+   "pattern_tf": "W",
+   "time_limit_days": 90,
+   "trigger_tfs": [
+    "30m",
+    "5m",
+    "3m"
+   ],
+   "checks": [
+    {
+     "k": "business",
+     "ok": true,
+     "note": "Business grade B+. The numbers don't argue against it."
+    },
+    {
+     "k": "market",
+     "ok": null,
+     "note": "Market read unavailable."
+    },
+    {
+     "k": "pattern",
+     "ok": true,
+     "note": "Bottom on the line chart (W, D) with a matching engulfing (30m, 5m, 3m)."
+    },
+    {
+     "k": "confirm",
+     "ok": true,
+     "note": "Wyckoff Phase C on the right side."
+    },
+    {
+     "k": "entry",
+     "ok": true,
+     "note": "In the zone and the trigger has fired."
+    },
+    {
+     "k": "payoff",
+     "ok": true,
+     "note": "Target 1 pays 5.6\u00d7 the risk from here."
+    },
+    {
+     "k": "money",
+     "ok": true,
+     "note": "No earnings in the way; insiders not trading against it."
+    }
+   ],
+   "timestamp_utc": "2026-12-30T20:30:02+00:00",
    "now": null
   }
  ],
@@ -468,16 +532,19 @@
    "called": "2026-11-20T17:30:02+00:00"
   },
   {
-   "type": "result",
    "call_id": "AP-ZL=F-20261120T1530Z",
-   "ticker": "ZL=F",
-   "side": "short",
-   "result": "WIN",
-   "exit": "Target 2",
-   "r": 2.5,
-   "days": 26,
-   "exit_price": 49.2902,
    "date": "2026-12-30",
+   "days": 26,
+   "exit": "Target 2",
+   "exit_price": 49.2902,
+   "hash": "a90d3f8641aae06d78e81f5f027911ae0507ca16cde0f02db6abac82626b9d95",
+   "prev_hash": "553255f11453777a2144e288922921346d0ac8dea0a6835bf6443dcb1a3d6cb4",
+   "r": 2.5,
+   "result": "WIN",
+   "side": "short",
+   "ticker": "ZL=F",
+   "timestamp_utc": "2026-12-30T17:30:06+00:00",
+   "type": "result",
    "plan": {
     "basis": "Y Bear Order Block",
     "entry": 60.11,
@@ -495,6 +562,19 @@
  ],
  "watch": [
   {
+   "ticker": "LE=F",
+   "side": "long",
+   "company": null,
+   "price": 228.075,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
+    }
+   ]
+  },
+  {
    "ticker": "TXRH",
    "side": "long",
    "company": "Texas Roadhouse, Inc.",
@@ -504,19 +584,6 @@
     {
      "k": "business",
      "note": "Business grade D, price 1.8\u00d7 our value estimate. The numbers argue against owning it."
-    }
-   ]
-  },
-  {
-   "ticker": "GLEN.L",
-   "side": "long",
-   "company": "Glencore plc",
-   "price": 495.4,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
     }
    ]
   },
@@ -534,15 +601,15 @@
    ]
   },
   {
-   "ticker": "SLVM",
+   "ticker": "ITUB",
    "side": "long",
-   "company": "Sylvamo Corporation",
-   "price": 36.125,
+   "company": "Ita\u00fa Unibanco Holding S.A.",
+   "price": 6.87,
    "agree": 6,
    "missing": [
     {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
     }
    ]
   },
@@ -560,10 +627,10 @@
    ]
   },
   {
-   "ticker": "ZW=F",
+   "ticker": "ZC=F",
    "side": "short",
    "company": null,
-   "price": 549.0,
+   "price": 443.25,
    "agree": 6,
    "missing": [
     {
@@ -573,10 +640,10 @@
    ]
   },
   {
-   "ticker": "CL=F",
+   "ticker": "ZL=F",
    "side": "short",
-   "company": null,
-   "price": 76.8,
+   "company": "Soybean Oil Futures,Mar-2027",
+   "price": 58.0,
    "agree": 6,
    "missing": [
     {
@@ -586,15 +653,19 @@
    ]
   },
   {
-   "ticker": "RB=F",
-   "side": "short",
-   "company": "RBOB Gasoline Feb 27",
-   "price": 2.417,
-   "agree": 6,
+   "ticker": "BY",
+   "side": "long",
+   "company": "Byline Bancorp, Inc.",
+   "price": 33.59,
+   "agree": 5,
    "missing": [
     {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
+     "k": "pattern",
+     "note": "The pattern is only on H4: below the daily chart."
+    },
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
     }
    ]
   }
@@ -612,7 +683,7 @@
   "losses": 48
  },
  "chain": {
-  "records": 25,
+  "records": 26,
   "ok": true
  }
 }
