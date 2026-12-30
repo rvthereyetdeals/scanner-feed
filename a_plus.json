@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T15:30:03+00:00",
+ "updated_at": "2026-12-30T17:30:06+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -49,75 +49,8 @@
   "score": 0,
   "reasons": []
  },
- "scanned": 108,
+ "scanned": 107,
  "open": [
-  {
-   "call_id": "AP-ZL=F-20261120T1530Z",
-   "ticker": "ZL=F",
-   "side": "short",
-   "company": "Soybean Oil Futures,Dec-2026",
-   "plan": {
-    "basis": "Y Bear Order Block",
-    "entry": 60.11,
-    "r1": 2.0,
-    "stop": 63.7166,
-    "t1": 52.8968,
-    "t2": 49.2902,
-    "zone": [
-     60.11,
-     62.5144
-    ]
-   },
-   "pattern_tf": "M",
-   "time_limit_days": 270,
-   "trigger_tfs": [
-    "1m"
-   ],
-   "checks": [
-    {
-     "k": "business",
-     "note": "Not a company, so there is no business to read.",
-     "ok": null
-    },
-    {
-     "k": "market",
-     "note": "Headwind (10-yr 4.97%, VIX 27.8, S&P -0.9% today, Fear & Greed 17).",
-     "ok": true
-    },
-    {
-     "k": "pattern",
-     "note": "Top on the line chart (M, H4) with a matching engulfing (1m).",
-     "ok": true
-    },
-    {
-     "k": "confirm",
-     "note": "Wyckoff Phase C on the right side.",
-     "ok": true
-    },
-    {
-     "k": "entry",
-     "note": "In the zone and the trigger has fired.",
-     "ok": true
-    },
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 2.0\u00d7 the risk from here.",
-     "ok": true
-    },
-    {
-     "k": "money",
-     "note": "No earnings or insiders to read.",
-     "ok": null
-    }
-   ],
-   "timestamp_utc": "2026-11-20T15:30:00+00:00",
-   "now": {
-    "open": true,
-    "last": 58.2400016784668,
-    "took_t1": false,
-    "r_now": 0.52
-   }
-  },
   {
    "call_id": "AP-GDX-20261222T1730Z",
    "ticker": "GDX",
@@ -185,9 +118,9 @@
    "timestamp_utc": "2026-12-22T17:30:01+00:00",
    "now": {
     "open": true,
-    "last": 75.29000091552734,
+    "last": 74.44999694824219,
     "took_t1": false,
-    "r_now": -0.17
+    "r_now": -0.36
    }
   },
   {
@@ -196,16 +129,16 @@
    "side": "short",
    "company": "Soybean Meal Futures",
    "plan": {
+    "basis": "3M Bear Order Block",
     "entry": 340.5,
-    "zone": [
-     340.5,
-     354.12
-    ],
+    "r1": 2.0,
     "stop": 360.93,
     "t1": 299.64,
     "t2": 279.21,
-    "r1": 2.0,
-    "basis": "3M Bear Order Block"
+    "zone": [
+     340.5,
+     354.12
+    ]
    },
    "pattern_tf": "W",
    "time_limit_days": 90,
@@ -215,38 +148,38 @@
    "checks": [
     {
      "k": "business",
-     "ok": null,
-     "note": "Not a company, so there is no business to read."
+     "note": "Not a company, so there is no business to read.",
+     "ok": null
     },
     {
      "k": "market",
-     "ok": null,
-     "note": "Market read unavailable."
+     "note": "Market read unavailable.",
+     "ok": null
     },
     {
      "k": "pattern",
-     "ok": true,
-     "note": "Top on the line chart (W, D, H4) with a matching engulfing (H1)."
+     "note": "Top on the line chart (W, D, H4) with a matching engulfing (H1).",
+     "ok": true
     },
     {
      "k": "confirm",
-     "ok": true,
-     "note": "Wyckoff Phase C on the right side."
+     "note": "Wyckoff Phase C on the right side.",
+     "ok": true
     },
     {
      "k": "entry",
-     "ok": true,
-     "note": "In the zone and the trigger has fired."
+     "note": "In the zone and the trigger has fired.",
+     "ok": true
     },
     {
      "k": "payoff",
-     "ok": true,
-     "note": "Target 1 pays 2.0\u00d7 the risk from here."
+     "note": "Target 1 pays 2.0\u00d7 the risk from here.",
+     "ok": true
     },
     {
      "k": "money",
-     "ok": null,
-     "note": "No earnings or insiders to read."
+     "note": "No earnings or insiders to read.",
+     "ok": null
     }
    ],
    "timestamp_utc": "2026-12-30T15:30:03+00:00",
@@ -255,16 +188,19 @@
  ],
  "closed": [
   {
-   "type": "result",
    "call_id": "AP-KC=F-20261229T1530Z",
-   "ticker": "KC=F",
-   "side": "long",
-   "result": "LOSS",
-   "exit": "stop",
-   "r": -1.0,
-   "days": 1,
-   "exit_price": 277.425,
    "date": "2026-12-30",
+   "days": 1,
+   "exit": "stop",
+   "exit_price": 277.425,
+   "hash": "206ecfc3921faec8074cf962239e85cba1ff8d837645f04797c2cdcb24659a3d",
+   "prev_hash": "4e06ae99ddcc335390f8b370775b25fc863a1306d21d037d30d473fdc0fb3b71",
+   "r": -1.0,
+   "result": "LOSS",
+   "side": "long",
+   "ticker": "KC=F",
+   "timestamp_utc": "2026-12-30T15:30:03+00:00",
+   "type": "result",
    "plan": {
     "basis": "D Order Block",
     "entry": 284.1,
@@ -530,22 +466,34 @@
     ]
    },
    "called": "2026-11-20T17:30:02+00:00"
+  },
+  {
+   "type": "result",
+   "call_id": "AP-ZL=F-20261120T1530Z",
+   "ticker": "ZL=F",
+   "side": "short",
+   "result": "WIN",
+   "exit": "Target 2",
+   "r": 2.5,
+   "days": 26,
+   "exit_price": 49.2902,
+   "date": "2026-12-30",
+   "plan": {
+    "basis": "Y Bear Order Block",
+    "entry": 60.11,
+    "r1": 2.0,
+    "stop": 63.7166,
+    "t1": 52.8968,
+    "t2": 49.2902,
+    "zone": [
+     60.11,
+     62.5144
+    ]
+   },
+   "called": "2026-11-20T15:30:00+00:00"
   }
  ],
  "watch": [
-  {
-   "ticker": "MFG",
-   "side": "long",
-   "company": "Mizuho Financial Group, Inc.",
-   "price": 9.335,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "payoff",
-     "note": "No clean levels from the chart."
-    }
-   ]
-  },
   {
    "ticker": "TXRH",
    "side": "long",
@@ -560,23 +508,36 @@
    ]
   },
   {
-   "ticker": "SLVM",
+   "ticker": "GLEN.L",
    "side": "long",
-   "company": "Sylvamo Corporation",
-   "price": 36.21,
+   "company": "Glencore plc",
+   "price": 495.4,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "BTT-USD",
+   "side": "long",
+   "company": "BitTorrent [New] USD",
+   "price": 0.0,
    "agree": 6,
    "missing": [
     {
      "k": "payoff",
-     "note": "Target 1 pays 1.9\u00d7 the risk from here."
+     "note": "No clean levels from the chart."
     }
    ]
   },
   {
-   "ticker": "ARKF",
+   "ticker": "SLVM",
    "side": "long",
-   "company": "ARK Blockchain & Fintech Innovation ETF",
-   "price": 40.84,
+   "company": "Sylvamo Corporation",
+   "price": 36.125,
    "agree": 6,
    "missing": [
     {
@@ -586,67 +547,51 @@
    ]
   },
   {
-   "ticker": "BY",
+   "ticker": "PSF",
    "side": "long",
-   "company": "Byline Bancorp, Inc.",
-   "price": 33.59,
-   "agree": 5,
+   "company": "Cohen & Steers Select Preferred and Income Fund, Inc.",
+   "price": 18.185,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "ZW=F",
+   "side": "short",
+   "company": null,
+   "price": 549.0,
+   "agree": 6,
    "missing": [
     {
      "k": "pattern",
      "note": "The pattern is only on H4: below the daily chart."
-    },
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
     }
    ]
   },
   {
-   "ticker": "SMH",
-   "side": "long",
-   "company": "VanEck Semiconductor ETF",
-   "price": 445.03,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "VEA",
-   "side": "long",
-   "company": "Vanguard FTSE Developed Markets Index Fund ETF Shares",
-   "price": 66.16,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "NKD=F",
-   "side": "long",
+   "ticker": "CL=F",
+   "side": "short",
    "company": null,
-   "price": 61220.0,
-   "agree": 5,
+   "price": 76.8,
+   "agree": 6,
    "missing": [
     {
      "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
-    },
+     "note": "Wyckoff Distribution Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "RB=F",
+   "side": "short",
+   "company": "RBOB Gasoline Feb 27",
+   "price": 2.417,
+   "agree": 6,
+   "missing": [
     {
      "k": "entry",
      "note": "In the zone, but no trigger yet."
@@ -655,11 +600,11 @@
   }
  ],
  "record": {
-  "graded": 10,
-  "wins": 3,
+  "graded": 11,
+  "wins": 4,
   "losses": 7,
   "timed_out": 0,
-  "avg_r": 0.33
+  "avg_r": 0.53
  },
  "scanner_record": {
   "graded": 68,
@@ -667,7 +612,7 @@
   "losses": 48
  },
  "chain": {
-  "records": 24,
+  "records": 25,
   "ok": true
  }
 }
