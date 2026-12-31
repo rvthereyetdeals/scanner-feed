@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T17:30:01+00:00",
+ "updated_at": "2026-12-31T20:30:02+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -118,9 +118,9 @@
    "timestamp_utc": "2026-12-22T17:30:01+00:00",
    "now": {
     "open": true,
-    "last": 75.4000015258789,
+    "last": 75.36000061035156,
     "took_t1": false,
-    "r_now": -0.15
+    "r_now": -0.16
    }
   },
   {
@@ -129,16 +129,16 @@
    "side": "short",
    "company": "Soybean Oil Futures,Mar-2027",
    "plan": {
+    "basis": "Y Bear Order Block",
     "entry": 59.43,
-    "zone": [
-     59.43,
-     61.8072
-    ],
+    "r1": 2.0,
     "stop": 62.9958,
     "t1": 52.2984,
     "t2": 48.7326,
-    "r1": 2.0,
-    "basis": "Y Bear Order Block"
+    "zone": [
+     59.43,
+     61.8072
+    ]
    },
    "pattern_tf": "M",
    "time_limit_days": 270,
@@ -149,38 +149,38 @@
    "checks": [
     {
      "k": "business",
-     "ok": null,
-     "note": "Not a company, so there is no business to read."
+     "note": "Not a company, so there is no business to read.",
+     "ok": null
     },
     {
      "k": "market",
-     "ok": null,
-     "note": "Market read unavailable."
+     "note": "Market read unavailable.",
+     "ok": null
     },
     {
      "k": "pattern",
-     "ok": true,
-     "note": "Top on the line chart (M, H4) with a matching engulfing (H1, 3m)."
+     "note": "Top on the line chart (M, H4) with a matching engulfing (H1, 3m).",
+     "ok": true
     },
     {
      "k": "confirm",
-     "ok": true,
-     "note": "Wyckoff Phase C on the right side."
+     "note": "Wyckoff Phase C on the right side.",
+     "ok": true
     },
     {
      "k": "entry",
-     "ok": true,
-     "note": "In the zone and the trigger has fired."
+     "note": "In the zone and the trigger has fired.",
+     "ok": true
     },
     {
      "k": "payoff",
-     "ok": true,
-     "note": "Target 1 pays 2.0\u00d7 the risk from here."
+     "note": "Target 1 pays 2.0\u00d7 the risk from here.",
+     "ok": true
     },
     {
      "k": "money",
-     "ok": null,
-     "note": "No earnings or insiders to read."
+     "note": "No earnings or insiders to read.",
+     "ok": null
     }
    ],
    "timestamp_utc": "2026-12-31T17:30:01+00:00",
@@ -555,28 +555,80 @@
  ],
  "watch": [
   {
-   "ticker": "ANIP",
+   "ticker": "KC=F",
    "side": "long",
-   "company": "ANI Pharmaceuticals, Inc.",
-   "price": 76.8799,
+   "company": null,
+   "price": 281.45,
    "agree": 6,
    "missing": [
     {
      "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
     }
    ]
   },
   {
-   "ticker": "ZC=F",
-   "side": "short",
-   "company": null,
-   "price": 442.5,
+   "ticker": "OXY",
+   "side": "long",
+   "company": "Occidental Petroleum Corporation",
+   "price": 53.04,
    "agree": 6,
    "missing": [
     {
-     "k": "pattern",
-     "note": "The pattern is only on H4: below the daily chart."
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "AIO",
+   "side": "long",
+   "company": "Virtus Artificial Intelligence & Technology Opportunities Fund",
+   "price": 21.52,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "ZM=F",
+   "side": "short",
+   "company": null,
+   "price": 343.0,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Distribution Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "CL=F",
+   "side": "short",
+   "company": null,
+   "price": 80.98,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Distribution Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "GF=F",
+   "side": "short",
+   "company": "Feeder Cattle",
+   "price": 326.45,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
     }
    ]
   },
@@ -598,78 +650,10 @@
    ]
   },
   {
-   "ticker": "KC=F",
-   "side": "long",
-   "company": null,
-   "price": 281.4,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "LE=F",
-   "side": "long",
-   "company": null,
-   "price": 228.225,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
    "ticker": "1299.HK",
    "side": "long",
    "company": "AIA Group Limited",
    "price": 73.45,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "ACA.PA",
-   "side": "long",
-   "company": "Cr\u00e9dit Agricole S.A.",
-   "price": 15.9,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
-    },
-    {
-     "k": "entry",
-     "note": "In the zone, but no trigger yet."
-    }
-   ]
-  },
-  {
-   "ticker": "HG=F",
-   "side": "long",
-   "company": null,
-   "price": 6.0675,
    "agree": 5,
    "missing": [
     {
