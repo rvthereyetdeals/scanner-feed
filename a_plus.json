@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T15:30:05+00:00",
+ "updated_at": "2026-12-31T17:30:01+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -118,24 +118,90 @@
    "timestamp_utc": "2026-12-22T17:30:01+00:00",
    "now": {
     "open": true,
-    "last": 76.16000366210938,
+    "last": 75.4000015258789,
     "took_t1": false,
-    "r_now": 0.02
+    "r_now": -0.15
    }
+  },
+  {
+   "call_id": "AP-ZL=F-20261231T1730Z",
+   "ticker": "ZL=F",
+   "side": "short",
+   "company": "Soybean Oil Futures,Mar-2027",
+   "plan": {
+    "entry": 59.43,
+    "zone": [
+     59.43,
+     61.8072
+    ],
+    "stop": 62.9958,
+    "t1": 52.2984,
+    "t2": 48.7326,
+    "r1": 2.0,
+    "basis": "Y Bear Order Block"
+   },
+   "pattern_tf": "M",
+   "time_limit_days": 270,
+   "trigger_tfs": [
+    "H1",
+    "3m"
+   ],
+   "checks": [
+    {
+     "k": "business",
+     "ok": null,
+     "note": "Not a company, so there is no business to read."
+    },
+    {
+     "k": "market",
+     "ok": null,
+     "note": "Market read unavailable."
+    },
+    {
+     "k": "pattern",
+     "ok": true,
+     "note": "Top on the line chart (M, H4) with a matching engulfing (H1, 3m)."
+    },
+    {
+     "k": "confirm",
+     "ok": true,
+     "note": "Wyckoff Phase C on the right side."
+    },
+    {
+     "k": "entry",
+     "ok": true,
+     "note": "In the zone and the trigger has fired."
+    },
+    {
+     "k": "payoff",
+     "ok": true,
+     "note": "Target 1 pays 2.0\u00d7 the risk from here."
+    },
+    {
+     "k": "money",
+     "ok": null,
+     "note": "No earnings or insiders to read."
+    }
+   ],
+   "timestamp_utc": "2026-12-31T17:30:01+00:00",
+   "now": null
   }
  ],
  "closed": [
   {
-   "type": "result",
    "call_id": "AP-MFG-20261230T2030Z",
-   "ticker": "MFG",
-   "side": "long",
-   "result": "LOSS",
-   "exit": "stop",
-   "r": -1.0,
-   "days": 1,
-   "exit_price": 9.2817,
    "date": "2026-12-31",
+   "days": 1,
+   "exit": "stop",
+   "exit_price": 9.2817,
+   "hash": "b90218a387973b30dc536b70f4d9e1f264d10d1be07d73a4690b78756949af2e",
+   "prev_hash": "8cfa6645e6d8bf488653fd75fdb6546fb640719e4d340b16c654558a0abb94ca",
+   "r": -1.0,
+   "result": "LOSS",
+   "side": "long",
+   "ticker": "MFG",
+   "timestamp_utc": "2026-12-31T15:30:05+00:00",
+   "type": "result",
    "plan": {
     "basis": "5m FVG",
     "entry": 9.315,
@@ -151,16 +217,19 @@
    "called": "2026-12-30T20:30:02+00:00"
   },
   {
-   "type": "result",
    "call_id": "AP-ZM=F-20261230T1530Z",
-   "ticker": "ZM=F",
-   "side": "short",
-   "result": "WIN",
-   "exit": "Target 2",
-   "r": 2.5,
-   "days": 1,
-   "exit_price": 279.21,
    "date": "2026-12-31",
+   "days": 1,
+   "exit": "Target 2",
+   "exit_price": 279.21,
+   "hash": "8cfa6645e6d8bf488653fd75fdb6546fb640719e4d340b16c654558a0abb94ca",
+   "prev_hash": "53d865b79ae8209c59020a868b1d410fcb785dd630c4f51c96cdb64871a57299",
+   "r": 2.5,
+   "result": "WIN",
+   "side": "short",
+   "ticker": "ZM=F",
+   "timestamp_utc": "2026-12-31T15:30:05+00:00",
+   "type": "result",
    "plan": {
     "basis": "3M Bear Order Block",
     "entry": 340.5,
@@ -486,23 +555,10 @@
  ],
  "watch": [
   {
-   "ticker": "LE=F",
+   "ticker": "ANIP",
    "side": "long",
-   "company": null,
-   "price": 228.075,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
-    }
-   ]
-  },
-  {
-   "ticker": "KC=F",
-   "side": "long",
-   "company": null,
-   "price": 284.15,
+   "company": "ANI Pharmaceuticals, Inc.",
+   "price": 76.8799,
    "agree": 6,
    "missing": [
     {
@@ -512,45 +568,15 @@
    ]
   },
   {
-   "ticker": "ZW=F",
+   "ticker": "ZC=F",
    "side": "short",
    "company": null,
-   "price": 548.25,
+   "price": 442.5,
    "agree": 6,
    "missing": [
     {
      "k": "pattern",
      "note": "The pattern is only on H4: below the daily chart."
-    }
-   ]
-  },
-  {
-   "ticker": "ZM=F",
-   "side": "short",
-   "company": null,
-   "price": 343.2,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "pattern",
-     "note": "No line-chart reversal + engulfing right now."
-    }
-   ]
-  },
-  {
-   "ticker": "BIIB",
-   "side": "long",
-   "company": "Biogen Inc.",
-   "price": 302.78,
-   "agree": 5,
-   "missing": [
-    {
-     "k": "pattern",
-     "note": "No line-chart reversal + engulfing right now."
-    },
-    {
-     "k": "confirm",
-     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
     }
    ]
   },
@@ -572,10 +598,27 @@
    ]
   },
   {
-   "ticker": "ZS=F",
+   "ticker": "KC=F",
    "side": "long",
    "company": null,
-   "price": 1272.0,
+   "price": 281.4,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "LE=F",
+   "side": "long",
+   "company": null,
+   "price": 228.225,
    "agree": 5,
    "missing": [
     {
@@ -604,6 +647,40 @@
      "note": "In the zone, but no trigger yet."
     }
    ]
+  },
+  {
+   "ticker": "ACA.PA",
+   "side": "long",
+   "company": "Cr\u00e9dit Agricole S.A.",
+   "price": 15.9,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "HG=F",
+   "side": "long",
+   "company": null,
+   "price": 6.0675,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
   }
  ],
  "record": {
@@ -619,7 +696,7 @@
   "losses": 48
  },
  "chain": {
-  "records": 28,
+  "records": 29,
   "ok": true
  }
 }
