@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T20:30:02+00:00",
+ "updated_at": "2026-12-31T15:30:05+00:00",
  "rules_hash": "39e2b76b800933dd",
  "record_start": "2027-01-01",
  "rules": [
@@ -49,7 +49,7 @@
   "score": 0,
   "reasons": []
  },
- "scanned": 106,
+ "scanned": 50,
  "open": [
   {
    "call_id": "AP-GDX-20261222T1730Z",
@@ -118,16 +118,49 @@
    "timestamp_utc": "2026-12-22T17:30:01+00:00",
    "now": {
     "open": true,
-    "last": 74.26000213623047,
+    "last": 76.16000366210938,
     "took_t1": false,
-    "r_now": -0.4
+    "r_now": 0.02
    }
+  }
+ ],
+ "closed": [
+  {
+   "type": "result",
+   "call_id": "AP-MFG-20261230T2030Z",
+   "ticker": "MFG",
+   "side": "long",
+   "result": "LOSS",
+   "exit": "stop",
+   "r": -1.0,
+   "days": 1,
+   "exit_price": 9.2817,
+   "date": "2026-12-31",
+   "plan": {
+    "basis": "5m FVG",
+    "entry": 9.315,
+    "r1": 5.59,
+    "stop": 9.2817,
+    "t1": 9.5013,
+    "t2": 9.5944,
+    "zone": [
+     9.305,
+     9.315
+    ]
+   },
+   "called": "2026-12-30T20:30:02+00:00"
   },
   {
+   "type": "result",
    "call_id": "AP-ZM=F-20261230T1530Z",
    "ticker": "ZM=F",
    "side": "short",
-   "company": "Soybean Meal Futures",
+   "result": "WIN",
+   "exit": "Target 2",
+   "r": 2.5,
+   "days": 1,
+   "exit_price": 279.21,
+   "date": "2026-12-31",
    "plan": {
     "basis": "3M Bear Order Block",
     "entry": 340.5,
@@ -140,117 +173,8 @@
      354.12
     ]
    },
-   "pattern_tf": "W",
-   "time_limit_days": 90,
-   "trigger_tfs": [
-    "H1"
-   ],
-   "checks": [
-    {
-     "k": "business",
-     "note": "Not a company, so there is no business to read.",
-     "ok": null
-    },
-    {
-     "k": "market",
-     "note": "Market read unavailable.",
-     "ok": null
-    },
-    {
-     "k": "pattern",
-     "note": "Top on the line chart (W, D, H4) with a matching engulfing (H1).",
-     "ok": true
-    },
-    {
-     "k": "confirm",
-     "note": "Wyckoff Phase C on the right side.",
-     "ok": true
-    },
-    {
-     "k": "entry",
-     "note": "In the zone and the trigger has fired.",
-     "ok": true
-    },
-    {
-     "k": "payoff",
-     "note": "Target 1 pays 2.0\u00d7 the risk from here.",
-     "ok": true
-    },
-    {
-     "k": "money",
-     "note": "No earnings or insiders to read.",
-     "ok": null
-    }
-   ],
-   "timestamp_utc": "2026-12-30T15:30:03+00:00",
-   "now": null
+   "called": "2026-12-30T15:30:03+00:00"
   },
-  {
-   "call_id": "AP-MFG-20261230T2030Z",
-   "ticker": "MFG",
-   "side": "long",
-   "company": "Mizuho Financial Group, Inc.",
-   "plan": {
-    "entry": 9.315,
-    "zone": [
-     9.305,
-     9.315
-    ],
-    "stop": 9.2817,
-    "t1": 9.5013,
-    "t2": 9.5944,
-    "r1": 5.59,
-    "basis": "5m FVG"
-   },
-   "pattern_tf": "W",
-   "time_limit_days": 90,
-   "trigger_tfs": [
-    "30m",
-    "5m",
-    "3m"
-   ],
-   "checks": [
-    {
-     "k": "business",
-     "ok": true,
-     "note": "Business grade B+. The numbers don't argue against it."
-    },
-    {
-     "k": "market",
-     "ok": null,
-     "note": "Market read unavailable."
-    },
-    {
-     "k": "pattern",
-     "ok": true,
-     "note": "Bottom on the line chart (W, D) with a matching engulfing (30m, 5m, 3m)."
-    },
-    {
-     "k": "confirm",
-     "ok": true,
-     "note": "Wyckoff Phase C on the right side."
-    },
-    {
-     "k": "entry",
-     "ok": true,
-     "note": "In the zone and the trigger has fired."
-    },
-    {
-     "k": "payoff",
-     "ok": true,
-     "note": "Target 1 pays 5.6\u00d7 the risk from here."
-    },
-    {
-     "k": "money",
-     "ok": true,
-     "note": "No earnings in the way; insiders not trading against it."
-    }
-   ],
-   "timestamp_utc": "2026-12-30T20:30:02+00:00",
-   "now": null
-  }
- ],
- "closed": [
   {
    "call_id": "AP-KC=F-20261229T1530Z",
    "date": "2026-12-30",
@@ -575,36 +499,10 @@
    ]
   },
   {
-   "ticker": "TXRH",
+   "ticker": "KC=F",
    "side": "long",
-   "company": "Texas Roadhouse, Inc.",
-   "price": 183.215,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "business",
-     "note": "Business grade D, price 1.8\u00d7 our value estimate. The numbers argue against owning it."
-    }
-   ]
-  },
-  {
-   "ticker": "BTT-USD",
-   "side": "long",
-   "company": "BitTorrent [New] USD",
-   "price": 0.0,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "payoff",
-     "note": "No clean levels from the chart."
-    }
-   ]
-  },
-  {
-   "ticker": "ITUB",
-   "side": "long",
-   "company": "Ita\u00fa Unibanco Holding S.A.",
-   "price": 6.87,
+   "company": null,
+   "price": 284.15,
    "agree": 6,
    "missing": [
     {
@@ -614,12 +512,59 @@
    ]
   },
   {
-   "ticker": "PSF",
-   "side": "long",
-   "company": "Cohen & Steers Select Preferred and Income Fund, Inc.",
-   "price": 18.185,
+   "ticker": "ZW=F",
+   "side": "short",
+   "company": null,
+   "price": 548.25,
    "agree": 6,
    "missing": [
+    {
+     "k": "pattern",
+     "note": "The pattern is only on H4: below the daily chart."
+    }
+   ]
+  },
+  {
+   "ticker": "ZM=F",
+   "side": "short",
+   "company": null,
+   "price": 343.2,
+   "agree": 6,
+   "missing": [
+    {
+     "k": "pattern",
+     "note": "No line-chart reversal + engulfing right now."
+    }
+   ]
+  },
+  {
+   "ticker": "BIIB",
+   "side": "long",
+   "company": "Biogen Inc.",
+   "price": 302.78,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "pattern",
+     "note": "No line-chart reversal + engulfing right now."
+    },
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    }
+   ]
+  },
+  {
+   "ticker": "ENR.DE",
+   "side": "long",
+   "company": "Siemens Energy AG",
+   "price": 139.96,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    },
     {
      "k": "entry",
      "note": "In the zone, but no trigger yet."
@@ -627,55 +572,46 @@
    ]
   },
   {
-   "ticker": "ZC=F",
-   "side": "short",
-   "company": null,
-   "price": 443.25,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "pattern",
-     "note": "The pattern is only on H4: below the daily chart."
-    }
-   ]
-  },
-  {
-   "ticker": "ZL=F",
-   "side": "short",
-   "company": "Soybean Oil Futures,Mar-2027",
-   "price": 58.0,
-   "agree": 6,
-   "missing": [
-    {
-     "k": "confirm",
-     "note": "Wyckoff Distribution Phase D; no live ICT entry."
-    }
-   ]
-  },
-  {
-   "ticker": "BY",
+   "ticker": "ZS=F",
    "side": "long",
-   "company": "Byline Bancorp, Inc.",
-   "price": 33.59,
+   "company": null,
+   "price": 1272.0,
    "agree": 5,
    "missing": [
     {
-     "k": "pattern",
-     "note": "The pattern is only on H4: below the daily chart."
-    },
-    {
      "k": "confirm",
      "note": "Wyckoff Reaccumulation Phase E; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
+    }
+   ]
+  },
+  {
+   "ticker": "1299.HK",
+   "side": "long",
+   "company": "AIA Group Limited",
+   "price": 73.45,
+   "agree": 5,
+   "missing": [
+    {
+     "k": "confirm",
+     "note": "Wyckoff Reaccumulation Phase D; no live ICT entry."
+    },
+    {
+     "k": "entry",
+     "note": "In the zone, but no trigger yet."
     }
    ]
   }
  ],
  "record": {
-  "graded": 11,
-  "wins": 4,
-  "losses": 7,
+  "graded": 13,
+  "wins": 5,
+  "losses": 8,
   "timed_out": 0,
-  "avg_r": 0.53
+  "avg_r": 0.56
  },
  "scanner_record": {
   "graded": 68,
@@ -683,7 +619,7 @@
   "losses": 48
  },
  "chain": {
-  "records": 26,
+  "records": 28,
   "ok": true
  }
 }
